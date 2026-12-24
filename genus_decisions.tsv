@@ -1,0 +1,19 @@
+genus	group	reason
+Agroathelia	other	A. rolfsii (Sclerotium rolfsii) is a plant pathogen; replaces the family guess
+Basidopus	ground_saprotroph	placed in Mycena before; FungalTraits has Mycena as litter_saprotroph
+Candolleomyces	wood_saprotroph	placed in Psathyrella before; FungalTraits has Psathyrella as wood_saprotroph
+Collybiopsis	ground_saprotroph	placed in Marasmiellus before; FungalTraits has Marasmiellus as litter_saprotroph
+Ephemerocybe	ground_saprotroph	placed in Coprinellus before; FungalTraits has Coprinellus as soil_saprotroph
+Laschia	wood_saprotroph	placed in Favolaschia before; FungalTraits has Favolaschia as wood_saprotroph
+Linopodium	ground_saprotroph	placed in Mycena before; FungalTraits has Mycena as litter_saprotroph
+Metacampanella	ground_saprotroph	placed in Campanella before; FungalTraits has Campanella as litter_saprotroph
+Narcissea	ground_saprotroph	placed in Coprinopsis before; FungalTraits has Coprinopsis as soil_saprotroph
+Neohypochnicium	wood_saprotroph	placed in Hypochnicium before; FungalTraits has Hypochnicium as wood_saprotroph
+Nigrohirschioporus	wood_saprotroph	placed in Trichaptum before; FungalTraits has Trichaptum as wood_saprotroph
+Nothofagiporus	wood_saprotroph	placed in Postia before; FungalTraits has Postia as wood_saprotroph
+Omphalia	wood_saprotroph	UNSURE: old broad genus; the listed species name (schizoxylon) suggests wood
+Pellicularia	other	UNSURE: old broad genus with plant pathogens and wood fungi
+Pseudomarasmius	ground_saprotroph	placed in Marasmius before; FungalTraits has Marasmius as litter_saprotroph
+Rhizomorpha	ground_saprotroph	placed in Armillaria before; FungalTraits has Armillaria as litter_saprotroph
+Sertulicium	wood_saprotroph	placed in Sistotremastrum before; FungalTraits has Sistotremastrum as wood_saprotroph
+Tenuipostia	wood_saprotroph	placed in Postia before; FungalTraits has Postia as wood_saprotroph

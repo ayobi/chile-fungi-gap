@@ -1,0 +1,15 @@
+D3 (PRJNA970541): which region do 300 read pairs cover?
+
+Conserved ends of 5.8S and LSU
+  ITS1       295   98%
+  ITS2         0    0%
+  both         0    0%
+  unclear      5    2%
+
+ITSxRust
+  pairs merged               227
+  ITS2 cut out of them         0    0%
+
+Rule: keep D3 if ITSxRust cuts ITS2 out of at least half of the pairs;
+drop it if at least half are ITS1.
+DROP D3. The reads are ITS1.

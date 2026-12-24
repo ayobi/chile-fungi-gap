@@ -1,0 +1,251 @@
+genus_1	genus_2	species_affected	species
+Amarrendia	Cortinarius	32	Cortinarius achrous; Cortinarius albocanus; Cortinarius amoenus; Cortinarius austrorapaceus; Cortinarius caelicolor; Cortinarius carneolus; Cortinarius carneoroseus; Cortinarius egonii; Cortinarius elaphinus; Cortinarius flammuloides; Cortinarius fragilis; Cortinarius holojanthinus; Cortinarius icterinus; Cortinarius lignyotus; Cortinarius lividus; Cortinarius luteostriatulus; Cortinarius magellanicoalbus; Cortinarius magellanicus; Cortinarius melleomitis; Cortinarius neuquensis; Cortinarius olivaceobubalinus; Cortinarius rubrobasalis; Cortinarius squamiger; Cortinarius stephanopus; Cortinarius subrufus; Cortinarius tenellus; Cortinarius tristis; Hygronarius viridibasalis; Thaxterogaster cervinus; Thaxterogaster magellanicus; Thaxterogaster malvaceus; Thaxterogaster xiphidipus
+Galerina	Psilocybe	14	Conocybe siennophylla; Galerina austrocalyptrata; Galerina gamundiae; Galerina marginata; Galerina nana; Galerina pseudomycenopsis; Galerina vittiformis; Psilocybe cubensis; Psilocybe fimetaria; Psilocybe liniformans; Psilocybe pelliculosa; Psilocybe semilanceata; Psilocybe subfimetaria; Psilocybe zapotecorum
+Cortinarius	Dermocybe	13	Cortinarius albocanus; Cortinarius carneolus; Cortinarius collariatus; Cortinarius egonii; Cortinarius holojanthinus; Cortinarius nahuelbutensis; Cortinarius obscuro-oliveus; Cortinarius olivaceobubalinus; Cortinarius rubrobasalis; Cortinarius subrufus; Cortinarius teraturgus; Cortinarius teresae; Thaxterogaster xiphidipus
+Agaricus	Pholiota	11	Agaricus arvensis; Agaricus augustus; Agaricus bernardii; Agaricus bisporus; Agaricus bitorquis; Agaricus campestris; Agaricus cupreobrunneus; Agaricus langei; Agaricus placomyces; Agaricus porphyrizon; Agaricus xanthodermus
+Hymenochaete	Hyphoderma	10	Hymenochaete attenuata; Hymenochaete cinnamomea; Hymenochaete curtisii; Hymenochaete jobii; Hymenochaete luteobadia; Hymenochaete microcycla; Hymenochaete resupinata; Hymenochaete rheicolor; Hymenochaete rubiginosa; Hymenochaete villosa
+Hyphodontia	Xylodon	9	Hyphodontia alutaria; Hyphodontia arguta; Hyphodontia quercina; Xylodon australis; Xylodon hjortstamii; Xylodon magallanesii; Xylodon patagonicus; Xylodon raduloides; Xylodon spathulatus
+Favolaschia	Mycena	8	Mycena algeriensis; Mycena arcangeliana; Mycena capillaripes; Mycena haematopus; Mycena leptocephala; Mycena olivaceomarginata; Mycena rubromarginata; Mycena sanguinolenta
+Coprinellus	Psathyrella	7	Candolleomyces candolleanus; Coprinellus angulatus; Coprinellus saccharinus; Coprinellus truncorum; Psathyrella atrifolia; Psathyrella laevissima; Tulosesus angulatus
+Daedalea	Trametes	6	Trametes ectypa; Trametes hirsuta; Trametes marianna; Trametes ochracea; Trametes pubescens; Trametes versicolor
+Foraminispora	Ganoderma	6	Ganoderma applanatum; Ganoderma australe; Ganoderma brownii; Ganoderma lobatum; Ganoderma nitidum; Polyporus lipsiensis
+Hydnangium	Laccaria	6	Hydnangium carneum; Laccaria galerinoides; Laccaria laccata; Laccaria longipes; Laccaria ohiensis; Laccaria tetraspora
+Stereum	Xylobolus	6	Stereum gausapatum; Stereum hirsutum; Stereum ochraceoflavum; Stereum rugosum; Stereum sanguinolentum; Xylobolus subpileatus
+Conferticium	Stereum	5	Stereum complicatum; Stereum gausapatum; Stereum hirsutum; Stereum ochraceoflavum; Stereum sanguinolentum
+Crepidotus	Galerina	5	Crepidotus applanatus; Crepidotus crocophyllus; Crepidotus epibryus; Crepidotus mollis; Crepidotus variabilis
+Hypholoma	Protostropharia	5	Hypholoma capnoides; Hypholoma fasciculare; Hypholoma lateritium; Hypholoma myosotis; Protostropharia semiglobata
+Mycena	Roridomyces	5	Mycena alcalina; Mycena capillaripes; Mycena galericulata; Mycena polygramma; Roridomyces austrororidus
+Alnicola	Hebeloma	4	Hebeloma collariatum; Hebeloma mesophaeum; Hebeloma sinapizans; Hebeloma sinuosum
+Boletus	Suillus	4	Suillus granulatus; Suillus grevillei; Suillus lakei; Suillus luteus
+Deconica	Psilocybe	4	Deconica coprophila; Deconica merdaria; Psilocybe argentina; Psilocybe subcoprophila
+Filoboletus	Mycena	4	Mycena epipterygia; Mycena olivaceomarginata; Mycena polygramma; Mycena pura
+Galerina	Gymnopilus	4	Gymnopilus chrysopellus; Gymnopilus junonius; Gymnopilus purpuratus; Gymnopilus ventricosus
+Hygrophorus	Lactarius	4	Lactarius controversus; Lactarius deliciosus; Lactarius pubescens; Lactarius quieticolor
+Mycena	Panellus	4	Mycena discogena; Mycena mucor; Mycena pura; Mycena stylobates
+Mycoacia	Phlebia	4	Mycoacia aurea; Mycoacia fuscoatra; Mycoacia livida; Mycoacia subfascicularis
+Austropaxillus	Gymnopaxillus	3	Austropaxillus boletinoides; Austropaxillus statuum; Gymnopaxillus morchelliformis
+Coprinellus	Hormographiella	3	Coprinellus disseminatus; Coprinellus micaceus; Coprinellus saccharinus
+Entoloma	Nolanea	3	Entoloma nitens; Entoloma sericeum; Entoloma strictius
+Hebeloma	Naucoria	3	Hebeloma collariatum; Hebeloma crustuliniforme; Hebeloma mesophaeum
+Holocotylon	Lycoperdon	3	Lycoperdon excipuliforme; Lycoperdon perlatum; Lycoperdon pratense
+Inocybe	Pseudosperma	3	Athelia arachnoidea; Inocybe fuscata; Inocybe leptocystis
+Lenzites	Trametes	3	Trametes cinnabarina; Trametes gibbosa; Trametes polyzona
+Lyophyllum	Tricholoma	3	Tricholoma argyraceum; Tricholoma scalpturatum; Tricholoma stans
+Peniophora	Phanerochaete	3	Phanerochaete affinis; Phanerochaete australosanguinea; Phanerochaete sordida
+Phlebia	Phlebicolorata	3	Hydnophlebia acanthocystis; Phlebia radiata; Phlebia rufa
+Sutorius	Xerocomellus	3	Boletus chilensis; Boletus putidus; Xerocomellus chrysenteron
+Acanthophysium	Stereum	2	Stereum ochraceoflavum; Stereum vellereum
+Aleurodiscus	Stereum	2	Stereum gausapatum; Stereum vellereum
+Alnicola	Naucoria	2	Naucoria melinoides; Naucoria scolecina
+Amauroderma	Ganoderma	2	Ganoderma adspersum; Ganoderma applanatum
+Amyloflagellula	Marasmius	2	Marasmius epodius; Marasmius oreades
+Antrodia	Fomitopsis	2	Fomitopsis betulina; Fomitopsis modesta
+Armillaria	Guyanagaster	2	Armillaria mellea; Armillaria novae-zelandiae
+Arrhenia	Omphalia	2	Arrhenia antarctica; Arrhenia lobata
+Austropostia	Postia	2	Oligoporus pelliculosus; Postia punctata
+Bjerkandera	Porostereum	2	Bjerkandera fumosa; Porostereum spadiceum
+Bovista	Lycoperdon	2	Bovista pila; Disciseda cervina
+Calvatia	Lycoperdon	2	Calvatia cyathiformis; Calvatia lilacina
+Chroogomphus	Suillus	2	Suillus granulatus; Suillus lakei
+Collybiopsis	Gymnopus	2	Collybiopsis juniperina; Collybiopsis vaillantii
+Coniophora	Sedecula	2	Coniophora arida; Coniophora eremophila
+Coprinellus	Coprinopsis	2	Coprinopsis atramentaria; Narcissea ephemeroides
+Coprinus	Montagnea	2	Coprinus comatus; Montagnea arenaria
+Coprinus	Tulostoma	2	Tulostoma brumale; Tulostoma nanum
+Cruentomycena	Mycena	2	Mycena capillaris; Mycena mucor
+Cystolepiota	Melanophyllum	2	Cystolepiota rosea; Melanophyllum haematospermum
+Dichomitus	Grifola	2	Grifola frondosa; Grifola gargal
+Dictyolus	Hohenbuehelia	2	Hohenbuehelia petaloides; Hohenbuehelia portegna
+Entocybe	Entoloma	2	Entocybe haastii; Entoloma nitidum
+Entoloma	Richoniella	2	Entoloma chilense; Entoloma incanum
+Entomocorticium	Peniophora	2	Peniophora incarnata; Peniophora lycii
+Flavodon	Irpex	2	Irpex lacteus; Irpex latemarginatus
+Fomitiporella	Phellinus	2	Fomitiporella umbrinella; Fulvifomes inermis
+Fulvifomes	Inonotus	2	Fulvifomes rhytiphloeus; Inonotus patouillardii
+Fulvifomes	Phellinus	2	Fulvifomes merrillii; Phellinus rimosus
+Galerina	Pholiota	2	Pholiota scamba; Pholiota spumosa
+Gymnomyces	Russula	2	Russula cerolens; Russula foetens
+Hemipholiota	Pholiota	2	Pholiota baeosperma; Pholiota scamba
+Hortiboletus	Sutorius	2	Hortiboletus rubellus; Xerocomellus chrysenteron
+Hydnoporia	Hymenochaetopsis	2	Hydnoporia tabacina; Hymenochaete rheicolor
+Hypholoma	Stropharia	2	Hypholoma frowardii; Stropharia coronilla
+Hypsizygus	Tricholoma	2	Tricholoma argyraceum; Tricholoma scalpturatum
+Mycena	Phloeomana	2	Hemimycena crispata; Phloeomana hiemalis
+Phanerina	Phanerochaete	2	Phanerochaete sordida; Phanerochaete velutina
+Physisporinus	Rigidoporus	2	Meripilus concrescens; Rigidoporus microporus
+Porpoloma	Tricholoma	2	Porpoloma portentosum; Porpoloma terreum
+Postia	Spongiporus	2	Postia balsamea; Tyromyces leucospongia
+Radulomyces	Trametes	2	Trametes cinnabarina; Trametes sanguinea
+Rhopalogaster	Suillus	2	Suillus grevillei; Suillus tomentosus
+Scytinopogon	Trechispora	2	Trechispora nivea; Trechispora praefocata
+Sebacina	Tremelloscypha	2	Sebacina candida; Sebacina confusa
+Subulicystidium	Trechispora	2	Athelopsis lembospora; Trechispora farinacea
+Abortiporus	Cymatoderma	1	Abortiporus biennis
+Acantholichen	Cora	1	Cora glabrata
+Acanthophysellum	Xylobolus	1	Xylobolus subpileatus
+Agrocybe	Galerina	1	Galerina clavata
+Agrocybe	Kuehneromyces	1	Agrocybe praecox
+Agrocybe	Psilocybe	1	Agrocybe pediades
+Aleurodiscus	Pluteus	1	Pluteus fernandezianus
+Alloexidiopsis	Exidiopsis	1	Alloexidiopsis calcea
+Amyloathelia	Plicaturopsis	1	Amylocorticiellum molle
+Antrodia	Rhodofomes	1	Fomitopsis minutispora
+Antrodiella	Cerrena	1	Cerrena unicolor
+Arcangeliella	Lactarius	1	Lactarius quieticolor
+Armillaria	Clitolyophyllum	1	Armillaria novae-zelandiae
+Armillaria	Desarmillaria	1	Armillaria mellea
+Armillaria	Hymenopellis	1	Armillaria mellea
+Armillaria	Moniliophthora	1	Armillaria umbrinobrunnea
+Atheniella	Mycena	1	Atheniella adonis
+Auricularia	Oliveonia	1	Oliveonia fibrillosa
+Austrogautieria	Hysterangium	1	Hysterangium clathroides
+Bionectria	Clonostachys	1	Cubamyces menziesii
+Boletus	Hongoboletus	1	Boletus loyita
+Boletus	Pulveroboletus	1	Boletus edulis
+Bondarzewia	Stereum	1	Bondarzewia guaitecasensis
+Botryobasidium	Botryohypochnus	1	Botryohypochnus isabellinus
+Bovista	Calvatia	1	Calvatia pachydermica
+Bovista	Globaria	1	Bovista polymorpha
+Bryoperdon	Serpula	1	Serpula lacrymans
+Burgoa	Sistotrema	1	Sistotrema sernanderi
+Butyrea	Steccherinum	1	Steccherinum ochraceum
+Byssomerulius	Ceraceomyces	1	Crystallicutis serpens
+Cabalodontia	Xenasmatella	1	Cabalodontia subcretacea
+Calostoma	Scleroderma	1	Scleroderma nitidum
+Calvatia	Entoloma	1	Calvatia cyathiformis
+Campanella	Marasmius	1	Tetrapyrgos alba
+Cephaloscypha	Lachnella	1	Lachnella villosa
+Ceraceomyces	Irpex	1	Crystallicutis serpens
+Ceraceomyces	Raduliporus	1	Crystallicutis serpens
+Ceratobasidium	Rhizoctonia	1	Rhizoctonia pseudocornigera
+Ceratobasidium	Thanatephorus	1	Rhizoctonia solani
+Cerioporus	Ganoderma	1	Cerioporus varius
+Ceriporia	Meruliopsis	1	Ceriporia reticulata
+Ceriporiopsis	Obba	1	Obba valdiviana
+Ceriporiopsis	Phlebicolorata	1	Aurantiporus albidus
+Chondrostereum	Gloeostereum	1	Chondrostereum purpureum
+Cinereomyces	Obba	1	Obba valdiviana
+Cinereomycetella	Trametes	1	Grifola sordulenta
+Clathrus	Endoclathrus	1	Clathrus columnatus
+Clathrus	Ileodictyon	1	Ileodictyon cibarium
+Clavariadelphus	Ramaria	1	Ramaria molleriana
+Clavogaster	Hypholoma	1	Hypholoma radicosum
+Clavulinopsis	Ramariopsis	1	Clavulinopsis laeticolor
+Clitolyophyllum	Limacella	1	Limacella delicata
+Clitopaxillus	Termitomyces	1	Clitopaxillus alexandri
+Collybiopsis	Marasmiellus	1	Collybiopsis ramealis
+Conocybe	Galerina	1	Conocybe apala
+Coprinopsis	Coprinus	1	Narcissea patouillardii
+Coprinopsis	Crepidotus	1	Crepidotus crocophyllus
+Coprinopsis	Galerina	1	Coprinopsis lagopus
+Coprinopsis	Psathyrella	1	Coprinopsis marcescibilis
+Cora	Dictyonema	1	Cora hawksworthiana
+Cora	Fuscopannaria	1	Cora hawksworthiana
+Coriolopsis	Funalia	1	Coriolopsis gallica
+Crassisporium	Romagnesiella	1	Crassisporium funariophilum
+Crepidotus	Descolea	1	Descolea inferna
+Crepidotus	Marasmius	1	Marasmius oreades
+Crepidotus	Mycena	1	Mycena pura
+Crepidotus	Neopaxillus	1	Crepidotus applanatus
+Crucibulum	Cuphophyllus	1	Crucibulum laeve
+Crustodontia	Phanerochaete	1	Crustodontia chrysocreas
+Cubamyces	Skeletocutis	1	Fomitopsis officinalis
+Cubamyces	Trametes	1	Cubamyces menziesii
+Cuphophyllus	Tricholoma	1	Cuphophyllus recurvatus
+Cylindrobasidium	Physalacria	1	Cylindrobasidium evolvens
+Cystolepiota	Lepiota	1	Lepiota cristata
+Daedalea	Fomitopsis	1	Fomitopsis modesta
+Deconica	Gymnopilus	1	Gymnopilus subdryophilus
+Deconica	Kuehneromyces	1	Psilocybe subcoprophila
+Dendrocorticiopsis	Dendrocorticium	1	Punctularia strigosozonata
+Dermoloma	Hydropus	1	Dermoloma josserandii
+Dichomitus	Trametes	1	Trametes cinnabarina
+Dichostereum	Vararia	1	Dichostereum rhodosporum
+Dictyophora	Phallus	1	Phallus impudicus
+Disciseda	Lycoperdon	1	Disciseda cervina
+Disciseda	Macrolepiota	1	Macrolepiota bonaerensis
+Donkioporia	Trametes	1	Trametes versicolor
+Earliella	Ganoderma	1	Earliella scabrosa
+Earliella	Porogramme	1	Earliella scabrosa
+Eichleriella	Exidia	1	Exidia glandulosa
+Eichleriella	Exidiopsis	1	Eichleriella delicata
+Endoclathrus	Protubera	1	Ileodictyon gracile
+Entoloma	Lyophyllum	1	Entoloma pleopodium
+Fomitiporella	Inocutis	1	Inocutis dryophila
+Fomitiporia	Neophellinus	1	Phellinus livescens
+Fomitiporia	Phellinus	1	Fomitiporia chilensis
+Galerina	Hebeloma	1	Hebeloma crustuliniforme
+Galerina	Inocybe	1	Inocybe amethystina
+Galerina	Macrolepiota	1	Macrolepiota mastoidea
+Galerina	Pleuroflammula	1	Pleuroflammula croceosanguinea
+Ganoderma	Haddowia	1	Ganoderma philippii
+Ganoderma	Perenniporia	1	Ganoderma philippii
+Gautieria	Ramaria	1	Ramaria patagonica
+Gelatinofungus	Rhizochaete	1	Rhizochaete filamentosa
+Geliporus	Hyphodermella	1	Hyphodermella corrugata
+Gliophorus	Hygrocybe	1	Gliophorus psittacinus
+Gloeophyllum	Neolentinus	1	Gloeophyllum abietinum
+Gloeophyllum	Osmoporus	1	Gloeophyllum protractum
+Gloeosoma	Stereodiscus	1	Gloeosoma vitellinum
+Grammothele	Picipes	1	Earliella scabrosa
+Grifola	Radulomyces	1	Grifola frondosa
+Gymnopus	Paramycetinis	1	Gymnopus erythropus
+Gymnopus	Rhodocollybia	1	Rhodocollybia butyracea
+Hallingea	Hymenogaster	1	Hallingea purpurea
+Heimiomyces	Xeromphalina	1	Xeromphalina tenuipes
+Hemimycena	Mycena	1	Phloeomana speirea
+Homophron	Marasmius	1	Marasmius oreades
+Hortiboletus	Xerocomellus	1	Hortiboletus rubellus
+Hydnoporia	Phellinus	1	Pseudoinonotus crustosus
+Hydropus	Porotheleum	1	Hydropus funebris
+Hyphoderma	Mutatoderma	1	Hyphoderma setigerum
+Hyphoderma	Peniophorella	1	Peniophorella pertenuis
+Hyphodontia	Kneiffiella	1	Kneiffiella barba-jovis
+Hypholoma	Pholiota	1	Pholiota spumosa
+Ileodictyon	Protubera	1	Ileodictyon gracile
+Lactifluus	Russula	1	Russula fuegiana
+Laetisaria	Lawreymyces	1	Laetisaria fuciformis
+Laetisaria	Limonomyces	1	Laetisaria fuciformis
+Lanmaoa	Sutorius	1	Boletus loyita
+Lentinus	Polyporus	1	Lentinus scleropus
+Leucoagaricus	Leucocoprinus	1	Leucocoprinus leucothites
+Leucoagaricus	Macrolepiota	1	Macrolepiota procera
+Lycoperdon	Morganella	1	Lycoperdon asperum
+Lyomyces	Xylodon	1	Lyomyces sambuci
+Lyophyllum	Tephrocybe	1	Lyophyllum decastes
+Lyophyllum	Xeromphalina	1	Cuphophyllus adonis
+Macrocystidia	Phanerochaete	1	Macrocystidia cucumis
+Macrolepiota	Phanerochaete	1	Laetiporus portentosus
+Marasmiellus	Resupinatus	1	Resupinatus niger
+Marasmius	Metacampanella	1	Metacampanella dendrophora
+Marasmius	Trametes	1	Rhodocollybia prolixa
+Meripilus	Physisporinus	1	Meripilus concrescens
+Metacampanella	Tetrapyrgos	1	Tetrapyrgos nigripes
+Metuloidea	Steccherinum	1	Steccherinum polycystidiferum
+Mycena	Resinomycena	1	Mycena mucor
+Neoboletus	Pulveroboletus	1	Butyriboletus loyo
+Nidulariopsis	Sphaerobolus	1	Sphaerobolus stellatus
+Ophiostoma	Simplicillium	1	Geastrum floriforme
+Oxyporus	Rigidoporus	1	Rigidoporus microporus
+Panellus	Sarcomyxa	1	Panellus mitis
+Phaeoclavulina	Ramaria	1	Phaeoclavulina campoi
+Phaeophlebiopsis	Phlebiopsis	1	Phlebiopsis friesii
+Phanerochaete	Rhizochaete	1	Rhizochaete brunnea
+Phellinus	Phylloporia	1	Phylloporia boldo
+Phellinus	Tubulicrinis	1	Pseudoinonotus crustosus
+Phlebia	Phlebiodontia	1	Hydnophlebia acanthocystis
+Phlebiopsis	Piloderma	1	Coniophora puteana
+Picipes	Polyporus	1	Picipes austroandinus
+Postia	Skeletocutis	1	Fomitopsis officinalis
+Pseudophylloporus	Pulveroboletus	1	Phlebopus beniensis
+Psilocybe	Xeromphalina	1	Xeromphalina austroandina
+Punctularia	Vuilleminia	1	Punctularia strigosozonata
+Ramariopsis	Trametes	1	Ramariopsis subtilis
+Rhizoctonia	Thanatephorus	1	Rhizoctonia solani
+Rhizopogon	Suillus	1	Rhizopogon roseolus
+Scytinostroma	Vararia	1	Scytinostroma decidens
+Suillellus	Sutorius	1	Butyriboletus loyo
+Thelephora	Tomentella	1	Thelephora terrestris
+Tricholoma	Tubaria	1	Crepidotus crocophyllus
+Tylopilus	Xerocomellus	1	Phlebopus beniensis
+Xerocomellus	Xerocomus	1	Xerocomellus ripariellus

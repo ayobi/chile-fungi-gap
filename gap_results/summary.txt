@@ -1,0 +1,49 @@
+mycoBaseCL reference gap
+============================================================
+Catalogue rows: 6546
+  below species rank, left out: 247
+  dubious species records, left out: 264
+  rows merged into a species already listed: 3
+  names I could not read: 0
+Species compared: 6032
+
+References
+  unite_full: 2380762 sequences, 2380762 fungal, 906690 with a species name, 53073 distinct species (0 unreadable headers)
+    written like Genus_epithet_sp: 904189 sequences; 52962 species appear only that way
+    first names read: Peniophora albobadia, Thelephora eucoerulea, Thelephora olivaceobrunnea
+  eukaryome: 1877003 sequences, 1076870 fungal, 164471 with a species name, 50621 distinct species (0 unreadable headers)
+    written like Genus_epithet_sp: 0 sequences; 0 species appear only that way
+    first names read: Aldinomyces tarquinii, Amoeboaphelidium protococcarum, Aphelidium desmodesmi
+  NCBI synonyms: used
+
+Result, all references together
+  exact       same name found                  2719   45.1%
+  synonym     found under a synonym              92    1.5%
+  accession   linked sequence is there           32    0.5%
+  name_issue  similar name found, check it      119    2.0%
+  weak_hint   weak hint only                    411    6.8%
+  none        nothing found                    2659   44.1%
+
+Covered (first three rows):       2843   47.1%
+Not covered, lowest estimate:     2659   44.1%   (none)
+Not covered, highest estimate:    3189   52.9%   (none + both kinds of hint)
+Of the covered, matched only by a Genus_epithet_sp name: 211
+
+THE NUMBER FOR THE MAIN IDEA
+Species with nothing found whose genus IS in a reference: 2267
+  (these are the ones an 'absent' sequence could point to)
+Species with nothing found and no genus either: 392
+Of those with nothing found, name known to NCBI: 342
+
+By reference (exact / synonym / accession / name_issue / weak_hint / none)
+  unite_full: 2624 / 134 / 31 / 115 / 411 / 2717
+  eukaryome: 2469 / 130 / 26 / 150 / 418 / 2839
+
+Catalogue accessions found in the references: 567 of 1278
+  name there is: same 481, synonym 50, different 36, unnamed 162
+
+Input files (sha256)
+  8e29fe8539faa28572aab9c7f630ac4b43c12c704c2b96160622686ce9356069  mycoBaseCL.tsv
+  081ffb6d5121c87278e05918a7b268052353124d7ec26e74a90e11fa49df3daa  UNITE_public_20.11.2026.fasta.gz
+  690ea93f7474e4e5120ee844d675f8af549cbed69d1fed79cd2a60d0e261e2df  General_EUK_ITS_v2.1.fasta
+  cd50abf874e01b7cd475eb667fdd9d2dee8a0bc8ec76104488f00a7cc4f54919  taxdump.tar.gz

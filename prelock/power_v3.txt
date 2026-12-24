@@ -1,0 +1,28 @@
+Agaricomycetes: 1456 listed species in 392 genera; 461 gap species in 134 genera
+
+  group               genera  species   gap  gap share
+  ground_saprotroph      126      553   192     35%
+  other                   29       59    11     19%
+  root_partner            46      376   135     36%
+  wood_saprotroph        191      468   123     26%
+
+Simulated main test (p <= 0.05), 1000 surveys per cell
+clusters  true share   main test says yes   if lifestyle is ignored
+      50          0%                   5%                        5%
+      50         25%                  25%                       24%
+      50         50%                  61%                       61%
+      50         75%                  91%                       90%
+     100          0%                   6%                        6%
+     100         25%                  36%                       36%
+     100         50%                  80%                       80%
+     100         75%                  98%                       98%
+     200          0%                   5%                        5%
+     200         25%                  49%                       49%
+     200         50%                  96%                       96%
+     200         75%                 100%                      100%
+     400          0%                   5%                        4%
+     400         25%                  68%                       70%
+     400         50%                 100%                      100%
+     400         75%                 100%                      100%
+
+Rows with true share 0% are false alarms and should be close to 5%.

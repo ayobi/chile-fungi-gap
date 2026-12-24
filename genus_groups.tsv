@@ -1,0 +1,1815 @@
+genus	group	primary_lifestyle	class	family	source	in_second_test
+Abortiporus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Podoscyphaceae	FungalTraits	no
+Abrothallus	other	lichen_parasite	Dothideomycetes	Abrothallaceae	FungalTraits	no
+Absidia	ground_saprotroph	soil_saprotroph	Mucoromycetes	Cunninghamellaceae	FungalTraits	no
+Acanthobasidium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Stereaceae	FungalTraits	no
+Acanthostigma	wood_saprotroph	wood_saprotroph	Dothideomycetes	Tubeufiaceae	FungalTraits	yes
+Acarospora	other	lichenized	Lecanoromycetes	Acarosporaceae	FungalTraits	no
+Acaulospora	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Diversisporaceae	FungalTraits	yes
+Acolium	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Acremonium	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Bionectriaceae	FungalTraits	yes
+Acrocordia	other	lichenized	Dothideomycetes	Monoblastiaceae	FungalTraits	no
+Acrostalagmus	other	foliar_endophyte	Sordariomycetes	Hypocreaceae	FungalTraits	no
+Actidium	ground_saprotroph	litter_saprotroph	Dothideomycetes	Mytilinidiaceae	FungalTraits	yes
+Actinomucor	ground_saprotroph	soil_saprotroph	Mucoromycetes	Mucoraceae	FungalTraits	no
+Actinothecium	other	plant_pathogen	Incertae sedis	Incertae sedis	FungalTraits	no
+Actinothyrium	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rhytismataceae	FungalTraits	yes
+Aculeastrum	other		Pucciniomycetes	Coleosporiaceae	family guess (7 of 7 genera)	no
+Adelolecia	other	lichenized	Lecanoromycetes	Lecanoraceae	FungalTraits	no
+Adelphella	wood_saprotroph	wood_saprotroph	Pezizomycetes	Pezizaceae	FungalTraits	yes
+Aecidium	other	plant_pathogen	Pucciniomycetes	Pucciniaceae	FungalTraits	no
+Agaricus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Agonimia	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Agroathelia	other		Agaricomycetes	Amylocorticiaceae	decision	no
+Agrocybe	ground_saprotroph	soil_saprotroph	Agaricomycetes	Strophariaceae	FungalTraits	no
+Agyrium	ground_saprotroph	unspecified_saprotroph	Lecanoromycetes	Agyriaceae	FungalTraits	no
+Alatospora	ground_saprotroph	litter_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Albifimbria	ground_saprotroph	soil_saprotroph	Sordariomycetes	Stachybotryaceae	FungalTraits	yes
+Alectoria	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Aleuria	ground_saprotroph	soil_saprotroph	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Aleurina	root_partner	ectomycorrhizal	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Aleurocystidiellum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Stereaceae	FungalTraits	no
+Alloanthostomella	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	yes
+Alloeutypa	other		Sordariomycetes	Diatrypaceae	family guess (14 of 21 genera)	no
+Alloexidiopsis	wood_saprotroph		Agaricomycetes	Auriculariaceae	family guess (17 of 17 genera)	no
+Allographa	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Alternaria	other	plant_pathogen	Dothideomycetes	Pleosporaceae	FungalTraits	no
+Alyxoria	other	lichenized	Arthoniomycetes	Lecanographaceae	FungalTraits	no
+Amandinea	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Amanita	root_partner	ectomycorrhizal	Agaricomycetes	Amanitaceae	FungalTraits	no
+Amauroascus	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Onygenaceae	FungalTraits	yes
+Ambispora	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Ambisporaceae	FungalTraits	yes
+Ambrosiozyma	wood_saprotroph	wood_saprotroph	Saccharomycetes	Saccharomycopsidaceae	FungalTraits	no
+Ameghiniella	wood_saprotroph	wood_saprotroph	Leotiomycetes	Cordieritidaceae	FungalTraits	yes
+Amerosporium	other	plant_pathogen	Leotiomycetes	Sclerotiniaceae	FungalTraits	no
+Amniculicola	wood_saprotroph	wood_saprotroph	Dothideomycetes	Amniculicolaceae	FungalTraits	yes
+Amorphotheca	ground_saprotroph	unspecified_saprotroph	Leotiomycetes	Amorphothecaceae	FungalTraits	yes
+Amphinema	root_partner	ectomycorrhizal	Agaricomycetes	Atheliaceae	FungalTraits	no
+Amphisphaeria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Amphisphaeriaceae	FungalTraits	yes
+Amylascus	root_partner	ectomycorrhizal	Pezizomycetes	Pezizaceae	FungalTraits	yes
+Amyloathelia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Amylocorticiaceae	FungalTraits	no
+Amylocarpus	wood_saprotroph	wood_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Amylocorticiellum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Amylocorticiaceae	FungalTraits	no
+Amylocorticium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Amylocorticiaceae	FungalTraits	no
+Amyloporia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Fomitopsidaceae	FungalTraits	no
+Anaptychia	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Anguillospora	other	plant_pathogen	Dothideomycetes	Amniculicolaceae	FungalTraits	no
+Anisomeridium	other	lichenized	Dothideomycetes	Monoblastiaceae	FungalTraits	no
+Annulohypoxylon	wood_saprotroph	wood_saprotroph	Sordariomycetes	Hypoxylaceae	FungalTraits	yes
+Antennaria	other		Dothideomycetes	Metacapnodiaceae	family guess (3 of 3 genera)	no
+Antennariella	other	sooty_mold	Dothideomycetes	Capnodiaceae	FungalTraits	no
+Anthostoma	other	plant_pathogen	Sordariomycetes	Diatrypaceae	FungalTraits	no
+Anthostomella	other	foliar_endophyte	Sordariomycetes	Xylariaceae	FungalTraits	no
+Anthracobia	ground_saprotroph	soil_saprotroph	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Anthracocystis	other	plant_pathogen	Ustilaginomycetes	Ustilaginaceae	FungalTraits	no
+Anthracoderma	undecided		Incertae sedis	Incertae sedis	no answer	no
+Anthracoidea	other	plant_pathogen	Ustilaginomycetes	Anthracoideaceae	FungalTraits	no
+Anthracophyllum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Omphalotaceae	FungalTraits	no
+Antrodia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Fomitopsidaceae	FungalTraits	no
+Anungitea	other	plant_pathogen	Dothideomycetes	Venturiaceae	FungalTraits	no
+Anzia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Aparaphysaria	ground_saprotroph	soil_saprotroph	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Aphanoascus	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Onygenaceae	FungalTraits	yes
+Apiospora	other	plant_pathogen	Sordariomycetes	Apiosporaceae	FungalTraits	no
+Apiotrichum	ground_saprotroph	soil_saprotroph	Tremellomycetes	Trichosporonaceae	FungalTraits	yes
+Aposphaeria	wood_saprotroph	wood_saprotroph	Dothideomycetes	Melanommataceae	FungalTraits	yes
+Appendichordella	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Appendiculella	other	plant_pathogen	Sordariomycetes	Meliolaceae	FungalTraits	no
+Aquanectria	ground_saprotroph	litter_saprotroph	Sordariomycetes	Nectriaceae	FungalTraits	yes
+Arachnion	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Arambarria	other	plant_pathogen	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Araucasphaeria	other	plant_pathogen	Dothideomycetes	Teratosphaeriaceae	FungalTraits	no
+Archaeospora	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Archaeosporaceae	FungalTraits	yes
+Arenariomyces	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Armillaria	ground_saprotroph	litter_saprotroph	Agaricomycetes	Physalacriaceae	FungalTraits	no
+Arnium	ground_saprotroph	dung_saprotroph	Sordariomycetes	Incertae sedis	FungalTraits	no
+Arrhenia	ground_saprotroph	litter_saprotroph	Agaricomycetes	Hygrophoraceae	FungalTraits	no
+Arthonia	other	lichenized	Arthoniomycetes	Arthoniaceae	FungalTraits	no
+Arthoniactis	other		Arthoniomycetes	Roccellaceae	family guess (42 of 42 genera)	no
+Arthopyrenia	other	lichenized	Dothideomycetes	Trypetheliaceae	FungalTraits	no
+Arthothelium	other	lichenized	Arthoniomycetes	Arthoniaceae	FungalTraits	no
+Arthrobotrys	other	animal_parasite	Orbiliomycetes	Arthrobotryaceae	FungalTraits	no
+Arthroderma	other	animal_parasite	Eurotiomycetes	Arthrodermataceae	FungalTraits	no
+Arthrographis	ground_saprotroph	unspecified_saprotroph	Dothideomycetes	Eremomycetaceae	FungalTraits	yes
+Arthrorhaphis	other	lichenized	Lecanoromycetes	Arthrorhaphidaceae	FungalTraits	no
+Artomyces	wood_saprotroph	wood_saprotroph	Agaricomycetes	Auriscalpiaceae	FungalTraits	no
+Aschersonia	other	animal_parasite	Sordariomycetes	Clavicipitaceae	FungalTraits	no
+Ascobolus	ground_saprotroph	litter_saprotroph	Pezizomycetes	Ascobolaceae	FungalTraits	yes
+Ascochyta	other	plant_pathogen	Dothideomycetes	Didymellaceae	FungalTraits	no
+Ascocoryne	wood_saprotroph	wood_saprotroph	Leotiomycetes	Gelatinodiscaceae	FungalTraits	yes
+Ascodichaena	other	plant_pathogen	Leotiomycetes	Ascodichaenaceae	FungalTraits	no
+Ascoidea	other	nectar/tap_saprotroph	Saccharomycetes	Ascoideaceae	FungalTraits	no
+Ascophanus	ground_saprotroph	dung_saprotroph	Leotiomycetes	Thelebolaceae	FungalTraits	no
+Ascotricha	ground_saprotroph	soil_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	yes
+Ascotrichella	ground_saprotroph	dung_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	no
+Aspergillus	ground_saprotroph	unspecified_saprotroph	Eurotiomycetes	Aspergillaceae	FungalTraits	yes
+Asperisporium	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Aspicilia	other	lichenized	Lecanoromycetes	Megasporaceae	FungalTraits	no
+Aspiciliopsis	other	lichenized	Lecanoromycetes	Trapeliaceae	FungalTraits	no
+Aspidopyrenis	other		Lecanoromycetes	Thelenellaceae	family guess (3 of 3 genera)	no
+Aspidothelium	other	lichenized	Lecanoromycetes	Thelenellaceae	FungalTraits	no
+Asterella	other		Dothideomycetes	Asterinaceae	family guess (19 of 19 genera)	no
+Asteridiella	other	plant_pathogen	Sordariomycetes	Meliolaceae	FungalTraits	no
+Asterina	other	epiphyte	Dothideomycetes	Asterinaceae	FungalTraits	no
+Asteroma	other	plant_pathogen	Sordariomycetes	Gnomoniaceae	FungalTraits	no
+Asteromella	other	plant_pathogen	Dothideomycetes	Incertae sedis	FungalTraits	no
+Asteromyces	ground_saprotroph	unspecified_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Asterostomella	other	plant_pathogen	Dothideomycetes	Asterinaceae	FungalTraits	no
+Asterothyrium	other	lichenized	Lecanoromycetes	Gomphillaceae	FungalTraits	no
+Astraeus	root_partner	ectomycorrhizal	Agaricomycetes	Diplocystidiaceae	FungalTraits	no
+Astrosphaeriella	wood_saprotroph	wood_saprotroph	Dothideomycetes	Astrosphaeriellaceae	FungalTraits	yes
+Astrothelium	other	lichenized	Dothideomycetes	Trypetheliaceae	FungalTraits	no
+Athallia	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Athelia	other	lichen_parasite	Agaricomycetes	Atheliaceae	FungalTraits	no
+Athelopsis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Atheliaceae	FungalTraits	no
+Atheniella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Mycenaceae	FungalTraits	no
+Atlantiporus	wood_saprotroph		Agaricomycetes	Laetiporaceae	family guess (2 of 3 genera)	no
+Atopospora	other	plant_pathogen	Dothideomycetes	Venturiaceae	FungalTraits	no
+Atractiella	ground_saprotroph	unspecified_saprotroph	Atractiellomycetes	Phleogenaceae	FungalTraits	no
+Atronectria	other	lichen_parasite	Sordariomycetes	Niessliaceae	FungalTraits	no
+Aulographina	other	plant_pathogen	Dothideomycetes	Teratosphaeriaceae	FungalTraits	no
+Aulographum	ground_saprotroph	litter_saprotroph	Dothideomycetes	Aulographaceae	FungalTraits	yes
+Aurantiopileus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Meruliaceae	FungalTraits	no
+Aureobasidium	other	sooty_mold	Dothideomycetes	Saccotheciaceae	FungalTraits	no
+Austrobasidium	other	plant_pathogen	Exobasidiomycetes	Exobasidiaceae	FungalTraits	no
+Austrocenangium	wood_saprotroph	wood_saprotroph	Leotiomycetes	Cordieritidaceae	FungalTraits	yes
+Austrolecia	other	lichenized	Lecanoromycetes	Catillariaceae	FungalTraits	no
+Austromelanelixia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Austroomphaliaster	ground_saprotroph	soil_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Austroparmeliella	other		Lecanoromycetes	Pannariaceae	family guess (34 of 34 genera)	no
+Austroparmelina	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Austropaxillus	root_partner	ectomycorrhizal	Agaricomycetes	Serpulaceae	FungalTraits	no
+Austroplaca	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Austroroccella	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Bachmanniomyces	other	lichen_parasite	Incertae sedis	Incertae sedis	FungalTraits	no
+Bacidia	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Bacidina	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Bactrodesmium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Incertae sedis	FungalTraits	yes
+Bactrospora	other	lichenized	Arthoniomycetes	Incertae sedis	FungalTraits	no
+Baeomyces	other	lichenized	Lecanoromycetes	Baeomycetaceae	FungalTraits	no
+Bagliettoa	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Balansia	other	foliar_endophyte	Sordariomycetes	Clavicipitaceae	FungalTraits	no
+Balansiopsis	other		Sordariomycetes	Clavicipitaceae	family guess (51 of 56 genera)	no
+Bapalmuia	other	lichenized	Lecanoromycetes	Byssolomataceae	FungalTraits	no
+Basidiodendron	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Basidopus	ground_saprotroph		Agaricomycetes	Mycenaceae	decision	no
+Batkoa	other	animal_parasite	Entomophthoromycetes	Entomophthoraceae	FungalTraits	no
+Battarrea	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Beauveria	other	animal_parasite	Sordariomycetes	Cordycipitaceae	FungalTraits	no
+Bellemerea	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Belonium	undecided		Leotiomycetes	Ploettnerulaceae	no answer	no
+Bertia	wood_saprotroph	wood_saprotroph	Sordariomycetes	Bertiaceae	FungalTraits	yes
+Biatora	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Biatorina	other		Lecanoromycetes	Ramalinaceae	family guess (42 of 42 genera)	no
+Biatoropsis	other	lichen_parasite	Tremellomycetes	Incertae sedis	FungalTraits	no
+Bibbya	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Biconiosporella	wood_saprotroph	wood_saprotroph	Sordariomycetes	Incertae sedis	FungalTraits	yes
+Bipolaris	other	plant_pathogen	Dothideomycetes	Pleosporaceae	FungalTraits	no
+Biscogniauxia	wood_saprotroph	wood_saprotroph	Sordariomycetes	Graphostromataceae	FungalTraits	yes
+Bisifusarium	ground_saprotroph	litter_saprotroph	Sordariomycetes	Nectriaceae	FungalTraits	yes
+Bisporella	wood_saprotroph	wood_saprotroph	Leotiomycetes	Helotiaceae	FungalTraits	yes
+Bivallum	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rhytismataceae	FungalTraits	yes
+Bjerkandera	wood_saprotroph	wood_saprotroph	Agaricomycetes	Phanerochaetaceae	FungalTraits	no
+Blastenia	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Blennoria	undecided		Incertae sedis	Incertae sedis	no answer	no
+Blennothallia	other	lichenized	Lecanoromycetes	Collemataceae	FungalTraits	no
+Blumeria	other	plant_pathogen	Leotiomycetes	Erysiphaceae	FungalTraits	no
+Blumeriella	other	plant_pathogen	Leotiomycetes	Drepanopezizaceae	FungalTraits	no
+Bogoriella	other	lichenized	Dothideomycetes	Trypetheliaceae	FungalTraits	no
+Bolbitius	ground_saprotroph	dung_saprotroph	Agaricomycetes	Bolbitiaceae	FungalTraits	no
+Boletus	root_partner	ectomycorrhizal	Agaricomycetes	Boletaceae	FungalTraits	no
+Bombardia	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Bombardiaceae	FungalTraits	yes
+Bombyliospora	other		Lecanoromycetes	Megalosporaceae	family guess (3 of 3 genera)	no
+Bondarzewia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Bondarzewiaceae	FungalTraits	no
+Botryobasidium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Botryobasidiaceae	FungalTraits	no
+Botryodiplodia	undecided		Sordariomycetes	Incertae sedis	no answer	no
+Botryosphaeria	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Botryotrichum	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Chaetomiaceae	FungalTraits	yes
+Botrytis	other	plant_pathogen	Leotiomycetes	Sclerotiniaceae	FungalTraits	no
+Bovista	ground_saprotroph	soil_saprotroph	Agaricomycetes	Lycoperdaceae	FungalTraits	no
+Bovistella	ground_saprotroph	soil_saprotroph	Agaricomycetes	Lycoperdaceae	FungalTraits	no
+Brefeldiella	other	epiphyte	Dothideomycetes	Trichopeltinaceae	FungalTraits	no
+Brettanomyces	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Brevicellicium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hydnodontaceae	FungalTraits	no
+Briancoppinsia	other	lichen_parasite	Arthoniomycetes	Arthoniaceae	FungalTraits	no
+Brigantiaea	other	lichenized	Lecanoromycetes	Brigantiaeaceae	FungalTraits	no
+Bryobilimbia	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Bryochiton	other	plant_pathogen	Dothideomycetes	Pseudoperisporiaceae	FungalTraits	no
+Bryoplaca	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Bryoria	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Bryoscyphus	other	plant_pathogen	Leotiomycetes	Helotiaceae	FungalTraits	no
+Bryostigma	other	lichenized	Arthoniomycetes	Incertae sedis	FungalTraits	no
+Buellia	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Buelliella	other	lichen_parasite	Dothideomycetes	Incertae sedis	FungalTraits	no
+Bulbothrix	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Bulgaria	wood_saprotroph	wood_saprotroph	Leotiomycetes	Phacidiaceae	FungalTraits	yes
+Bulgariella	wood_saprotroph	wood_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Bunodophoron	other	lichenized	Lecanoromycetes	Sphaerophoraceae	FungalTraits	no
+Butlerelfia	other	plant_pathogen	Agaricomycetes	Atheliaceae	FungalTraits	no
+Byssocaulon	other		Arthoniomycetes	Chrysotrichaceae	family guess (3 of 3 genera)	no
+Byssoloma	other	lichenized	Lecanoromycetes	Byssolomataceae	FungalTraits	no
+Byssomerulius	wood_saprotroph	wood_saprotroph	Agaricomycetes	Irpicaceae	FungalTraits	no
+Byssonectria	ground_saprotroph	litter_saprotroph	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Cabalodontia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Steccherinaceae	FungalTraits	no
+Cadophora	ground_saprotroph	litter_saprotroph	Leotiomycetes	Ploettnerulaceae	FungalTraits	yes
+Caeoma	other	plant_pathogen	Pucciniomycetes	Pucciniaceae	FungalTraits	no
+Calathella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Marasmiaceae	FungalTraits	no
+Caliciopsis	other	plant_pathogen	Eurotiomycetes	Coryneliaceae	FungalTraits	no
+Calicium	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Callistosporium	ground_saprotroph	soil_saprotroph	Agaricomycetes	Callistosporiaceae	FungalTraits	no
+Calocera	wood_saprotroph	wood_saprotroph	Dacrymycetes	Dacrymycetaceae	FungalTraits	no
+Calogaya	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Calonectria	other	plant_pathogen	Sordariomycetes	Nectriaceae	FungalTraits	no
+Calopadia	other	lichenized	Lecanoromycetes	Byssolomataceae	FungalTraits	no
+Caloplaca	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Calosphaeria	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Calosphaeriaceae	FungalTraits	yes
+Calospora	wood_saprotroph	wood_saprotroph	Sordariomycetes	Melanconidaceae	FungalTraits	yes
+Calothyrium	other		Dothideomycetes	Microthyriaceae	family guess (8 of 12 genera)	no
+Calvatia	ground_saprotroph	soil_saprotroph	Agaricomycetes	Lycoperdaceae	FungalTraits	no
+Calycella	wood_saprotroph	wood_saprotroph	Leotiomycetes	Helotiaceae	FungalTraits	yes
+Calycidium	other	lichenized	Lecanoromycetes	Sphaerophoraceae	FungalTraits	no
+Calycina	wood_saprotroph	wood_saprotroph	Leotiomycetes	Pezizellaceae	FungalTraits	yes
+Calyptella	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Camarophyllus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Hygrophoraceae	FungalTraits	no
+Camarosporium	other	foliar_endophyte	Dothideomycetes	Camarosporiaceae	FungalTraits	no
+Camarosporulum	undecided		Incertae sedis	Incertae sedis	no answer	no
+Camarotella	other	plant_pathogen	Sordariomycetes	Phyllachoraceae	FungalTraits	no
+Campanella	ground_saprotroph	litter_saprotroph	Agaricomycetes	Campanellaceae	FungalTraits	no
+Campoa	other	plant_pathogen	Dothideomycetes	Parmulariaceae	FungalTraits	no
+Camposporium	wood_saprotroph	wood_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Camptomeris	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Campylospora	ground_saprotroph	litter_saprotroph	Sordariomycetes	Campylosporaceae	FungalTraits	yes
+Candelaria	other	lichenized	Candelariomycetes	Candelariaceae	FungalTraits	no
+Candelariella	other	lichenized	Candelariomycetes	Candelariaceae	FungalTraits	no
+Candida	other	nectar/tap_saprotroph	Pichiomycetes	Debaryomycetaceae	FungalTraits	no
+Candolleomyces	wood_saprotroph		Agaricomycetes	Psathyrellaceae	decision	no
+Cannonia	wood_saprotroph	wood_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	yes
+Canoparmelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Cantharomyces	other	animal_parasite	Laboulbeniomycetes	Laboulbeniaceae	FungalTraits	no
+Capitotricha	wood_saprotroph	wood_saprotroph	Leotiomycetes	Lachnaceae	FungalTraits	yes
+Capnodinula	other		Dothideomycetes	Pseudoperisporiaceae	family guess (6 of 6 genera)	no
+Capnodium	other	sooty_mold	Dothideomycetes	Capnodiaceae	FungalTraits	no
+Caprettia	other	lichenized	Dothideomycetes	Monoblastiaceae	FungalTraits	no
+Capronia	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Herpotrichiellaceae	FungalTraits	yes
+Carbonea	other	lichenized	Lecanoromycetes	Lecanoraceae	FungalTraits	no
+Casaresia	ground_saprotroph	unspecified_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Catapyrenium	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Catastoma	ground_saprotroph		Agaricomycetes	Agaricaceae	family guess (78 of 81 genera)	no
+Catenarina	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Catharinia	other		Lecanoromycetes	Thelenellaceae	family guess (3 of 3 genera)	no
+Catillaria	other	lichenized	Lecanoromycetes	Catillariaceae	FungalTraits	no
+Catolechia	other	lichenized	Lecanoromycetes	Rhizocarpaceae	FungalTraits	no
+Cejpia	ground_saprotroph	litter_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Cenangium	other	foliar_endophyte	Leotiomycetes	Cenangiaceae	FungalTraits	no
+Cenococcum	root_partner	ectomycorrhizal	Dothideomycetes	Gloniaceae	FungalTraits	yes
+Cenozosia	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Cephalotelium	other		Pucciniomycetes	Raveneliaceae	family guess (28 of 28 genera)	no
+Cephalotrichum	ground_saprotroph	soil_saprotroph	Sordariomycetes	Microascaceae	FungalTraits	yes
+Ceratellopsis	ground_saprotroph	litter_saprotroph	Agaricomycetes	Gomphaceae	FungalTraits	no
+Ceratocystiopsis	wood_saprotroph	wood_saprotroph	Sordariomycetes	Ophiostomataceae	FungalTraits	yes
+Ceratocystis	other	plant_pathogen	Sordariomycetes	Ceratocystidaceae	FungalTraits	no
+Cercophora	ground_saprotroph	dung_saprotroph	Sordariomycetes	Neoschizotheciaceae	FungalTraits	no
+Cercospora	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Cerioporus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Polyporaceae	FungalTraits	no
+Ceriosporopsis	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Ceriporia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Irpicaceae	FungalTraits	no
+Ceriporiopsis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Meruliaceae	FungalTraits	no
+Cerotelium	other	plant_pathogen	Pucciniomycetes	Phakopsoraceae	FungalTraits	no
+Cerrena	wood_saprotroph	wood_saprotroph	Agaricomycetes	Cerrenaceae	FungalTraits	no
+Cetraria	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Cetrariella	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Cetraspora	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Racocetraceae	FungalTraits	yes
+Cetrelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Ceuthospora	other	plant_pathogen	Leotiomycetes	Phacidiaceae	FungalTraits	no
+Chaenotheca	other	lichenized	Coniocybomycetes	Coniocybaceae	FungalTraits	no
+Chaenothecopsis	ground_saprotroph	unspecified_saprotroph	Eurotiomycetes	Mycocaliciaceae	FungalTraits	yes
+Chaetocladium	ground_saprotroph	soil_saprotroph	Mucoromycetes	Mucoraceae	FungalTraits	no
+Chaetodiplodia	other	plant_pathogen	Dothideomycetes	Didymellaceae	FungalTraits	no
+Chaetomella	ground_saprotroph	litter_saprotroph	Leotiomycetes	Chaetomellaceae	FungalTraits	yes
+Chaetomium	ground_saprotroph	litter_saprotroph	Sordariomycetes	Chaetomiaceae	FungalTraits	yes
+Chaetophoma	other	plant_pathogen	Incertae sedis	Incertae sedis	FungalTraits	no
+Chaetoporus	wood_saprotroph		Agaricomycetes	Steccherinaceae	family guess (23 of 23 genera)	no
+Chaetotyphula	ground_saprotroph	litter_saprotroph	Agaricomycetes	Pterulaceae	FungalTraits	no
+Chalara	ground_saprotroph	litter_saprotroph	Leotiomycetes	Pezizellaceae	FungalTraits	yes
+Chalciporus	other	mycoparasite	Agaricomycetes	Boletaceae	FungalTraits	no
+Charcotiana	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Cheilaria	undecided		Incertae sedis	Incertae sedis	no answer	no
+Cheilymenia	ground_saprotroph	litter_saprotroph	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Cheimonophyllum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Cyphellaceae	FungalTraits	no
+Chilemyces	other		Dothideomycetes	Pseudoperisporiaceae	family guess (6 of 6 genera)	no
+Chiloella	other		Sordariomycetes	Glomerellaceae	family guess (2 of 2 genera)	no
+Chiodecton	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Chlamydopus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Chlorea	other		Lecanoromycetes	Parmeliaceae	family guess (97 of 97 genera)	no
+Chloridium	ground_saprotroph	litter_saprotroph	Sordariomycetes	Chaetosphaeriaceae	FungalTraits	yes
+Chlorociboria	wood_saprotroph	wood_saprotroph	Leotiomycetes	Chlorociboriaceae	FungalTraits	yes
+Chlorophyllum	ground_saprotroph	litter_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Chloroscypha	other	foliar_endophyte	Leotiomycetes	Gelatinodiscaceae	FungalTraits	no
+Chlorovibrissea	ground_saprotroph	litter_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Chondrostereum	other	plant_pathogen	Agaricomycetes	Cyphellaceae	FungalTraits	no
+Chroodiscus	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Chrysalidopsis	undecided		Incertae sedis	Incertae sedis	no answer	no
+Chrysocyclus	other	plant_pathogen	Pucciniomycetes	Pucciniaceae	FungalTraits	no
+Chrysosporium	wood_saprotroph	wood_saprotroph	Eurotiomycetes	Onygenaceae	FungalTraits	yes
+Chrysothrix	other	lichenized	Arthoniomycetes	Chrysotrichaceae	FungalTraits	no
+Circinaria	other	lichenized	Lecanoromycetes	Megasporaceae	FungalTraits	no
+Circinella	ground_saprotroph	soil_saprotroph	Mucoromycetes	Syncephalastraceae	FungalTraits	no
+Circinotrichum	ground_saprotroph	litter_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	yes
+Cistella	wood_saprotroph	wood_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Cladia	other	lichenized	Lecanoromycetes	Cladoniaceae	FungalTraits	no
+Cladonia	other	lichenized	Lecanoromycetes	Cladoniaceae	FungalTraits	no
+Cladophialophora	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Herpotrichiellaceae	FungalTraits	yes
+Cladorrhinum	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Podosporaceae	FungalTraits	yes
+Cladosporium	ground_saprotroph	litter_saprotroph	Dothideomycetes	Cladosporiaceae	FungalTraits	yes
+Clathrospora	other	plant_pathogen	Dothideomycetes	Diademaceae	FungalTraits	no
+Clathrus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Phallaceae	FungalTraits	no
+Clavaria	ground_saprotroph	soil_saprotroph	Agaricomycetes	Clavariaceae	FungalTraits	no
+Clavariopsis	wood_saprotroph	wood_saprotroph	Dothideomycetes	Incertae sedis	FungalTraits	yes
+Clavatospora	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Claviceps	other	plant_pathogen	Sordariomycetes	Clavicipitaceae	FungalTraits	no
+Clavispora	ground_saprotroph	litter_saprotroph	Saccharomycetes	Metschnikowiaceae	FungalTraits	no
+Clavulina	root_partner	ectomycorrhizal	Agaricomycetes	Hydnaceae	FungalTraits	no
+Clavulinopsis	ground_saprotroph	soil_saprotroph	Agaricomycetes	Clavariaceae	FungalTraits	no
+Cliostomum	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Clitocybe	ground_saprotroph	litter_saprotroph	Agaricomycetes	Clitocybaceae	FungalTraits	no
+Clitocybula	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Clitopaxillus	ground_saprotroph	litter_saprotroph	Agaricomycetes	Pseudoclitocybaceae	FungalTraits	no
+Clitopilus	ground_saprotroph	litter_saprotroph	Agaricomycetes	Entolomataceae	FungalTraits	no
+Clonostachys	wood_saprotroph	wood_saprotroph	Sordariomycetes	Bionectriaceae	FungalTraits	yes
+Clypeophysalospora	ground_saprotroph	litter_saprotroph	Sordariomycetes	Clypeophysalosporaceae	FungalTraits	yes
+Clypeosphaeria	ground_saprotroph	litter_saprotroph	Sordariomycetes	Clypeosphaeriaceae	FungalTraits	yes
+Coccocarpia	other	lichenized	Lecanoromycetes	Coccocarpiaceae	FungalTraits	no
+Coccomyces	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rhytismataceae	FungalTraits	yes
+Coccotrema	other	lichenized	Lecanoromycetes	Coccotremataceae	FungalTraits	no
+Coelopogon	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Coenogonium	other	lichenized	Lecanoromycetes	Coenogoniaceae	FungalTraits	no
+Coleophoma	other	plant_pathogen	Leotiomycetes	Dermateaceae	FungalTraits	no
+Coleosporium	other	plant_pathogen	Pucciniomycetes	Coleosporiaceae	FungalTraits	no
+Coleroa	other	plant_pathogen	Dothideomycetes	Venturiaceae	FungalTraits	no
+Collariella	ground_saprotroph	soil_saprotroph	Sordariomycetes	Chaetomiaceae	FungalTraits	yes
+Collema	other	lichenized	Lecanoromycetes	Collemataceae	FungalTraits	no
+Collemopsidium	other	lichenized	Collemopsidiomycetes	Xanthopyreniaceae	FungalTraits	no
+Colletotrichopsis	other		Sordariomycetes	Glomerellaceae	family guess (2 of 2 genera)	no
+Colletotrichum	other	plant_pathogen	Sordariomycetes	Glomerellaceae	FungalTraits	no
+Collybia	other	mycoparasite	Agaricomycetes	Clitocybaceae	FungalTraits	no
+Collybiopsis	ground_saprotroph		Agaricomycetes	Omphalotaceae	decision	no
+Colpoma	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rhytismataceae	FungalTraits	yes
+Coltricia	root_partner	ectomycorrhizal	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Conchomyces	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Confertotrama	wood_saprotroph		Agaricomycetes	Stereaceae	family guess (24 of 24 genera)	no
+Coniocarpon	other	lichenized	Arthoniomycetes	Arthoniaceae	FungalTraits	no
+Coniochaeta	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Coniochaetaceae	FungalTraits	yes
+Coniocybe	other		Coniocybomycetes	Coniocybaceae	family guess (1 of 1 genera)	no
+Coniophora	wood_saprotroph	wood_saprotroph	Agaricomycetes	Coniophoraceae	FungalTraits	no
+Coniosporium	other	plant_pathogen	Dothideomycetes	Coniosporiaceae	FungalTraits	no
+Coniothecium	undecided		Leotiomycetes	Incertae sedis	no answer	no
+Coniothyrium	other	plant_pathogen	Dothideomycetes	Coniothyriaceae	FungalTraits	no
+Conobolbitina	ground_saprotroph		Agaricomycetes	Bolbitiaceae	family guess (16 of 22 genera)	no
+Conocybe	ground_saprotroph	soil_saprotroph	Agaricomycetes	Bolbitiaceae	FungalTraits	no
+Constrictolumina	ground_saprotroph	litter_saprotroph	Dothideomycetes	Trypetheliaceae	FungalTraits	yes
+Coprinellus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Psathyrellaceae	FungalTraits	no
+Coprinopsis	ground_saprotroph	soil_saprotroph	Agaricomycetes	Psathyrellaceae	FungalTraits	no
+Coprinus	ground_saprotroph	dung_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Coprotus	ground_saprotroph	dung_saprotroph	Pezizomycetes	Incertae sedis	FungalTraits	no
+Cora	other	lichenized	Agaricomycetes	Hygrophoraceae	FungalTraits	no
+Cordella	undecided		Sordariomycetes	Apiosporaceae	no answer	no
+Cordyceps	other	animal_parasite	Sordariomycetes	Cordycipitaceae	FungalTraits	no
+Coreomyces	other	animal_parasite	Laboulbeniomycetes	Laboulbeniaceae	FungalTraits	no
+Corethromyces	other	animal_parasite	Laboulbeniomycetes	Laboulbeniaceae	FungalTraits	no
+Corinectria	other	plant_pathogen	Sordariomycetes	Nectriaceae	FungalTraits	no
+Coriolopsis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Polyporaceae	FungalTraits	no
+Coriolus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Polyporaceae	FungalTraits	no
+Corollospora	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Corollosporella	wood_saprotroph		Sordariomycetes	Halosphaeriaceae	family guess (69 of 74 genera)	yes
+Corticifraga	other	lichen_parasite	Lecanoromycetes	Gomphillaceae	FungalTraits	no
+Corticiruptor	other	lichen_parasite	Lecanoromycetes	Incertae sedis	FungalTraits	no
+Corticium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Corticiaceae	FungalTraits	no
+Cortinarius	root_partner	ectomycorrhizal	Agaricomycetes	Cortinariaceae	FungalTraits	no
+Corynelia	other	plant_pathogen	Eurotiomycetes	Coryneliaceae	FungalTraits	no
+Coryneliopsis	other	plant_pathogen	Eurotiomycetes	Coryneliaceae	FungalTraits	no
+Corynespora	other	plant_pathogen	Dothideomycetes	Corynesporascaceae	FungalTraits	no
+Cosmospora	other	mycoparasite	Sordariomycetes	Nectriaceae	FungalTraits	no
+Crandallia	other	plant_pathogen	Incertae sedis	Incertae sedis	FungalTraits	no
+Crassisporium	ground_saprotroph	soil_saprotroph	Agaricomycetes	Crassisporiaceae	FungalTraits	no
+Creosphaeria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Lopadostomataceae	FungalTraits	yes
+Crepidotus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Crepidotaceae	FungalTraits	no
+Cresponea	other	lichenized	Arthoniomycetes	Opegraphaceae	FungalTraits	no
+Crinigera	undecided		Incertae sedis	Incertae sedis	no answer	no
+Crinipellis	ground_saprotroph	litter_saprotroph	Agaricomycetes	Marasmiaceae	FungalTraits	no
+Crinula	ground_saprotroph	unspecified_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Crocicreas	ground_saprotroph	litter_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Crocodia	other	lichenized	Lecanoromycetes	Lobariaceae	FungalTraits	no
+Crotone	other	plant_pathogen	Dothideomycetes	Venturiaceae	FungalTraits	no
+Crucibulum	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Crustoderma	wood_saprotroph	wood_saprotroph	Agaricomycetes	Sparassidaceae	FungalTraits	no
+Crustodontia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Meruliaceae	FungalTraits	no
+Cryptococcus	ground_saprotroph	unspecified_saprotroph	Tremellomycetes	Cryptococcaceae	FungalTraits	yes
+Cryptodiscus	other	lichen_parasite	Lecanoromycetes	Stictidaceae	FungalTraits	no
+Cryptomarasmius	ground_saprotroph	litter_saprotroph	Agaricomycetes	Physalacriaceae	FungalTraits	no
+Cryptosphaerella	wood_saprotroph	wood_saprotroph	Sordariomycetes	Coronophoraceae	FungalTraits	yes
+Cryptosphaeria	other	plant_pathogen	Sordariomycetes	Diatrypaceae	FungalTraits	no
+Cryptospora	undecided		Sordariomycetes	Gnomoniaceae	no answer	no
+Cryptosporiopsis	ground_saprotroph	unspecified_saprotroph	Leotiomycetes	Dermateaceae	FungalTraits	yes
+Cryptovalsa	other	plant_pathogen	Sordariomycetes	Diatrypaceae	FungalTraits	no
+Crystallicutis	wood_saprotroph		Agaricomycetes	Irpicaceae	family guess (13 of 14 genera)	no
+Ctenomyces	ground_saprotroph	dung_saprotroph	Eurotiomycetes	Arthrodermataceae	FungalTraits	no
+Cubamyces	wood_saprotroph		Agaricomycetes	Polyporaceae	family guess (80 of 87 genera)	no
+Cucujomyces	other	animal_parasite	Laboulbeniomycetes	Laboulbeniaceae	FungalTraits	no
+Cucurbitaria	other	plant_pathogen	Dothideomycetes	Cucurbitariaceae	FungalTraits	no
+Cudoniella	ground_saprotroph	litter_saprotroph	Leotiomycetes	Tricladiaceae	FungalTraits	yes
+Cudoniopsis	other	plant_pathogen	Leotiomycetes	Sclerotiniaceae	FungalTraits	no
+Culicidospora	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Cumminsiella	other	plant_pathogen	Pucciniomycetes	Pucciniaceae	FungalTraits	no
+Cunninghamella	ground_saprotroph	soil_saprotroph	Mucoromycetes	Cunninghamellaceae	FungalTraits	no
+Cuphophyllus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Cuphophyllaceae	FungalTraits	no
+Curvibasidium	wood_saprotroph	wood_saprotroph	Microbotryomycetes	Incertae sedis	FungalTraits	no
+Curvularia	other	plant_pathogen	Dothideomycetes	Pleosporaceae	FungalTraits	no
+Cutaneotrichosporon	other	animal_parasite	Tremellomycetes	Trichosporonaceae	FungalTraits	no
+Cyanisticta	other		Lecanoromycetes	Lobariaceae	family guess (2 of 2 genera)	no
+Cyanosporus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Polyporaceae	FungalTraits	no
+Cyathicula	ground_saprotroph	litter_saprotroph	Leotiomycetes	Helotiaceae	FungalTraits	yes
+Cyathus	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Cyberlindnera	other	nectar/tap_saprotroph	Saccharomycetes	Phaffomycetaceae	FungalTraits	no
+Cyclaneusma	other	plant_pathogen	Leotiomycetes	Marthamycetaceae	FungalTraits	no
+Cyclocybe	wood_saprotroph	wood_saprotroph	Agaricomycetes	Tubariaceae	FungalTraits	no
+Cycloderma	ground_saprotroph		Agaricomycetes	Geastraceae	family guess (8 of 8 genera)	no
+Cylindrobasidium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Physalacriaceae	FungalTraits	no
+Cylindrocarpon	other	plant_pathogen	Sordariomycetes	Nectriaceae	FungalTraits	no
+Cyphella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Cyphellaceae	FungalTraits	no
+Cyphobasidium	other	lichen_parasite	Cystobasidiomycetes	Cyphobasidiaceae	FungalTraits	no
+Cyptotrama	wood_saprotroph	wood_saprotroph	Agaricomycetes	Physalacriaceae	FungalTraits	no
+Cystobasidium	other	mycoparasite	Cystobasidiomycetes	Cystobasidiaceae	FungalTraits	no
+Cystocoleus	other	lichenized	Dothideomycetes	Cystocoleaceae	FungalTraits	no
+Cystoderma	ground_saprotroph	litter_saprotroph	Agaricomycetes	Squamanitaceae	FungalTraits	no
+Cystofilobasidium	ground_saprotroph	litter_saprotroph	Tremellomycetes	Cystofilobasidiaceae	FungalTraits	yes
+Cystolepiota	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Cystothyrium	undecided		Incertae sedis	Incertae sedis	no answer	no
+Cytospora	other	plant_pathogen	Sordariomycetes	Cytosporaceae	FungalTraits	no
+Cytosporium	undecided		Incertae sedis	Incertae sedis	no answer	no
+Cyttaria	other	plant_pathogen	Leotiomycetes	Cyttariaceae	FungalTraits	no
+Dacampia	other	lichen_parasite	Dothideomycetes	Dacampiaceae	FungalTraits	no
+Dacrymyces	wood_saprotroph	wood_saprotroph	Dacrymycetes	Dacrymycetaceae	FungalTraits	no
+Dactylella	wood_saprotroph	wood_saprotroph	Orbiliomycetes	Arthrobotryaceae	FungalTraits	no
+Daldinia	wood_saprotroph	wood_saprotroph	Sordariomycetes	Hypoxylaceae	FungalTraits	yes
+Daleomyces	undecided		Pezizomycetes	Pezizaceae	no answer	no
+Dasyscyphella	wood_saprotroph	wood_saprotroph	Leotiomycetes	Lachnaceae	FungalTraits	yes
+Dasyscyphus	ground_saprotroph	litter_saprotroph	Leotiomycetes	Lachnaceae	FungalTraits	yes
+Davidiella	ground_saprotroph	unspecified_saprotroph	Dothideomycetes	Mycosphaerellaceae	FungalTraits	yes
+Dawsophila	ground_saprotroph	litter_saprotroph	Dothideomycetes	Incertae sedis	FungalTraits	yes
+Debaryomyces	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Deconica	ground_saprotroph	litter_saprotroph	Agaricomycetes	Strophariaceae	FungalTraits	no
+Degelia	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Dekkera	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Dematium	undecided		Dothideomycetes	Incertae sedis	no answer	no
+Dematophora	undecided		Sordariomycetes	Xylariaceae	no answer	no
+Dendriscocaulon	other	lichenized	Lecanoromycetes	Peltigeraceae	FungalTraits	no
+Dendrographa	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Dendrophoma	other	plant_pathogen	Sordariomycetes	Chaetosphaeriaceae	FungalTraits	no
+Dendrothele	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Dentidendryphiella	other		Dothideomycetes	Pleosporaceae	family guess (28 of 39 genera)	no
+Dentipellicula	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hericiaceae	FungalTraits	no
+Depazea	other		Dothideomycetes	Mycosphaerellaceae	family guess (116 of 152 genera)	no
+Dermatocarpon	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Dermocybe	root_partner	ectomycorrhizal	Agaricomycetes	Cortinariaceae	FungalTraits	no
+Dermoloma	ground_saprotroph	soil_saprotroph	Agaricomycetes	Tricholomataceae	FungalTraits	no
+Descolea	root_partner	ectomycorrhizal	Agaricomycetes	Bolbitiaceae	FungalTraits	no
+Destuntzia	root_partner	ectomycorrhizal	Agaricomycetes	Gomphaceae	FungalTraits	no
+Dialonectria	other	mycoparasite	Sordariomycetes	Nectriaceae	FungalTraits	no
+Diandromyces	other	animal_parasite	Laboulbeniomycetes	Laboulbeniaceae	FungalTraits	no
+Diaporthe	other	plant_pathogen	Sordariomycetes	Diaporthaceae	FungalTraits	no
+Diatrype	other	plant_pathogen	Sordariomycetes	Diatrypaceae	FungalTraits	no
+Dibaeis	other	lichenized	Lecanoromycetes	Icmadophilaceae	FungalTraits	no
+Dicaeoma	other		Pucciniomycetes	Pucciniaceae	family guess (36 of 36 genera)	no
+Dichostereum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Peniophoraceae	FungalTraits	no
+Dichotomopilus	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Chaetomiaceae	FungalTraits	yes
+Dictyochaeta	ground_saprotroph	litter_saprotroph	Sordariomycetes	Chaetosphaeriaceae	FungalTraits	yes
+Dictyodothis	wood_saprotroph	wood_saprotroph	Dothideomycetes	Dothideaceae	FungalTraits	yes
+Dictyonema	other	lichenized	Agaricomycetes	Hygrophoraceae	FungalTraits	no
+Dictyosporium	ground_saprotroph	litter_saprotroph	Dothideomycetes	Dictyosporiaceae	FungalTraits	yes
+Diddensiella	wood_saprotroph	wood_saprotroph	Saccharomycetes	Trichomonascaceae	FungalTraits	no
+Didymella	other	plant_pathogen	Dothideomycetes	Didymellaceae	FungalTraits	no
+Didymosphaeria	other	plant_pathogen	Dothideomycetes	Didymosphaeriaceae	FungalTraits	no
+Dimelaena	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Dimerina	other		Dothideomycetes	Pseudoperisporiaceae	family guess (6 of 6 genera)	no
+Dimerium	other	plant_pathogen	Dothideomycetes	Parodiopsidaceae	FungalTraits	no
+Dimeromyces	other	animal_parasite	Laboulbeniomycetes	Laboulbeniaceae	FungalTraits	no
+Dimorphospora	ground_saprotroph	litter_saprotroph	Leotiomycetes	Helotiaceae	FungalTraits	yes
+Diorygma	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Diphymyces	other	animal_parasite	Laboulbeniomycetes	Laboulbeniaceae	FungalTraits	no
+Diplocarpon	other	plant_pathogen	Leotiomycetes	Drepanopezizaceae	FungalTraits	no
+Diplodia	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Diplodina	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Gnomoniaceae	FungalTraits	yes
+Diploicia	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Diploschistes	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Diplosporium	wood_saprotroph		Sordariomycetes	Chaetosphaerellaceae	family guess (3 of 3 genera)	yes
+Diplotomma	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Dirina	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Dirinaria	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Dischloridium	other	plant_pathogen	Sordariomycetes	Australiascaceae	FungalTraits	no
+Disciseda	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Discohainesia	other	plant_pathogen	Leotiomycetes	Chaetomellaceae	FungalTraits	no
+Discosia	other	plant_pathogen	Sordariomycetes	Discosiaceae	FungalTraits	no
+Dissingia	root_partner		Pezizomycetes	Helvellaceae	family guess (6 of 6 genera)	yes
+Diutina	other	nectar/tap_saprotroph	Saccharomycetes	Incertae sedis	FungalTraits	no
+Diversispora	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Diversisporaceae	FungalTraits	yes
+Dolichocarpus	other	lichenized	Arthoniomycetes	Opegraphaceae	FungalTraits	no
+Dolichousnea	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Dominikia	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Dominikiaceae	FungalTraits	yes
+Dothichiza	ground_saprotroph	litter_saprotroph	Dothideomycetes	Dothioraceae	FungalTraits	yes
+Dothidea	ground_saprotroph	litter_saprotroph	Dothideomycetes	Dothideaceae	FungalTraits	yes
+Dothidella	other	plant_pathogen	Dothideomycetes	Polystomellaceae	FungalTraits	no
+Dothidotthia	other	plant_pathogen	Dothideomycetes	Dothidotthiaceae	FungalTraits	no
+Dothiora	wood_saprotroph	wood_saprotroph	Dothideomycetes	Botryosphaeriaceae	FungalTraits	yes
+Dothiorella	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Dothistroma	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Dufourea	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Durella	wood_saprotroph	wood_saprotroph	Leotiomycetes	Helotiaceae	FungalTraits	yes
+Earliella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Polyporaceae	FungalTraits	no
+Ebollia	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Echinoderma	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Echinoporia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Schizoporaceae	FungalTraits	no
+Efflorellia	other		Lecanoromycetes	Caliciaceae	family guess (38 of 38 genera)	no
+Eichleriella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Auriculariaceae	FungalTraits	no
+Elaphomyces	root_partner	ectomycorrhizal	Eurotiomycetes	Elaphomycetaceae	FungalTraits	yes
+Elixjohnia	other		Lecanoromycetes	Teloschistaceae	family guess (81 of 81 genera)	no
+Ellisiodothis	ground_saprotroph		Dothideomycetes	Muyocopronaceae	family guess (6 of 9 genera)	yes
+Elsinoe	other	plant_pathogen	Dothideomycetes	Elsinoaceae	FungalTraits	no
+Emericella	ground_saprotroph	unspecified_saprotroph	Eurotiomycetes	Aspergillaceae	FungalTraits	yes
+Emericellopsis	ground_saprotroph	soil_saprotroph	Sordariomycetes	Bionectriaceae	FungalTraits	yes
+Enchylium	other	lichenized	Lecanoromycetes	Collemataceae	FungalTraits	no
+Endocarpon	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Endocena	other	lichenized	Lecanoromycetes	Icmadophilaceae	FungalTraits	no
+Endococcus	other	lichen_parasite	Dothideomycetes	Incertae sedis	FungalTraits	no
+Endohyalina	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Endomycopsis	undecided		Saccharomycetes	Saccharomycopsidaceae	no answer	no
+Endophragmiella	wood_saprotroph	wood_saprotroph	Sordariomycetes	Helminthosphaeriaceae	FungalTraits	yes
+Endothlaspis	other		Ustilaginomycetes	Ustilaginaceae	family guess (34 of 35 genera)	no
+Enterographa	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Entocybe	ground_saprotroph	litter_saprotroph	Agaricomycetes	Entolomataceae	FungalTraits	no
+Entoloma	ground_saprotroph	soil_saprotroph	Agaricomycetes	Entolomataceae	FungalTraits	no
+Entomophaga	other	animal_parasite	Entomophthoromycetes	Entomophthoraceae	FungalTraits	no
+Entomophthora	other	animal_parasite	Entomophthoromycetes	Entomophthoraceae	FungalTraits	no
+Entosordaria	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	yes
+Entrophospora	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Entrophosporaceae	FungalTraits	yes
+Entyloma	other	plant_pathogen	Exobasidiomycetes	Entylomataceae	FungalTraits	no
+Eocronartium	other	plant_pathogen	Pucciniomycetes	Eocronartiaceae	FungalTraits	no
+Ephebe	other	lichenized	Lichinomycetes	Lichinaceae	FungalTraits	no
+Ephemerocybe	ground_saprotroph		Agaricomycetes	Psathyrellaceae	decision	no
+Epichloe	other	foliar_endophyte	Sordariomycetes	Bionectriaceae	FungalTraits	no
+Epicladonia	other	lichen_parasite	Leotiomycetes	Incertae sedis	FungalTraits	no
+Epiclinium	undecided		Incertae sedis	Incertae sedis	no answer	no
+Epicoccum	other	plant_pathogen	Dothideomycetes	Didymellaceae	FungalTraits	no
+Epidermophyton	other	animal_parasite	Eurotiomycetes	Arthrodermataceae	FungalTraits	no
+Episphaerella	other	plant_pathogen	Dothideomycetes	Pseudoperisporiaceae	FungalTraits	no
+Epitea	other		Pucciniomycetes	Phragmidiaceae	family guess (15 of 15 genera)	no
+Eremothecella	other	lichenized	Arthoniomycetes	Arthoniaceae	FungalTraits	no
+Erioderma	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Erioscyphella	ground_saprotroph	litter_saprotroph	Leotiomycetes	Lachnaceae	FungalTraits	yes
+Eriosphaeria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Trichosphaeriaceae	FungalTraits	yes
+Erysiphe	other	plant_pathogen	Leotiomycetes	Erysiphaceae	FungalTraits	no
+Eudarluca	other	mycoparasite	Dothideomycetes	Phaeosphaeriaceae	FungalTraits	no
+Eurotium	ground_saprotroph	litter_saprotroph	Eurotiomycetes	Aspergillaceae	FungalTraits	yes
+Eutryblidiella	wood_saprotroph		Dothideomycetes	Patellariaceae	family guess (17 of 21 genera)	yes
+Eutypa	other	plant_pathogen	Sordariomycetes	Diatrypaceae	FungalTraits	no
+Eutypella	other	plant_pathogen	Sordariomycetes	Diatrypaceae	FungalTraits	no
+Evernia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Everniopsis	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Exidia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Auriculariaceae	FungalTraits	no
+Exobasidium	other	plant_pathogen	Exobasidiomycetes	Exobasidiaceae	FungalTraits	no
+Exophiala	other	animal_parasite	Eurotiomycetes	Herpotrichiellaceae	FungalTraits	no
+Fabraea	other		Leotiomycetes	Drepanopezizaceae	family guess (8 of 9 genera)	no
+Fairmaniella	ground_saprotroph	unspecified_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Farnoldia	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Favolaschia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Mycenaceae	FungalTraits	no
+Fellhanera	other	lichenized	Lecanoromycetes	Pilocarpaceae	FungalTraits	no
+Fibroporia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Fibroporiaceae	FungalTraits	no
+Filosporella	ground_saprotroph	litter_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Fissurina	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Fistulina	other	plant_pathogen	Agaricomycetes	Incertae sedis	FungalTraits	no
+Flabellospora	undecided		Incertae sedis	Incertae sedis	no answer	no
+Flagelloscypha	ground_saprotroph	litter_saprotroph	Agaricomycetes	Niaceae	FungalTraits	no
+Flagellospora	ground_saprotroph	litter_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Flammula	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenogastraceae	FungalTraits	no
+Flammulaster	ground_saprotroph	litter_saprotroph	Agaricomycetes	Tubariaceae	FungalTraits	no
+Flammulina	wood_saprotroph	wood_saprotroph	Agaricomycetes	Physalacriaceae	FungalTraits	no
+Flaviporus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Steccherinaceae	FungalTraits	no
+Flavoparmelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Flavoplaca	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Flavopunctelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Follmannia	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Follmanniella	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Fomitiporella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Fomitiporia	other	plant_pathogen	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Fomitopsis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Fomitopsidaceae	FungalTraits	no
+Fontanospora	ground_saprotroph	litter_saprotroph	Leotiomycetes	Discinellaceae	FungalTraits	yes
+Foveolaria	other		Lecanoromycetes	Parmeliaceae	family guess (97 of 97 genera)	no
+Frutidella	other	lichenized	Lecanoromycetes	Lecanoraceae	FungalTraits	no
+Fulvia	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Fulvifomes	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Fulvophyton	other	lichenized	Arthoniomycetes	Roccellographaceae	FungalTraits	no
+Fumago	undecided		Incertae sedis	Incertae sedis	no answer	no
+Funneliformis	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Septoglomeraceae	FungalTraits	yes
+Fusariella	other	plant_pathogen	Incertae sedis	Incertae sedis	FungalTraits	no
+Fusarium	other	plant_pathogen	Sordariomycetes	Nectriaceae	FungalTraits	no
+Fuscidea	other	lichenized	Lecanoromycetes	Fuscideaceae	FungalTraits	no
+Fuscopannaria	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Fuscoporia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Fusicoccum	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Fusidium	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Nectriaceae	FungalTraits	yes
+Fusisporium	undecided		Sordariomycetes	Nectriaceae	no answer	no
+Gabura	other		Lecanoromycetes	Arctomiaceae	family guess (4 of 4 genera)	no
+Gaeumannomyces	other	plant_pathogen	Sordariomycetes	Magnaporthaceae	FungalTraits	no
+Galerina	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenogastraceae	FungalTraits	no
+Galiella	wood_saprotroph	wood_saprotroph	Pezizomycetes	Sarcosomataceae	FungalTraits	yes
+Ganoderma	other	plant_pathogen	Agaricomycetes	Polyporaceae	FungalTraits	no
+Gastroboletus	root_partner	ectomycorrhizal	Agaricomycetes	Boletaceae	FungalTraits	no
+Gastropila	ground_saprotroph	soil_saprotroph	Agaricomycetes	Lycoperdaceae	FungalTraits	no
+Gautieria	root_partner	ectomycorrhizal	Agaricomycetes	Gomphaceae	FungalTraits	no
+Geastrum	ground_saprotroph	litter_saprotroph	Agaricomycetes	Geastraceae	FungalTraits	no
+Gelasinospora	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Sordariaceae	FungalTraits	yes
+Gelopellis	ground_saprotroph	soil_saprotroph	Agaricomycetes	Claustulaceae	FungalTraits	no
+Geniculospora	ground_saprotroph	litter_saprotroph	Leotiomycetes	Tricladiaceae	FungalTraits	yes
+Geoglossum	ground_saprotroph	soil_saprotroph	Geoglossomycetes	Geoglossaceae	FungalTraits	no
+Geomorium	root_partner	ectomycorrhizal	Pezizomycetes	Geomoriaceae	FungalTraits	yes
+Geopora	root_partner	ectomycorrhizal	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Geopyxis	ground_saprotroph	soil_saprotroph	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Geoscypha	undecided		Pezizomycetes	Pezizaceae	no answer	no
+Geotrichum	other	nectar/tap_saprotroph	Saccharomycetes	Dipodascaceae	FungalTraits	no
+Gerronema	wood_saprotroph	wood_saprotroph	Agaricomycetes	Porotheleaceae	FungalTraits	no
+Gerwasia	other	plant_pathogen	Pucciniomycetes	Phragmidiaceae	FungalTraits	no
+Gibbera	other	plant_pathogen	Dothideomycetes	Venturiaceae	FungalTraits	no
+Gibellula	other	animal_parasite	Sordariomycetes	Cordycipitaceae	FungalTraits	no
+Gigaspora	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Gigasporaceae	FungalTraits	yes
+Glaucomaria	other		Lecanoromycetes	Lecanoraceae	family guess (33 of 33 genera)	no
+Gliophorus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Hygrocybaceae	FungalTraits	no
+Gliostroma	undecided		Incertae sedis	Incertae sedis	no answer	no
+Gloeocystidiellum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Gloeocystidiellaceae	FungalTraits	no
+Gloeocystidium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Dacryobolaceae	FungalTraits	no
+Gloeophyllum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Gloeophyllaceae	FungalTraits	no
+Gloeoporus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Irpicaceae	FungalTraits	no
+Gloeosoma	wood_saprotroph	wood_saprotroph	Agaricomycetes	Stereaceae	FungalTraits	no
+Gloeosporium	other	plant_pathogen	Leotiomycetes	Drepanopezizaceae	FungalTraits	no
+Gloiocephala	ground_saprotroph	litter_saprotroph	Agaricomycetes	Physalacriaceae	FungalTraits	no
+Gloiothele	wood_saprotroph	wood_saprotroph	Agaricomycetes	Peniophoraceae	FungalTraits	no
+Glomerella	other	plant_pathogen	Sordariomycetes	Glomerellaceae	FungalTraits	no
+Glomus	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Glomeraceae	FungalTraits	yes
+Gloniella	wood_saprotroph	wood_saprotroph	Dothideomycetes	Hysteriaceae	FungalTraits	yes
+Gloniopsis	wood_saprotroph	wood_saprotroph	Dothideomycetes	Hysteriaceae	FungalTraits	yes
+Glonium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Gloniaceae	FungalTraits	yes
+Gnomonia	other	foliar_endophyte	Sordariomycetes	Gnomoniaceae	FungalTraits	no
+Goffeauzyma	ground_saprotroph	soil_saprotroph	Tremellomycetes	Filobasidiaceae	FungalTraits	yes
+Goidanichiella	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Golovinomyces	other	plant_pathogen	Leotiomycetes	Erysiphaceae	FungalTraits	no
+Gomphillus	other	lichenized	Lecanoromycetes	Gomphillaceae	FungalTraits	no
+Gondwania	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Gongronella	ground_saprotroph	soil_saprotroph	Mucoromycetes	Cunninghamellaceae	FungalTraits	no
+Graminopassalora	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Grandinia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hyphodontiaceae	FungalTraits	no
+Granulopyrenis	other	lichenized	Eurotiomycetes	Pyrenulaceae	FungalTraits	no
+Graphina	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Graphis	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Greeneria	other	plant_pathogen	Dothideomycetes	Phyllostictaceae	FungalTraits	no
+Gremmenia	other	plant_pathogen	Leotiomycetes	Hamatocanthoscyphaceae	FungalTraits	no
+Grifola	wood_saprotroph	wood_saprotroph	Agaricomycetes	Grifolaceae	FungalTraits	no
+Grosmannia	other	plant_pathogen	Sordariomycetes	Ceratocystidaceae	FungalTraits	no
+Guepinia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Guepiniopsis	wood_saprotroph	wood_saprotroph	Dacrymycetes	Dacrymycetaceae	FungalTraits	no
+Guignardia	other	plant_pathogen	Dothideomycetes	Phyllostictaceae	FungalTraits	no
+Gyalecta	other	lichenized	Lecanoromycetes	Gyalectaceae	FungalTraits	no
+Gyalectaria	other	lichenized	Lecanoromycetes	Coccotremataceae	FungalTraits	no
+Gyalectidium	other	lichenized	Lecanoromycetes	Gomphillaceae	FungalTraits	no
+Gyalideopsis	other	lichenized	Lecanoromycetes	Gomphillaceae	FungalTraits	no
+Gymnoascus	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Gymnoascaceae	FungalTraits	yes
+Gymnographopsis	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Gymnopanella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Omphalotaceae	FungalTraits	no
+Gymnopaxillus	root_partner	ectomycorrhizal	Agaricomycetes	Serpulaceae	FungalTraits	no
+Gymnopilus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenogastraceae	FungalTraits	no
+Gymnopus	ground_saprotroph	litter_saprotroph	Agaricomycetes	Omphalotaceae	FungalTraits	no
+Gyoerffyella	ground_saprotroph	litter_saprotroph	Leotiomycetes	Discinellaceae	FungalTraits	yes
+Gyromitra	wood_saprotroph	wood_saprotroph	Pezizomycetes	Discinaceae	FungalTraits	yes
+Haematomma	other	lichenized	Lecanoromycetes	Haematommataceae	FungalTraits	no
+Halecania	other	lichenized	Lecanoromycetes	Leprocaulaceae	FungalTraits	no
+Halenospora	wood_saprotroph	wood_saprotroph	Leotiomycetes	Tricladiaceae	FungalTraits	yes
+Hallingea	root_partner	ectomycorrhizal	Agaricomycetes	Gallaceaceae	FungalTraits	no
+Halobyssothecium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Lentitheciaceae	FungalTraits	yes
+Halosarpheia	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Halosphaeria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Halosphaeriopsis	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Halotthia	wood_saprotroph	wood_saprotroph	Dothideomycetes	Halotthiaceae	FungalTraits	yes
+Hamamotoa	ground_saprotroph	soil_saprotroph	Microbotryomycetes	Chrysozymaceae	FungalTraits	no
+Hannaella	other	animal_parasite	Tremellomycetes	Bulleribasidiaceae	FungalTraits	no
+Hanseniaspora	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycodaceae	FungalTraits	no
+Harknessia	other	foliar_endophyte	Sordariomycetes	Harknessiaceae	FungalTraits	no
+Harzia	wood_saprotroph	wood_saprotroph	Sordariomycetes	Ceratostomataceae	FungalTraits	yes
+Hebeloma	root_partner	ectomycorrhizal	Agaricomycetes	Strophariaceae	FungalTraits	no
+Helicobasidium	other	plant_pathogen	Pucciniomycetes	Helicobasidiaceae	FungalTraits	no
+Helicogermslita	wood_saprotroph	wood_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	yes
+Helicoma	wood_saprotroph	wood_saprotroph	Dothideomycetes	Tubeufiaceae	FungalTraits	yes
+Helicomyces	wood_saprotroph	wood_saprotroph	Dothideomycetes	Tubeufiaceae	FungalTraits	yes
+Heliscella	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Helminthosporium	other	plant_pathogen	Dothideomycetes	Massarinaceae	FungalTraits	no
+Helocarpon	other	lichenized	Lecanoromycetes	Helocarpaceae	FungalTraits	no
+Helochora	other	plant_pathogen	Dothideomycetes	Mesnieraceae	FungalTraits	no
+Helotiella	wood_saprotroph	wood_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Helotium	undecided		Leotiomycetes	Tricladiaceae	no answer	no
+Helvella	root_partner	ectomycorrhizal	Pezizomycetes	Helvellaceae	FungalTraits	yes
+Hemigrapha	other	lichen_parasite	Dothideomycetes	Hemigraphaceae	FungalTraits	no
+Hemimycena	ground_saprotroph	litter_saprotroph	Agaricomycetes	Mycenaceae	FungalTraits	no
+Hendersonia	ground_saprotroph	unspecified_saprotroph	Dothideomycetes	Phaeosphaeriaceae	FungalTraits	yes
+Hendersonulina	undecided		Incertae sedis	Incertae sedis	no answer	no
+Heppia	other	lichenized	Lichinomycetes	Lichinaceae	FungalTraits	no
+Heptameria	undecided		Dothideomycetes	Incertae sedis	no answer	no
+Hericium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hericiaceae	FungalTraits	no
+Herpomyces	other	animal_parasite	Laboulbeniomycetes	Herpomycetaceae	FungalTraits	no
+Herpotrichia	other	plant_pathogen	Dothideomycetes	Melanommataceae	FungalTraits	no
+Hertella	other	lichenized	Lecanoromycetes	Placynthiaceae	FungalTraits	no
+Heterodermia	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Heteropatella	ground_saprotroph		Leotiomycetes	Heterosphaeriaceae	family guess (1 of 1 genera)	yes
+Heteroplacidium	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Heterosporium	undecided		Dothideomycetes	Cladosporiaceae	no answer	no
+Heterothecium	other		Lecanoromycetes	Lopadiaceae	family guess (1 of 1 genera)	no
+Heyderia	ground_saprotroph	litter_saprotroph	Leotiomycetes	Cenangiaceae	FungalTraits	yes
+Himantia	undecided		Incertae sedis	Incertae sedis	no answer	no
+Himantormia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Hispidopannaria	other		Lecanoromycetes	Pannariaceae	family guess (34 of 34 genera)	no
+Histoplasma	other	animal_parasite	Eurotiomycetes	Ajellomycetaceae	FungalTraits	no
+Hohenbuehelia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Pleurotaceae	FungalTraits	no
+Holtermanniella	ground_saprotroph	unspecified_saprotroph	Tremellomycetes	Holtermanniaceae	FungalTraits	yes
+Homothecium	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Hortaea	other	animal_parasite	Dothideomycetes	Teratosphaeriaceae	FungalTraits	no
+Hortiboletus	root_partner	ectomycorrhizal	Agaricomycetes	Boletaceae	FungalTraits	no
+Hosseusiella	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Hueidea	other	lichenized	Lecanoromycetes	Fuscideaceae	FungalTraits	no
+Hughesinia	undecided		Incertae sedis	Incertae sedis	no answer	no
+Humaria	root_partner	ectomycorrhizal	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Humicola	wood_saprotroph	wood_saprotroph	Sordariomycetes	Chaetomiaceae	FungalTraits	yes
+Humidicutis	ground_saprotroph	soil_saprotroph	Agaricomycetes	Hygrophoraceae	FungalTraits	no
+Huntiella	other	plant_pathogen	Sordariomycetes	Ceratocystidaceae	FungalTraits	no
+Huriopsis	other		Lecanoromycetes	Physciaceae	family guess (18 of 18 genera)	no
+Hyalopsora	other	plant_pathogen	Pucciniomycetes	Pucciniastraceae	FungalTraits	no
+Hydnangium	root_partner	ectomycorrhizal	Agaricomycetes	Hydnangiaceae	FungalTraits	no
+Hydnodon	ground_saprotroph	soil_saprotroph	Agaricomycetes	Hydnodontaceae	FungalTraits	no
+Hydnophlebia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Meruliaceae	FungalTraits	no
+Hydnoporia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Hydnum	root_partner	ectomycorrhizal	Agaricomycetes	Hydnaceae	FungalTraits	no
+Hydropunctaria	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Hydropus	ground_saprotroph	litter_saprotroph	Agaricomycetes	Mycenaceae	FungalTraits	no
+Hygrocybe	ground_saprotroph	soil_saprotroph	Agaricomycetes	Hygrocybaceae	FungalTraits	no
+Hygrophoropsis	ground_saprotroph	litter_saprotroph	Agaricomycetes	Hygrophoropsidaceae	FungalTraits	no
+Hygrophorus	root_partner	ectomycorrhizal	Agaricomycetes	Hygrophoraceae	FungalTraits	no
+Hymenochaete	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Hymenoscyphus	ground_saprotroph	litter_saprotroph	Leotiomycetes	Helotiaceae	FungalTraits	yes
+Hymenotorrendiella	ground_saprotroph	litter_saprotroph	Leotiomycetes	Helotiaceae	FungalTraits	yes
+Hyperphyscia	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Hyphoderma	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hyphodermataceae	FungalTraits	no
+Hyphodermella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Phanerochaetaceae	FungalTraits	no
+Hyphodontia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hyphodontiaceae	FungalTraits	no
+Hypholoma	wood_saprotroph	wood_saprotroph	Agaricomycetes	Strophariaceae	FungalTraits	no
+Hypocenomyce	other	lichenized	Lecanoromycetes	Ophioparmaceae	FungalTraits	no
+Hypochniciellum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Atheliaceae	FungalTraits	no
+Hypocopra	ground_saprotroph	dung_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	no
+Hypocrea	other		Sordariomycetes	Hypocreaceae	family guess (16 of 24 genera)	no
+Hypoderma	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rhytismataceae	FungalTraits	yes
+Hypoflavia	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Hypogymnia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Hypomyces	other	mycoparasite	Sordariomycetes	Hypocreaceae	FungalTraits	no
+Hypospila	undecided		Incertae sedis	Incertae sedis	no answer	no
+Hypotrachyna	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Hypoxylon	wood_saprotroph	wood_saprotroph	Sordariomycetes	Hypoxylaceae	FungalTraits	yes
+Hysterangium	root_partner	ectomycorrhizal	Agaricomycetes	Hysterangiaceae	FungalTraits	no
+Hysterium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Hysteriaceae	FungalTraits	yes
+Hysterographium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Incertae sedis	FungalTraits	yes
+Hysteropezizella	ground_saprotroph	litter_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Hysterostoma	other		Dothideomycetes	Asterinaceae	family guess (19 of 19 genera)	no
+Icmadophila	other	lichenized	Lecanoromycetes	Icmadophilaceae	FungalTraits	no
+Ijuhya	ground_saprotroph	litter_saprotroph	Sordariomycetes	Ijuhyaceae	FungalTraits	yes
+Ileodictyon	ground_saprotroph	soil_saprotroph	Agaricomycetes	Phallaceae	FungalTraits	no
+Illosporium	other	lichen_parasite	Sordariomycetes	Incertae sedis	FungalTraits	no
+Ilyonectria	other	plant_pathogen	Sordariomycetes	Nectriaceae	FungalTraits	no
+Immersaria	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Ingaderia	other	lichenized	Arthoniomycetes	Opegraphaceae	FungalTraits	no
+Ingvariella	other	lichenized	Lecanoromycetes	Stictidaceae	FungalTraits	no
+Inocutis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Inocybe	root_partner	ectomycorrhizal	Agaricomycetes	Inocybaceae	FungalTraits	no
+Inonotus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Intralichen	other	lichen_parasite	Incertae sedis	Incertae sedis	FungalTraits	no
+Iodophanus	ground_saprotroph	soil_saprotroph	Pezizomycetes	Pezizaceae	FungalTraits	yes
+Ionaspis	other	lichenized	Lecanoromycetes	Hymeneliaceae	FungalTraits	no
+Irenopsis	other	plant_pathogen	Sordariomycetes	Meliolaceae	FungalTraits	no
+Irpex	wood_saprotroph	wood_saprotroph	Agaricomycetes	Irpicaceae	FungalTraits	no
+Ischnoderma	wood_saprotroph	wood_saprotroph	Agaricomycetes	Ischnodermataceae	FungalTraits	no
+Isothea	other	plant_pathogen	Sordariomycetes	Phyllachoraceae	FungalTraits	no
+Issatchenkia	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Isthmotricladia	undecided		Incertae sedis	Incertae sedis	no answer	no
+Jackelixia	other		Lecanoromycetes	Teloschistaceae	family guess (81 of 81 genera)	no
+Jaffuela	ground_saprotroph	unspecified_saprotroph	Dothideomycetes	Dothioraceae	FungalTraits	yes
+Jalapriya	wood_saprotroph	wood_saprotroph	Dothideomycetes	Dictyosporiaceae	FungalTraits	yes
+Japewia	other	lichenized	Lecanoromycetes	Lecanoraceae	FungalTraits	no
+Joergensenia	other	lichenized	Lecanoromycetes	Incertae sedis	FungalTraits	no
+Josefpoeltia	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Junghuhnia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Steccherinaceae	FungalTraits	no
+Kalmusia	wood_saprotroph	wood_saprotroph	Dothideomycetes	Didymosphaeriaceae	FungalTraits	yes
+Kantvilasia	other	lichenized	Lecanoromycetes	Byssolomataceae	FungalTraits	no
+Kavinia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Lentariaceae	FungalTraits	no
+Keratinophyton	ground_saprotroph		Eurotiomycetes	Onygenaceae	family guess (26 of 32 genera)	yes
+Kloeckera	other		Saccharomycetes	Saccharomycodaceae	family guess (2 of 2 genera)	no
+Kluyveromyces	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Kneiffiella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Chaetoporellaceae	FungalTraits	no
+Krasilnikovozyma	ground_saprotroph	unspecified_saprotroph	Tremellomycetes	Mrakiaceae	FungalTraits	yes
+Kuehneromyces	wood_saprotroph	wood_saprotroph	Agaricomycetes	Strophariaceae	FungalTraits	no
+Kuraishia	other	animal_endosymbiont	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Kurtia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Laboulbenia	other	animal_parasite	Laboulbeniomycetes	Laboulbeniaceae	FungalTraits	no
+Laccaria	root_partner	ectomycorrhizal	Agaricomycetes	Hydnangiaceae	FungalTraits	no
+Lachancea	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Lachnella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Niaceae	FungalTraits	no
+Lachnellula	wood_saprotroph	wood_saprotroph	Leotiomycetes	Lachnaceae	FungalTraits	yes
+Lachnum	ground_saprotroph	litter_saprotroph	Leotiomycetes	Lachnaceae	FungalTraits	yes
+Lactarius	root_partner	ectomycorrhizal	Agaricomycetes	Russulaceae	FungalTraits	no
+Lactifluus	root_partner	ectomycorrhizal	Agaricomycetes	Russulaceae	FungalTraits	no
+Lactocollybia	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Laetinaevia	ground_saprotroph	litter_saprotroph	Leotiomycetes	Calloriaceae	FungalTraits	yes
+Laetiporus	other	plant_pathogen	Agaricomycetes	Laetiporaceae	FungalTraits	no
+Laetisaria	other	plant_pathogen	Agaricomycetes	Corticiaceae	FungalTraits	no
+Lambertella	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rutstroemiaceae	FungalTraits	yes
+Lambiella	other	lichenized	Lecanoromycetes	Trapeliaceae	FungalTraits	no
+Lambottiella	wood_saprotroph		Dothideomycetes	Lophiostomataceae	family guess (21 of 27 genera)	yes
+Lamprospora	other	moss_symbiont	Pezizomycetes	Pyronemataceae	FungalTraits	no
+Langermannia	ground_saprotroph	soil_saprotroph	Agaricomycetes	Lycoperdaceae	FungalTraits	no
+Lanzia	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rutstroemiaceae	FungalTraits	yes
+Laschia	wood_saprotroph		Agaricomycetes	Mycenaceae	decision	no
+Lasiobolus	ground_saprotroph	dung_saprotroph	Pezizomycetes	Ascodesmidaceae	FungalTraits	no
+Lasiodiplodia	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Lasionectria	ground_saprotroph	litter_saprotroph	Sordariomycetes	Bionectriaceae	FungalTraits	yes
+Lasiosphaeria	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Lasiosphaeriaceae	FungalTraits	yes
+Lasiosphaeriopsis	other	lichen_parasite	Sordariomycetes	Nitschkiaceae	FungalTraits	no
+Lasmeniella	ground_saprotroph	unspecified_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Laternea	ground_saprotroph	soil_saprotroph	Agaricomycetes	Phallaceae	FungalTraits	no
+Lauderlindsaya	other		Eurotiomycetes	Verrucariaceae	family guess (50 of 51 genera)	no
+Lautisporopsis	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Lecanactis	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Lecania	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Lecanidion	wood_saprotroph		Dothideomycetes	Patellariaceae	family guess (17 of 21 genera)	yes
+Lecanidium	other		Lecanoromycetes	Pertusariaceae	family guess (3 of 3 genera)	no
+Lecanographa	other	lichenized	Arthoniomycetes	Lecanographaceae	FungalTraits	no
+Lecanora	other	lichenized	Lecanoromycetes	Lecanoraceae	FungalTraits	no
+Lecanosticta	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Lecidea	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Lecidella	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Lecidoma	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Legaliana	undecided		Pezizomycetes	Pezizaceae	no answer	no
+Leifidium	other	lichenized	Lecanoromycetes	Sphaerophoraceae	FungalTraits	no
+Leimonis	other	lichenized	Lecanoromycetes	Byssolomataceae	FungalTraits	no
+Leioderma	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Lemonniera	ground_saprotroph	litter_saprotroph	Leotiomycetes	Discinellaceae	FungalTraits	yes
+Lempholemma	other	lichenized	Lichinomycetes	Lichinaceae	FungalTraits	no
+Lendemeriella	other		Lecanoromycetes	Teloschistaceae	family guess (81 of 81 genera)	no
+Lentaria	wood_saprotroph	wood_saprotroph	Agaricomycetes	Lentariaceae	FungalTraits	no
+Lentinellus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Auriscalpiaceae	FungalTraits	no
+Lentinus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Polyporaceae	FungalTraits	no
+Lenzites	wood_saprotroph	wood_saprotroph	Agaricomycetes	Polyporaceae	FungalTraits	no
+Leohumicola	ground_saprotroph	soil_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Leotia	root_partner	ectomycorrhizal	Leotiomycetes	Leotiaceae	FungalTraits	yes
+Lepiota	ground_saprotroph	litter_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Lepista	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Lepolichen	other		Lecanoromycetes	Coccotremataceae	family guess (3 of 3 genera)	no
+Lepra	other	lichenized	Lecanoromycetes	Pertusariaceae	FungalTraits	no
+Lepraria	other	lichenized	Lecanoromycetes	Stereocaulaceae	FungalTraits	no
+Lepteutypa	other	plant_pathogen	Sordariomycetes	Amphisphaeriaceae	FungalTraits	no
+Leptocorticium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Leptogidium	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Leptogium	other	lichenized	Lecanoromycetes	Collemataceae	FungalTraits	no
+Leptographium	other	plant_pathogen	Sordariomycetes	Ophiostomataceae	FungalTraits	no
+Leptorhaphis	other	lichenized	Dothideomycetes	Naetrocymbaceae	FungalTraits	no
+Leptosacca	ground_saprotroph	litter_saprotroph	Sordariomycetes	Incertae sedis	FungalTraits	yes
+Leptosphaerella	ground_saprotroph	unspecified_saprotroph	Dothideomycetes	Phaeosphaeriaceae	FungalTraits	yes
+Leptosphaeria	other	plant_pathogen	Dothideomycetes	Leptosphaeriaceae	FungalTraits	no
+Leptosphaerulina	wood_saprotroph	wood_saprotroph	Dothideomycetes	Didymellaceae	FungalTraits	yes
+Leptostroma	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rhytismataceae	FungalTraits	yes
+Leptothyrium	other	plant_pathogen	Dothideomycetes	Incertae sedis	FungalTraits	no
+Leptotrochila	other	plant_pathogen	Leotiomycetes	Drepanopezizaceae	FungalTraits	no
+Letharia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Leucoagaricus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Leucocoprinus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Leucodermia	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Leucosporidium	ground_saprotroph	soil_saprotroph	Microbotryomycetes	Leucosporidiaceae	FungalTraits	no
+Leveillella	other	foliar_endophyte	Dothideomycetes	Asterinaceae	FungalTraits	no
+Libertiella	ground_saprotroph	unspecified_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Lichenochora	other	lichen_parasite	Sordariomycetes	Phyllachoraceae	FungalTraits	no
+Lichenoconium	other	lichen_parasite	Dothideomycetes	Lichenoconiaceae	FungalTraits	no
+Lichenodiplis	other	lichen_parasite	Incertae sedis	Incertae sedis	FungalTraits	no
+Lichenomphalia	other	lichenized	Agaricomycetes	Hygrophoraceae	FungalTraits	no
+Lichenopeltella	other	lichen_parasite	Dothideomycetes	Microthyriaceae	FungalTraits	no
+Lichenosticta	other	lichen_parasite	Incertae sedis	Incertae sedis	FungalTraits	no
+Lichenostigma	other	lichen_parasite	Arthoniomycetes	Phaeococcomycetaceae	FungalTraits	no
+Lichenothelia	other	lichen_parasite	Dothideomycetes	Lichenotheliaceae	FungalTraits	no
+Lichenotubeufia	other	lichen_parasite	Dothideomycetes	Tubeufiaceae	FungalTraits	no
+Lichina	other	lichenized	Lichinomycetes	Lichinaceae	FungalTraits	no
+Lichtheimia	ground_saprotroph	soil_saprotroph	Mucoromycetes	Lichtheimiaceae	FungalTraits	no
+Lignincola	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Limacella	ground_saprotroph	soil_saprotroph	Agaricomycetes	Amanitaceae	FungalTraits	no
+Limacinia	other		Dothideomycetes	Capnodiaceae	family guess (13 of 14 genera)	no
+Lindquistomyces	other		Sordariomycetes	Amphisphaeriaceae	family guess (7 of 10 genera)	no
+Linnemannia	ground_saprotroph		Mortierellomycetes	Mortierellaceae	family guess (7 of 7 genera)	no
+Linopodium	ground_saprotroph		Agaricomycetes	Mycenaceae	decision	no
+Lithographa	other	lichenized	Lecanoromycetes	Xylographaceae	FungalTraits	no
+Lithothelium	other	lichenized	Eurotiomycetes	Pyrenulaceae	FungalTraits	no
+Lizonia	other	plant_pathogen	Dothideomycetes	Lizoniaceae	FungalTraits	no
+Llimoniella	other	lichen_parasite	Leotiomycetes	Cordieritidaceae	FungalTraits	no
+Lobariella	other	lichenized	Lecanoromycetes	Lobariaceae	FungalTraits	no
+Logilvia	other	lichenized	Lecanoromycetes	Byssolomataceae	FungalTraits	no
+Lomentospora	ground_saprotroph	soil_saprotroph	Sordariomycetes	Microascaceae	FungalTraits	yes
+Longiseptatispora	undecided		Dothideomycetes	Leptosphaeriaceae	no answer	no
+Lopacidia	other		Lecanoromycetes	Lecideaceae	family guess (29 of 29 genera)	no
+Lopadium	other	lichenized	Lecanoromycetes	Lopadiaceae	FungalTraits	no
+Lophiosphaera	wood_saprotroph		Dothideomycetes	Lophiostomataceae	family guess (21 of 27 genera)	yes
+Lophiostoma	wood_saprotroph	wood_saprotroph	Dothideomycetes	Lophiostomataceae	FungalTraits	yes
+Lophiotrema	wood_saprotroph	wood_saprotroph	Dothideomycetes	Lophiostomataceae	FungalTraits	yes
+Lophodermium	other	plant_pathogen	Leotiomycetes	Rhytismataceae	FungalTraits	no
+Lophodermopsis	undecided		Incertae sedis	Incertae sedis	no answer	no
+Loxospora	other	lichenized	Lecanoromycetes	Sarrameanaceae	FungalTraits	no
+Lulesia	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Lulworthia	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Lulworthiaceae	FungalTraits	yes
+Lunulospora	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Lycoperdon	ground_saprotroph	litter_saprotroph	Agaricomycetes	Lycoperdaceae	FungalTraits	no
+Lyomyces	wood_saprotroph	wood_saprotroph	Agaricomycetes	Corticiaceae	FungalTraits	no
+Lyophyllum	root_partner	ectomycorrhizal	Agaricomycetes	Lyophyllaceae	FungalTraits	no
+Lysurus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Phallaceae	FungalTraits	no
+Macrocystidia	ground_saprotroph	soil_saprotroph	Agaricomycetes	Macrocystidiaceae	FungalTraits	no
+Macrographa	other	lichenized	Dothideomycetes	Microthyriaceae	FungalTraits	no
+Macrohyporia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Macrolepiota	ground_saprotroph	litter_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Macrophoma	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Macrophomina	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Macrosporium	other	plant_pathogen	Dothideomycetes	Pleosporaceae	FungalTraits	no
+Magnisphaera	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Magnusiomyces	other	animal_parasite	Saccharomycetes	Dipodascaceae	FungalTraits	no
+Malassezia	ground_saprotroph	soil_saprotroph	Malasseziomycetes	Malasseziaceae	FungalTraits	no
+Malbranchea	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Onygenaceae	FungalTraits	yes
+Mammaria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Lasiosphaeriaceae	FungalTraits	yes
+Marasmiellus	ground_saprotroph	litter_saprotroph	Agaricomycetes	Omphalotaceae	FungalTraits	no
+Marasmius	ground_saprotroph	litter_saprotroph	Agaricomycetes	Marasmiaceae	FungalTraits	no
+Marchandiomyces	other	lichen_parasite	Agaricomycetes	Corticiaceae	FungalTraits	no
+Margaritispora	ground_saprotroph	litter_saprotroph	Leotiomycetes	Discinellaceae	FungalTraits	yes
+Maronea	other	lichenized	Lecanoromycetes	Fuscideaceae	FungalTraits	no
+Marquandomyces	other		Sordariomycetes	Clavicipitaceae	family guess (51 of 56 genera)	no
+Marssonina	other	plant_pathogen	Leotiomycetes	Drepanopezizaceae	FungalTraits	no
+Marthamyces	ground_saprotroph	litter_saprotroph	Leotiomycetes	Marthamycetaceae	FungalTraits	yes
+Massalongia	other	lichenized	Lecanoromycetes	Massalongiaceae	FungalTraits	no
+Massariella	other		Sordariomycetes	Amphisphaeriaceae	family guess (7 of 10 genera)	no
+Massarinula	undecided		Dothideomycetes	Massarinaceae	no answer	no
+Massospora	other	animal_parasite	Entomophthoromycetes	Entomophthoraceae	FungalTraits	no
+Mastigosporium	other	plant_pathogen	Leotiomycetes	Ploettnerulaceae	FungalTraits	no
+Mastodia	other	algal_parasite	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Maudiozyma	other		Saccharomycetes	Saccharomycetaceae	family guess (17 of 20 genera)	no
+Mazosia	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Medusulina	other		Lecanoromycetes	Fissurinaceae	family guess (6 of 6 genera)	no
+Megalaria	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Megaloblastenia	other	lichenized	Lecanoromycetes	Megalosporaceae	FungalTraits	no
+Megaspora	other	lichenized	Lecanoromycetes	Megasporaceae	FungalTraits	no
+Melampsora	other	plant_pathogen	Pucciniomycetes	Melampsoraceae	FungalTraits	no
+Melampsorella	other	plant_pathogen	Pucciniomycetes	Pucciniastraceae	FungalTraits	no
+Melampylidium	undecided		Arthoniomycetes	Incertae sedis	no answer	no
+Melanaria	other		Lecanoromycetes	Pertusariaceae	family guess (3 of 3 genera)	no
+Melanaspicilia	other		Lecanoromycetes	Caliciaceae	family guess (38 of 38 genera)	no
+Melanconiopsis	undecided		Sordariomycetes	Melanconidaceae	no answer	no
+Melanconis	other	plant_pathogen	Sordariomycetes	Melanconidaceae	FungalTraits	no
+Melanconium	other	plant_pathogen	Sordariomycetes	Melanconidaceae	FungalTraits	no
+Melanelixia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Melanohalea	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Melanoleuca	ground_saprotroph	soil_saprotroph	Agaricomycetes	Melanoleucaceae	FungalTraits	no
+Melanomma	wood_saprotroph	wood_saprotroph	Dothideomycetes	Melanommataceae	FungalTraits	yes
+Melanomphalia	ground_saprotroph	soil_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Melanophyllum	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Melanops	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Melanopsamma	wood_saprotroph	wood_saprotroph	Sordariomycetes	Chaetosphaeriaceae	FungalTraits	yes
+Melanospora	other	mycoparasite	Sordariomycetes	Ceratostomataceae	FungalTraits	no
+Melanothecopsis	other		Eurotiomycetes	Pyrenulaceae	family guess (10 of 12 genera)	no
+Melanotopelia	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Melanotus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Strophariaceae	FungalTraits	no
+Melaspilea	other	lichenized	Dothideomycetes	Melaspileaceae	FungalTraits	no
+Meliola	other	plant_pathogen	Sordariomycetes	Meliolaceae	FungalTraits	no
+Meliolopsis	undecided		Dothideomycetes	Incertae sedis	no answer	no
+Mellitiosporium	wood_saprotroph	wood_saprotroph	Leotiomycetes	Marthamycetaceae	FungalTraits	yes
+Meloderma	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rhytismataceae	FungalTraits	yes
+Melomastia	wood_saprotroph	wood_saprotroph	Dothideomycetes	Pleurotremataceae	FungalTraits	yes
+Menegazzia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Meottomyces	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Meripilus	other	plant_pathogen	Agaricomycetes	Meripilaceae	FungalTraits	no
+Merismatium	other	lichen_parasite	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Merismodes	wood_saprotroph	wood_saprotroph	Agaricomycetes	Niaceae	FungalTraits	no
+Merulius	wood_saprotroph	wood_saprotroph	Agaricomycetes	Meruliaceae	FungalTraits	no
+Metacampanella	ground_saprotroph		Agaricomycetes	Marasmiaceae	decision	no
+Metacordyceps	other	animal_parasite	Sordariomycetes	Clavicipitaceae	FungalTraits	no
+Metarhizium	other	animal_parasite	Sordariomycetes	Clavicipitaceae	FungalTraits	no
+Metasphaeria	ground_saprotroph	litter_saprotroph	Dothideomycetes	Saccotheciaceae	FungalTraits	yes
+Metschnikowia	other	nectar/tap_saprotroph	Saccharomycetes	Metschnikowiaceae	FungalTraits	no
+Metus	other	lichenized	Lecanoromycetes	Cladoniaceae	FungalTraits	no
+Meyerozyma	other	epiphyte	Saccharomycetes	Debaryomycetaceae	FungalTraits	no
+Micarea	other	lichenized	Lecanoromycetes	Pilocarpaceae	FungalTraits	no
+Microascus	ground_saprotroph	soil_saprotroph	Sordariomycetes	Microascaceae	FungalTraits	yes
+Microbotryum	other	plant_pathogen	Microbotryomycetes	Microbotryaceae	FungalTraits	no
+Microcalicium	other	lichen_parasite	Lecanoromycetes	Microcaliciaceae	FungalTraits	no
+Microdiplodia	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Microdochium	other	plant_pathogen	Sordariomycetes	Microdochiaceae	FungalTraits	no
+Microglossum	ground_saprotroph	litter_saprotroph	Leotiomycetes	Leotiaceae	FungalTraits	yes
+Micromphale	ground_saprotroph	litter_saprotroph	Agaricomycetes	Omphalotaceae	FungalTraits	no
+Microphyma	undecided		Incertae sedis	Saccardiaceae	no answer	no
+Microsphaeropsis	other	unspecified_pathotroph	Dothideomycetes	Didymellaceae	FungalTraits	no
+Microsporum	other	animal_parasite	Eurotiomycetes	Arthrodermataceae	FungalTraits	no
+Microthia	other	plant_pathogen	Sordariomycetes	Cryphonectriaceae	FungalTraits	no
+Microthyrium	other	epiphyte	Dothideomycetes	Microthyriaceae	FungalTraits	no
+Middelhovenomyces	wood_saprotroph	wood_saprotroph	Saccharomycetes	Incertae sedis	FungalTraits	no
+Mikronegeria	other	plant_pathogen	Pucciniomycetes	Mikronegeriaceae	FungalTraits	no
+Milesia	other	plant_pathogen	Pucciniomycetes	Milesinaceae	FungalTraits	no
+Milesina	other	plant_pathogen	Pucciniomycetes	Milesinaceae	FungalTraits	no
+Miltidea	other	lichenized	Lecanoromycetes	Miltideaceae	FungalTraits	no
+Minksia	other	lichenized	Arthoniomycetes	Incertae sedis	FungalTraits	no
+Minutoexcipula	other	lichen_parasite	Incertae sedis	Incertae sedis	FungalTraits	no
+Mischoblastia	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Mitopeltis	ground_saprotroph	unspecified_saprotroph	Dothideomycetes	Micropeltidaceae	FungalTraits	yes
+Mitrula	ground_saprotroph	litter_saprotroph	Leotiomycetes	Mitrulaceae	FungalTraits	yes
+Modicella	ground_saprotroph	soil_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Mollisia	other	plant_pathogen	Leotiomycetes	Mollisiaceae	FungalTraits	no
+Monascus	ground_saprotroph	unspecified_saprotroph	Eurotiomycetes	Monascaceae	FungalTraits	yes
+Monilinia	other	plant_pathogen	Leotiomycetes	Sclerotiniaceae	FungalTraits	no
+Monochaetia	other	plant_pathogen	Sordariomycetes	Amphisphaeriaceae	FungalTraits	no
+Monodictys	other	lichen_parasite	Incertae sedis	Incertae sedis	FungalTraits	no
+Montagnea	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Montagnella	other	plant_pathogen	Dothideomycetes	Incertae sedis	FungalTraits	no
+Montanelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Morchella	ground_saprotroph	soil_saprotroph	Pezizomycetes	Morchellaceae	FungalTraits	yes
+Morenoina	ground_saprotroph	litter_saprotroph	Dothideomycetes	Asterinaceae	FungalTraits	yes
+Mucor	ground_saprotroph	soil_saprotroph	Mucoromycetes	Mucoraceae	FungalTraits	no
+Muellerella	other	lichen_parasite	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Multiclavula	other	lichenized	Agaricomycetes	Hydnaceae	FungalTraits	no
+Muyocopron	ground_saprotroph	litter_saprotroph	Dothideomycetes	Muyocopronaceae	FungalTraits	yes
+Mycena	ground_saprotroph	litter_saprotroph	Agaricomycetes	Mycenaceae	FungalTraits	no
+Mycenastrum	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Mycenella	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Mycoacia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Meruliaceae	FungalTraits	no
+Mycobilimbia	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Mycoblastus	other	lichenized	Lecanoromycetes	Tephromelataceae	FungalTraits	no
+Mycocalicium	ground_saprotroph	unspecified_saprotroph	Eurotiomycetes	Mycocaliciaceae	FungalTraits	yes
+Mycocentrospora	other	plant_pathogen	Dothideomycetes	Incertae sedis	FungalTraits	no
+Mycogone	other	mycoparasite	Sordariomycetes	Hypocreaceae	FungalTraits	no
+Mycoporum	other	lichenized	Dothideomycetes	Mycoporaceae	FungalTraits	no
+Mycosphaerella	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Myrionora	other	lichenized	Lecanoromycetes	Lecanoraceae	FungalTraits	no
+Myriospora	other	lichenized	Lecanoromycetes	Acarosporaceae	FungalTraits	no
+Myriostoma	ground_saprotroph	litter_saprotroph	Agaricomycetes	Geastraceae	FungalTraits	no
+Myrmaecium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Valsariaceae	FungalTraits	yes
+Myrothecium	ground_saprotroph	litter_saprotroph	Sordariomycetes	Incertae sedis	FungalTraits	yes
+Myxarium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hyaloriaceae	FungalTraits	no
+Myxodictyon	other		Lecanoromycetes	Brigantiaeaceae	family guess (2 of 2 genera)	no
+Myxophora	other	lichenized	Dothideomycetes	Pseudoperisporiaceae	FungalTraits	no
+Myxotrichum	ground_saprotroph	soil_saprotroph	Leotiomycetes	Myxotrichaceae	FungalTraits	yes
+Naematelia	other	mycoparasite	Tremellomycetes	Naemateliaceae	FungalTraits	no
+Naetrocymbe	other	lichenized	Dothideomycetes	Naetrocymbaceae	FungalTraits	no
+Naganishia	ground_saprotroph	unspecified_saprotroph	Tremellomycetes	Filobasidiaceae	FungalTraits	yes
+Nakaseomyces	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Nakazawaea	other	nectar/tap_saprotroph	Saccharomycetes	Incertae sedis	FungalTraits	no
+Nannizzia	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Arthrodermataceae	FungalTraits	yes
+Nanostictis	other	lichen_parasite	Lecanoromycetes	Stictidaceae	FungalTraits	no
+Napicladium	undecided		Dothideomycetes	Venturiaceae	no answer	no
+Narcissea	ground_saprotroph		Agaricomycetes	Psathyrellaceae	decision	no
+Natantispora	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Naucoria	root_partner	ectomycorrhizal	Agaricomycetes	Hymenogastraceae	FungalTraits	no
+Nautosphaeria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Nectria	other	plant_pathogen	Sordariomycetes	Nectriaceae	FungalTraits	no
+Nectriopsis	other	lichen_parasite	Sordariomycetes	Bionectriaceae	FungalTraits	no
+Negeriella	undecided		Incertae sedis	Incertae sedis	no answer	no
+Nemania	wood_saprotroph	wood_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	yes
+Neoascochyta	other	plant_pathogen	Dothideomycetes	Didymellaceae	FungalTraits	no
+Neobarya	other	mycoparasite	Sordariomycetes	Clavicipitaceae	FungalTraits	no
+Neobrownliella	other		Lecanoromycetes	Teloschistaceae	family guess (81 of 81 genera)	no
+Neocamarosporium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Neocamarosporiaceae	FungalTraits	yes
+Neocercospora	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Neoclitocybe	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Neocosmospora	ground_saprotroph	soil_saprotroph	Sordariomycetes	Nectriaceae	FungalTraits	yes
+Neodasyscypha	wood_saprotroph	wood_saprotroph	Leotiomycetes	Lachnaceae	FungalTraits	yes
+Neofabraea	other	plant_pathogen	Leotiomycetes	Dermateaceae	FungalTraits	no
+Neofusicoccum	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Neohelicascus	wood_saprotroph	wood_saprotroph	Dothideomycetes	Morosphaeriaceae	FungalTraits	yes
+Neohendersonia	wood_saprotroph	wood_saprotroph	Dothideomycetes	Neohendersoniaceae	FungalTraits	yes
+Neohypochnicium	wood_saprotroph		Agaricomycetes	Incertae sedis	decision	no
+Neonectria	other	plant_pathogen	Sordariomycetes	Nectriaceae	FungalTraits	no
+Neopestalotiopsis	other	plant_pathogen	Sordariomycetes	Pestalotiopsidaceae	FungalTraits	no
+Neopseudocercosporella	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Neosartorya	ground_saprotroph	unspecified_saprotroph	Eurotiomycetes	Aspergillaceae	FungalTraits	yes
+Neoschizothecium	undecided		Sordariomycetes	Neoschizotheciaceae	no answer	no
+Neoscytalidium	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Neothyriopsis	undecided		Dothideomycetes	Incertae sedis	no answer	no
+Neozygites	other	animal_parasite	Entomophthoromycetes	Neozygitaceae	FungalTraits	no
+Nephroma	other	lichenized	Lecanoromycetes	Nephromataceae	FungalTraits	no
+Nephromopsis	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Nesolechia	other	lichen_parasite	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Neuropogon	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Neurospora	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Sordariaceae	FungalTraits	yes
+Nia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Niaceae	FungalTraits	no
+Nidula	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Nidularia	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Niebla	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Niesslia	ground_saprotroph	litter_saprotroph	Sordariomycetes	Niessliaceae	FungalTraits	yes
+Nigrohirschioporus	wood_saprotroph		Agaricomycetes	Hirschioporaceae	decision	no
+Niorma	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Niptera	ground_saprotroph	litter_saprotroph	Leotiomycetes	Mollisiaceae	FungalTraits	yes
+Normandina	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Nothoamylascus	undecided		Pezizomycetes	Pezizaceae	no answer	no
+Nothocorticium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Nothofagiporus	wood_saprotroph		Agaricomycetes	Postiaceae	decision	no
+Nothojafnea	root_partner	ectomycorrhizal	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Nothophaeocryptopus	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Nothophellinus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Nothorhytisma	other	plant_pathogen	Leotiomycetes	Rhytismataceae	FungalTraits	no
+Notoparmelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Obba	wood_saprotroph	wood_saprotroph	Agaricomycetes	Gelatoporiaceae	FungalTraits	no
+Ochroconis	other	animal_parasite	Incertae sedis	Incertae sedis	FungalTraits	no
+Ochrolechia	other	lichenized	Lecanoromycetes	Ochrolechiaceae	FungalTraits	no
+Octaviania	root_partner	ectomycorrhizal	Agaricomycetes	Boletaceae	FungalTraits	no
+Octospora	other	moss_symbiont	Pezizomycetes	Pyronemataceae	FungalTraits	no
+Oehlia	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Glomeraceae	FungalTraits	yes
+Oevstedalia	other	lichenized	Incertae sedis	Incertae sedis	FungalTraits	no
+Oidiopsis	other	plant_pathogen	Leotiomycetes	Erysiphaceae	FungalTraits	no
+Oidium	other	plant_pathogen	Leotiomycetes	Erysiphaceae	FungalTraits	no
+Okeanomyces	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Oligoporus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Dacryobolaceae	FungalTraits	no
+Oliveonia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Oliveoniaceae	FungalTraits	no
+Ombrophila	wood_saprotroph	wood_saprotroph	Leotiomycetes	Gelatinodiscaceae	FungalTraits	yes
+Omphalia	wood_saprotroph		Agaricomycetes	Incertae sedis	decision	no
+Omphalina	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Omphalodium	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Oncocladium	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Gymnoascaceae	FungalTraits	yes
+Oosporidium	ground_saprotroph	unspecified_saprotroph	Saccharomycetes	Incertae sedis	FungalTraits	no
+Opegrapha	other	lichenized	Arthoniomycetes	Opegraphaceae	FungalTraits	no
+Ophiobolus	ground_saprotroph	litter_saprotroph	Dothideomycetes	Phaeosphaeriaceae	FungalTraits	yes
+Ophiocordyceps	other	animal_parasite	Sordariomycetes	Ophiocordycipitaceae	FungalTraits	no
+Ophiognomonia	other	plant_pathogen	Sordariomycetes	Gnomoniaceae	FungalTraits	no
+Ophioparma	other	lichenized	Lecanoromycetes	Ophioparmaceae	FungalTraits	no
+Ophiostoma	other	plant_pathogen	Sordariomycetes	Ceratocystidaceae	FungalTraits	no
+Ophiostomella	undecided		Sordariomycetes	Incertae sedis	no answer	no
+Orbilia	wood_saprotroph	wood_saprotroph	Orbiliomycetes	Arthrobotryaceae	FungalTraits	no
+Oropogon	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Otidea	root_partner	ectomycorrhizal	Pezizomycetes	Otideaceae	FungalTraits	yes
+Pachnolepia	other	lichenized	Arthoniomycetes	Arthoniaceae	FungalTraits	no
+Pachyphiale	other		Lecanoromycetes	Gyalectaceae	family guess (5 of 5 genera)	no
+Pacispora	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Glomeraceae	FungalTraits	yes
+Pactilia	undecided		Incertae sedis	Incertae sedis	no answer	no
+Paecilomyces	other	foliar_endophyte	Eurotiomycetes	Aspergillaceae	FungalTraits	no
+Palicella	other	lichenized	Lecanoromycetes	Lecanoraceae	FungalTraits	no
+Panaeolina	ground_saprotroph	soil_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Panaeolus	ground_saprotroph	dung_saprotroph	Agaricomycetes	Galeropsidaceae	FungalTraits	no
+Panellus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Mycenaceae	FungalTraits	no
+Pannaria	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Pannoparmelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Papiliotrema	other	mycoparasite	Tremellomycetes	Rhynchogastremaceae	FungalTraits	no
+Paracercosporidium	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Paraconiothyrium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Didymosphaeriaceae	FungalTraits	yes
+Paracorymbiglomus	root_partner		Glomeromycetes	Diversisporaceae	family guess (7 of 7 genera)	yes
+Paradendryphiella	other	plant_pathogen	Dothideomycetes	Pleosporaceae	FungalTraits	no
+Paragalactinia	undecided		Pezizomycetes	Pezizaceae	no answer	no
+Paraglomus	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Paraglomeraceae	FungalTraits	yes
+Paraisaria	other	animal_parasite	Sordariomycetes	Ophiocordycipitaceae	FungalTraits	no
+Paramyrothecium	ground_saprotroph	soil_saprotroph	Sordariomycetes	Stachybotryaceae	FungalTraits	yes
+Paranthostomella	undecided		Sordariomycetes	Xylariaceae	no answer	no
+Paraphaeosphaeria	wood_saprotroph	wood_saprotroph	Dothideomycetes	Didymosphaeriaceae	FungalTraits	yes
+Paraphyton	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Arthrodermataceae	FungalTraits	yes
+Parasarocladium	other		Sordariomycetes	Sarocladiaceae	family guess (1 of 1 genera)	no
+Parasiphula	other	lichenized	Lecanoromycetes	Coccotremataceae	FungalTraits	no
+Parasola	ground_saprotroph	soil_saprotroph	Agaricomycetes	Psathyrellaceae	FungalTraits	no
+Parastagonospora	other	plant_pathogen	Dothideomycetes	Phaeosphaeriaceae	FungalTraits	no
+Parmelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Parmeliella	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Parmelina	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Parmeliopsis	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Parmentaria	other		Eurotiomycetes	Verrucariaceae	family guess (50 of 51 genera)	no
+Parmotrema	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Parodiella	other	plant_pathogen	Dothideomycetes	Parodiellaceae	FungalTraits	no
+Parvocarpum	undecided		Glomeromycetes	Sclerocystaceae	no answer	no
+Parvoplaca	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Patellaria	wood_saprotroph	wood_saprotroph	Dothideomycetes	Patellariaceae	FungalTraits	yes
+Patinella	wood_saprotroph	wood_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Paurocotylis	ground_saprotroph	soil_saprotroph	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Paxillus	root_partner	ectomycorrhizal	Agaricomycetes	Paxillaceae	FungalTraits	no
+Pellicularia	other		Agaricomycetes	Ceratobasidiaceae	decision	no
+Peltigera	other	lichenized	Lecanoromycetes	Peltigeraceae	FungalTraits	no
+Peltula	other	lichenized	Lichinomycetes	Peltulaceae	FungalTraits	no
+Peltularia	other	lichenized	Lecanoromycetes	Coccocarpiaceae	FungalTraits	no
+Penicillium	ground_saprotroph	unspecified_saprotroph	Eurotiomycetes	Aspergillaceae	FungalTraits	yes
+Peniophora	wood_saprotroph	wood_saprotroph	Agaricomycetes	Peniophoraceae	FungalTraits	no
+Peniophorella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Rickenellaceae	FungalTraits	no
+Pentagenella	other	lichenized	Arthoniomycetes	Opegraphaceae	FungalTraits	no
+Penzigia	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	yes
+Periconia	other	plant_pathogen	Dothideomycetes	Periconiaceae	FungalTraits	no
+Peridiothelia	ground_saprotroph	litter_saprotroph	Dothideomycetes	Pleomassariaceae	FungalTraits	yes
+Peroneutypa	other	plant_pathogen	Sordariomycetes	Diatrypaceae	FungalTraits	no
+Pertusaria	other	lichenized	Lecanoromycetes	Pertusariaceae	FungalTraits	no
+Pestalotia	other	plant_pathogen	Sordariomycetes	Pestalotiopsidaceae	FungalTraits	no
+Pestalotiopsis	other	plant_pathogen	Sordariomycetes	Pestalotiopsidaceae	FungalTraits	no
+Pewenomyces	other		Eurotiomycetes	Coryneliaceae	family guess (7 of 7 genera)	no
+Peyritschiella	other	animal_parasite	Laboulbeniomycetes	Laboulbeniaceae	FungalTraits	no
+Peyronellaea	other	plant_pathogen	Dothideomycetes	Didymellaceae	FungalTraits	no
+Pezicula	other	root_endophyte	Leotiomycetes	Dermateaceae	FungalTraits	no
+Peziza	ground_saprotroph	soil_saprotroph	Pezizomycetes	Pezizaceae	FungalTraits	yes
+Pezizella	other	root_endophyte	Leotiomycetes	Pezizellaceae	FungalTraits	no
+Pezoloma	other	root_endophyte	Leotiomycetes	Discinellaceae	FungalTraits	no
+Pezomela	other	plant_pathogen	Leotiomycetes	Incertae sedis	FungalTraits	no
+Phacidium	other	plant_pathogen	Leotiomycetes	Phacidiaceae	FungalTraits	no
+Phacopsis	other	lichen_parasite	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Phaedropezia	undecided		Pezizomycetes	Pyronemataceae	no answer	no
+Phaeoclavulina	ground_saprotroph	litter_saprotroph	Agaricomycetes	Gomphaceae	FungalTraits	no
+Phaeocryptopus	other	plant_pathogen	Dothideomycetes	Capnodiaceae	FungalTraits	no
+Phaeographina	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Phaeographis	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Phaeohelotium	root_partner	ectomycorrhizal	Leotiomycetes	Helotiaceae	FungalTraits	yes
+Phaeolus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Laetiporaceae	FungalTraits	no
+Phaeomarasmius	wood_saprotroph	wood_saprotroph	Agaricomycetes	Tubariaceae	FungalTraits	no
+Phaeophacidium	other	plant_pathogen	Leotiomycetes	Rhytismataceae	FungalTraits	no
+Phaeophyscia	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Phaeorrhiza	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Phaeosaccardinula	other	sooty_mold	Eurotiomycetes	Chaetothyriaceae	FungalTraits	no
+Phaeosperma	wood_saprotroph		Sordariomycetes	Lopadostomataceae	family guess (4 of 5 genera)	yes
+Phaeosphaeria	ground_saprotroph	litter_saprotroph	Dothideomycetes	Phaeosphaeriaceae	FungalTraits	yes
+Phaeospora	other	lichen_parasite	Dothideomycetes	Incertae sedis	FungalTraits	no
+Phaeosporobolus	other	lichen_parasite	Arthoniomycetes	Phaeococcomycetaceae	FungalTraits	no
+Phallus	ground_saprotroph	soil_saprotroph	Agaricomycetes	Phallaceae	FungalTraits	no
+Phanerochaete	wood_saprotroph	wood_saprotroph	Agaricomycetes	Phanerochaetaceae	FungalTraits	no
+Phanerodontia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Phaneromyces	wood_saprotroph	wood_saprotroph	Lecanoromycetes	Phaneromycetaceae	FungalTraits	no
+Phellinus	other	plant_pathogen	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Phialocephala	ground_saprotroph	soil_saprotroph	Leotiomycetes	Mollisiaceae	FungalTraits	yes
+Phialophora	ground_saprotroph	litter_saprotroph	Eurotiomycetes	Herpotrichiellaceae	FungalTraits	yes
+Phlebia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Meruliaceae	FungalTraits	no
+Phlebiopsis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Phanerochaetaceae	FungalTraits	no
+Phlebopus	other	arthropod-associated	Agaricomycetes	Boletinellaceae	FungalTraits	no
+Phloeomana	wood_saprotroph	wood_saprotroph	Agaricomycetes	Porotheleaceae	FungalTraits	no
+Phlyctis	other	lichenized	Lecanoromycetes	Phlyctidaceae	FungalTraits	no
+Pholiota	wood_saprotroph	wood_saprotroph	Agaricomycetes	Strophariaceae	FungalTraits	no
+Phoma	other	plant_pathogen	Dothideomycetes	Didymellaceae	FungalTraits	no
+Phomatospora	wood_saprotroph	wood_saprotroph	Sordariomycetes	Phomatosporaceae	FungalTraits	yes
+Phomopsis	other	plant_pathogen	Sordariomycetes	Diaporthaceae	FungalTraits	no
+Phormopsora	other		Lecanoromycetes	Pannariaceae	family guess (34 of 34 genera)	no
+Phragmidium	other	plant_pathogen	Pucciniomycetes	Phragmidiaceae	FungalTraits	no
+Phyllachora	other	plant_pathogen	Sordariomycetes	Phyllachoraceae	FungalTraits	no
+Phyllactinia	other	plant_pathogen	Leotiomycetes	Erysiphaceae	FungalTraits	no
+Phyllisciella	other	lichenized	Lichinomycetes	Lichinaceae	FungalTraits	no
+Phylloporia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Phyllopsora	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Phylloscypha	undecided		Pezizomycetes	Pezizaceae	no answer	no
+Phyllosticta	other	plant_pathogen	Dothideomycetes	Phyllostictaceae	FungalTraits	no
+Physalacria	wood_saprotroph	wood_saprotroph	Agaricomycetes	Physalacriaceae	FungalTraits	no
+Physalospora	wood_saprotroph	wood_saprotroph	Sordariomycetes	Hyponectriaceae	FungalTraits	yes
+Physalosporella	undecided		Incertae sedis	Incertae sedis	no answer	no
+Physcia	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Physconia	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Physma	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Physoderma	other	plant_pathogen	Blastocladiomycetes	Physodermataceae	FungalTraits	no
+Pichia	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Picipes	wood_saprotroph	wood_saprotroph	Agaricomycetes	Polyporaceae	FungalTraits	no
+Pilaira	ground_saprotroph	soil_saprotroph	Mucoromycetes	Mucoraceae	FungalTraits	no
+Pilidium	other	plant_pathogen	Leotiomycetes	Chaetomellaceae	FungalTraits	no
+Pilobolus	ground_saprotroph	dung_saprotroph	Mucoromycetes	Pilobolaceae	FungalTraits	no
+Piptocephalis	other	mycoparasite	Zoopagomycetes	Piptocephalidaceae	FungalTraits	no
+Pirella	ground_saprotroph	soil_saprotroph	Mucoromycetes	Mucoraceae	FungalTraits	no
+Piricauda	other	foliar_endophyte	Incertae sedis	Incertae sedis	FungalTraits	no
+Pistillaria	ground_saprotroph	litter_saprotroph	Agaricomycetes	Typhulaceae	FungalTraits	no
+Pithomyces	other	plant_pathogen	Dothideomycetes	Astrosphaeriellaceae	FungalTraits	no
+Placidiopsis	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Placidium	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Placodium	other		Lecanoromycetes	Teloschistaceae	family guess (81 of 81 genera)	no
+Placomaronea	other	lichenized	Candelariomycetes	Candelariaceae	FungalTraits	no
+Placopsis	other	lichenized	Lecanoromycetes	Trapeliaceae	FungalTraits	no
+Placosphaeria	other	plant_pathogen	Dothideomycetes	Incertae sedis	FungalTraits	no
+Placostroma	other		Sordariomycetes	Phyllachoraceae	family guess (48 of 53 genera)	no
+Placynthiella	other	lichenized	Lecanoromycetes	Trapeliaceae	FungalTraits	no
+Placynthiopsis	other	lichenized	Lecanoromycetes	Placynthiaceae	FungalTraits	no
+Placynthium	other	lichenized	Lecanoromycetes	Placynthiaceae	FungalTraits	no
+Platismatia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Plectania	ground_saprotroph	litter_saprotroph	Pezizomycetes	Sarcosomataceae	FungalTraits	yes
+Plectocarpon	other	lichen_parasite	Arthoniomycetes	Lecanographaceae	FungalTraits	no
+Plectosphaerella	other	plant_pathogen	Sordariomycetes	Plectosphaerellaceae	FungalTraits	no
+Plectronidiopsis	undecided		Incertae sedis	Incertae sedis	no answer	no
+Pleonectria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Incertae sedis	FungalTraits	yes
+Pleopsidium	other	lichenized	Lecanoromycetes	Acarosporaceae	FungalTraits	no
+Pleosphaeria	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Incertae sedis	FungalTraits	yes
+Pleospora	other	plant_pathogen	Dothideomycetes	Pleosporaceae	FungalTraits	no
+Pleotrichocladium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Melanommataceae	FungalTraits	yes
+Pleuroascus	ground_saprotroph	dung_saprotroph	Leotiomycetes	Pleuroascaceae	FungalTraits	no
+Pleurocollybia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Callistosporiaceae	FungalTraits	no
+Pleuroflammula	wood_saprotroph	wood_saprotroph	Agaricomycetes	Crepidotaceae	FungalTraits	no
+Pleuropedium	undecided		Incertae sedis	Incertae sedis	no answer	no
+Pleuroplacosphaeria	undecided		Incertae sedis	Incertae sedis	no answer	no
+Pleurotrema	wood_saprotroph	wood_saprotroph	Eurotiomycetes	Pyrenulaceae	FungalTraits	yes
+Pleurotus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Pleurotaceae	FungalTraits	no
+Pluteus	ground_saprotroph	litter_saprotroph	Agaricomycetes	Pluteaceae	FungalTraits	no
+Pneumocystis	other	animal_parasite	Pneumocystomycetes	Pneumocystaceae	FungalTraits	no
+Poculum	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rutstroemiaceae	FungalTraits	yes
+Pododimeria	other	plant_pathogen	Dothideomycetes	Pododimeriaceae	FungalTraits	no
+Podoserpula	wood_saprotroph	wood_saprotroph	Agaricomycetes	Amylocorticiaceae	FungalTraits	no
+Podosphaera	other	plant_pathogen	Leotiomycetes	Erysiphaceae	FungalTraits	no
+Podospora	ground_saprotroph	dung_saprotroph	Sordariomycetes	Podosporaceae	FungalTraits	no
+Podostictina	other	lichenized	Lecanoromycetes	Lobariaceae	FungalTraits	no
+Poeltiaria	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Poeltidea	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Poeltonia	other		Lecanoromycetes	Physciaceae	family guess (18 of 18 genera)	no
+Polioma	other	plant_pathogen	Pucciniomycetes	Pucciniaceae	FungalTraits	no
+Polyblastia	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Polyblastidium	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Polycauliona	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Polycoccum	other	lichen_parasite	Dothideomycetes	Polycoccaceae	FungalTraits	no
+Polymeridium	other	lichenized	Dothideomycetes	Trypetheliaceae	FungalTraits	no
+Polyozosia	other		Lecanoromycetes	Lecanoraceae	family guess (33 of 33 genera)	no
+Polyporus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Polyporaceae	FungalTraits	no
+Polyscytalum	other	plant_pathogen	Incertae sedis	Incertae sedis	FungalTraits	no
+Polythrincium	ground_saprotroph	litter_saprotroph	Dothideomycetes	Mycosphaerellaceae	FungalTraits	yes
+Pontoporeia	wood_saprotroph	wood_saprotroph	Dothideomycetes	Zopfiaceae	FungalTraits	yes
+Porina	other	lichenized	Lecanoromycetes	Pertusariaceae	FungalTraits	no
+Porinula	other		Dothideomycetes	Monoblastiaceae	family guess (6 of 6 genera)	no
+Porocyphus	other	lichenized	Lichinomycetes	Lichinaceae	FungalTraits	no
+Porostereum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Phanerochaetaceae	FungalTraits	no
+Porpidia	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Porpoloma	root_partner	ectomycorrhizal	Agaricomycetes	Tricholomataceae	FungalTraits	no
+Porterula	undecided		Dothideomycetes	Incertae sedis	no answer	no
+Postia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Dacryobolaceae	FungalTraits	no
+Potridiscus	ground_saprotroph	litter_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Potriphila	other	plant_pathogen	Lecanoromycetes	Odontotremataceae	FungalTraits	no
+Prillieuxina	other	epiphyte	Dothideomycetes	Asterinaceae	FungalTraits	no
+Proliferodiscus	wood_saprotroph	wood_saprotroph	Leotiomycetes	Lachnaceae	FungalTraits	yes
+Pronectria	other	lichen_parasite	Sordariomycetes	Bionectriaceae	FungalTraits	no
+Propolis	other	plant_pathogen	Leotiomycetes	Propoliaceae	FungalTraits	no
+Protohydnum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Protopannaria	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Protoparmelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Protoparmeliopsis	other	lichenized	Lecanoromycetes	Lecanoraceae	FungalTraits	no
+Protoroccella	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Protostropharia	ground_saprotroph	dung_saprotroph	Agaricomycetes	Strophariaceae	FungalTraits	no
+Protousnea	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Psathyloma	root_partner	ectomycorrhizal	Agaricomycetes	Hymenogastraceae	FungalTraits	no
+Psathyrella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Psathyrellaceae	FungalTraits	no
+Psathyromyces	other		Lecanoromycetes	Gomphillaceae	family guess (26 of 26 genera)	no
+Pseudallescheria	ground_saprotroph	soil_saprotroph	Sordariomycetes	Microascaceae	FungalTraits	yes
+Pseudephebe	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Pseudeurotium	ground_saprotroph	dung_saprotroph	Leotiomycetes	Pseudeurotiaceae	FungalTraits	no
+Pseudoasperisporium	undecided		Incertae sedis	Incertae sedis	no answer	no
+Pseudobaeospora	ground_saprotroph	soil_saprotroph	Agaricomycetes	Tricholomataceae	FungalTraits	no
+Pseudobogoriella	other	lichenized	Dothideomycetes	Trypetheliaceae	FungalTraits	no
+Pseudocercospora	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Pseudoclitocybe	ground_saprotroph	litter_saprotroph	Agaricomycetes	Pseudoclitocybaceae	FungalTraits	no
+Pseudocyphellaria	other	lichenized	Lecanoromycetes	Lobariaceae	FungalTraits	no
+Pseudogymnoascus	ground_saprotroph	soil_saprotroph	Leotiomycetes	Pseudeurotiaceae	FungalTraits	yes
+Pseudohalonectria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Pseudohalonectriaceae	FungalTraits	yes
+Pseudohelotium	ground_saprotroph	litter_saprotroph	Leotiomycetes	Helotiaceae	FungalTraits	yes
+Pseudohydropus	wood_saprotroph		Agaricomycetes	Porotheleaceae	family guess (8 of 10 genera)	no
+Pseudoidium	other	plant_pathogen	Leotiomycetes	Erysiphaceae	FungalTraits	no
+Pseudoinonotus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Pseudomarasmius	ground_saprotroph		Agaricomycetes	Omphalotaceae	decision	no
+Pseudomitrula	wood_saprotroph	wood_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Pseudopeziza	other	plant_pathogen	Leotiomycetes	Drepanopezizaceae	FungalTraits	no
+Pseudophlebia	wood_saprotroph		Agaricomycetes	Meruliaceae	family guess (21 of 21 genera)	no
+Pseudopithomyces	other	plant_pathogen	Dothideomycetes	Didymosphaeriaceae	FungalTraits	no
+Pseudoplectania	ground_saprotroph	litter_saprotroph	Pezizomycetes	Sarcosomataceae	FungalTraits	yes
+Pseudopyrenula	other	lichenized	Dothideomycetes	Trypetheliaceae	FungalTraits	no
+Pseudosagedia	other	lichenized	Lecanoromycetes	Porinaceae	FungalTraits	no
+Psilocistella	wood_saprotroph	wood_saprotroph	Leotiomycetes	Hyaloscyphaceae	FungalTraits	yes
+Psilocybe	ground_saprotroph	litter_saprotroph	Agaricomycetes	Hymenogastraceae	FungalTraits	no
+Psiloglonium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Hysteriaceae	FungalTraits	yes
+Psilolechia	other	lichenized	Dothideomycetes	Trypetheliaceae	FungalTraits	no
+Psiloparmelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Psora	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Psoroglaena	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Psoroma	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Psoromaria	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Psorophorus	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Psorotichia	other	lichenized	Lichinomycetes	Lichinaceae	FungalTraits	no
+Psorula	other	lichenized	Lecanoromycetes	Psoraceae	FungalTraits	no
+Pteridomyces	wood_saprotroph	wood_saprotroph	Agaricomycetes	Atheliaceae	FungalTraits	no
+Pterula	ground_saprotroph	litter_saprotroph	Agaricomycetes	Pterulaceae	FungalTraits	no
+Pterulicium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Pterulaceae	FungalTraits	no
+Pterygiopsis	other	lichenized	Lichinomycetes	Lichinaceae	FungalTraits	no
+Puccinia	other	plant_pathogen	Pucciniomycetes	Pucciniaceae	FungalTraits	no
+Pucciniastrum	other	plant_pathogen	Pucciniomycetes	Pucciniastraceae	FungalTraits	no
+Pucciniola	other		Pucciniomycetes	Pucciniaceae	family guess (36 of 36 genera)	no
+Pulvinula	root_partner	ectomycorrhizal	Pezizomycetes	Pulvinulaceae	FungalTraits	yes
+Punctelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Punctularia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Punctulariaceae	FungalTraits	no
+Punctulariopsis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Punctulariaceae	FungalTraits	no
+Purpureocillium	other	animal_parasite	Sordariomycetes	Ophiocordycipitaceae	FungalTraits	no
+Puttea	other	lichenized	Lecanoromycetes	Incertae sedis	FungalTraits	no
+Pyrenastrum	other		Eurotiomycetes	Pyrenulaceae	family guess (10 of 12 genera)	no
+Pyrenidium	other	lichen_parasite	Dothideomycetes	Pyrenidiaceae	FungalTraits	no
+Pyrenocollema	other	lichenized	Incertae sedis	Incertae sedis	FungalTraits	no
+Pyrenopeziza	other	plant_pathogen	Leotiomycetes	Ploettnerulaceae	FungalTraits	no
+Pyrenophora	other	plant_pathogen	Dothideomycetes	Pleosporaceae	FungalTraits	no
+Pyrenula	other	lichenized	Eurotiomycetes	Pyrenulaceae	FungalTraits	no
+Pyricularia	other	plant_pathogen	Sordariomycetes	Pyriculariaceae	FungalTraits	no
+Pyronema	ground_saprotroph	soil_saprotroph	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Pyxidiophora	ground_saprotroph	litter_saprotroph	Laboulbeniomycetes	Pyxidiophoraceae	FungalTraits	no
+Pyxine	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Quaternaria	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Diatrypaceae	FungalTraits	yes
+Radulidium	ground_saprotroph	unspecified_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Radulomyces	wood_saprotroph	wood_saprotroph	Agaricomycetes	Radulomycetaceae	FungalTraits	no
+Raesaenenia	other		Lecanoromycetes	Parmeliaceae	family guess (97 of 97 genera)	no
+Ragnhildiana	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Ramalina	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Ramaria	root_partner	ectomycorrhizal	Agaricomycetes	Gomphaceae	FungalTraits	no
+Ramariopsis	ground_saprotroph	soil_saprotroph	Agaricomycetes	Clavariaceae	FungalTraits	no
+Ramboldia	other	lichenized	Lecanoromycetes	Ramboldiaceae	FungalTraits	no
+Ramularia	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Ravenelia	other	plant_pathogen	Pucciniomycetes	Raveneliaceae	FungalTraits	no
+Rectifusarium	other	plant_pathogen	Sordariomycetes	Nectriaceae	FungalTraits	no
+Redonia	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Redonographa	other	lichenized	Lecanoromycetes	Redonographaceae	FungalTraits	no
+Rehmia	other		Lecanoromycetes	Rhizocarpaceae	family guess (4 of 4 genera)	no
+Relicina	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Remispora	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Renispora	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Onygenaceae	FungalTraits	yes
+Repetobasidium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hydnaceae	FungalTraits	no
+Resinicium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Rickenellaceae	FungalTraits	no
+Resinogalea	ground_saprotroph	unspecified_saprotroph	Lecanoromycetes	Bruceomycetaceae	FungalTraits	no
+Resupinatus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Pleurotaceae	FungalTraits	no
+Rhabdocline	other	plant_pathogen	Leotiomycetes	Cenangiaceae	FungalTraits	no
+Rhabdospora	ground_saprotroph	unspecified_saprotroph	Dothideomycetes	Mycosphaerellaceae	FungalTraits	yes
+Rhacodiopsis	undecided		Eurotiomycetes	Herpotrichiellaceae	no answer	no
+Rhamphoria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Annulatascaceae	FungalTraits	yes
+Rhinocladiella	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Herpotrichiellaceae	FungalTraits	yes
+Rhizocarpon	other	lichenized	Lecanoromycetes	Rhizocarpaceae	FungalTraits	no
+Rhizochaete	wood_saprotroph	wood_saprotroph	Agaricomycetes	Phanerochaetaceae	FungalTraits	no
+Rhizoctonia	other	plant_pathogen	Agaricomycetes	Ceratobasidiaceae	FungalTraits	no
+Rhizodiscina	wood_saprotroph	wood_saprotroph	Dothideomycetes	Rhizodiscinaceae	FungalTraits	yes
+Rhizoglomus	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Glomeraceae	FungalTraits	yes
+Rhizomorpha	ground_saprotroph		Agaricomycetes	Physalacriaceae	decision	no
+Rhizophagus	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Glomeraceae	FungalTraits	yes
+Rhizoplaca	other	lichenized	Lecanoromycetes	Lecanoraceae	FungalTraits	no
+Rhizopogon	root_partner	ectomycorrhizal	Agaricomycetes	Rhizopogonaceae	FungalTraits	no
+Rhizopus	ground_saprotroph	soil_saprotroph	Mucoromycetes	Rhizopodaceae	FungalTraits	no
+Rhizosphaera	other	plant_pathogen	Dothideomycetes	Venturiaceae	FungalTraits	no
+Rhizothyrium	ground_saprotroph	litter_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Rhodocollybia	ground_saprotroph	litter_saprotroph	Agaricomycetes	Omphalotaceae	FungalTraits	no
+Rhodocybe	ground_saprotroph	litter_saprotroph	Agaricomycetes	Entolomataceae	FungalTraits	no
+Rhodosporidiobolus	ground_saprotroph	unspecified_saprotroph	Microbotryomycetes	Sporidiobolaceae	FungalTraits	no
+Rhodotorula	ground_saprotroph	unspecified_saprotroph	Microbotryomycetes	Sporidiobolaceae	FungalTraits	no
+Rhynchobrunnera	undecided		Leotiomycetes	Ploettnerulaceae	no answer	no
+Rhynchosphaeria	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Incertae sedis	FungalTraits	yes
+Rhynchosporium	other	plant_pathogen	Leotiomycetes	Ploettnerulaceae	FungalTraits	no
+Rhypophila	undecided		Sordariomycetes	Naviculisporaceae	no answer	no
+Rhytidhysteron	wood_saprotroph	wood_saprotroph	Dothideomycetes	Patellariaceae	FungalTraits	yes
+Rhytidospora	ground_saprotroph	dung_saprotroph	Sordariomycetes	Ceratostomataceae	FungalTraits	no
+Rickenella	other	plant_pathogen	Agaricomycetes	Rickenellaceae	FungalTraits	no
+Rigidoporus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Meripilaceae	FungalTraits	no
+Rimbachia	other	plant_pathogen	Agaricomycetes	Incertae sedis	FungalTraits	no
+Rimularia	other	lichenized	Lecanoromycetes	Trapeliaceae	FungalTraits	no
+Rinodina	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Rinodinella	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Ripartites	ground_saprotroph	litter_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Roccella	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Roccellina	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Roccellinastrum	other	lichenized	Lecanoromycetes	Byssolomataceae	FungalTraits	no
+Rogellia	other	plant_pathogen	Lecanoromycetes	Odontotremataceae	FungalTraits	no
+Roridomyces	ground_saprotroph	litter_saprotroph	Agaricomycetes	Mycenaceae	FungalTraits	no
+Rosellinia	other	plant_pathogen	Sordariomycetes	Xylariaceae	FungalTraits	no
+Roselliniella	other	lichen_parasite	Sordariomycetes	Incertae sedis	FungalTraits	no
+Roussoella	wood_saprotroph	wood_saprotroph	Dothideomycetes	Roussoellaceae	FungalTraits	yes
+Rubellofomes	wood_saprotroph	wood_saprotroph	Agaricomycetes	Fomitopsidaceae	FungalTraits	no
+Ruhlandiella	root_partner	ectomycorrhizal	Pezizomycetes	Pezizaceae	FungalTraits	yes
+Russula	root_partner	ectomycorrhizal	Agaricomycetes	Russulaceae	FungalTraits	no
+Rutstroemia	ground_saprotroph	litter_saprotroph	Leotiomycetes	Rutstroemiaceae	FungalTraits	yes
+Ryvardenia	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Saccharomyces	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Saccharomycodes	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycodaceae	FungalTraits	no
+Saccharomycopsis	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycopsidaceae	FungalTraits	no
+Saccobolus	ground_saprotroph	dung_saprotroph	Pezizomycetes	Ascobolaceae	FungalTraits	no
+Saccothecium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Saccotheciaceae	FungalTraits	yes
+Sacculospora	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Acaulosporaceae	FungalTraits	yes
+Sagenidium	other		Arthoniomycetes	Roccellaceae	family guess (42 of 42 genera)	no
+Sanguineodiscus	other		Lecanoromycetes	Teloschistaceae	family guess (81 of 81 genera)	no
+Santessonia	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Sarcoscypha	wood_saprotroph	wood_saprotroph	Pezizomycetes	Sarcoscyphaceae	FungalTraits	yes
+Sarocladium	other	plant_pathogen	Sordariomycetes	Incertae sedis	FungalTraits	no
+Scedosporium	ground_saprotroph	soil_saprotroph	Sordariomycetes	Microascaceae	FungalTraits	yes
+Schaereria	other	lichenized	Lecanoromycetes	Schaereriaceae	FungalTraits	no
+Scheffersomyces	other	animal_endosymbiont	Saccharomycetes	Debaryomycetaceae	FungalTraits	no
+Schismatomma	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Schizonella	other	plant_pathogen	Ustilaginomycetes	Anthracoideaceae	FungalTraits	no
+Schizophyllum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Schizophyllaceae	FungalTraits	no
+Schizopora	wood_saprotroph	wood_saprotroph	Agaricomycetes	Schizoporaceae	FungalTraits	no
+Schizostoma	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Schizothecium	ground_saprotroph	dung_saprotroph	Sordariomycetes	Schizotheciaceae	FungalTraits	no
+Schmitzomia	other		Lecanoromycetes	Stictidaceae	family guess (22 of 29 genera)	no
+Schwanniomyces	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Sclerococcum	other	lichen_parasite	Eurotiomycetes	Dactylosporaceae	FungalTraits	no
+Sclerocystis	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Sclerocystaceae	FungalTraits	yes
+Scleroderma	root_partner	ectomycorrhizal	Agaricomycetes	Sclerodermataceae	FungalTraits	no
+Sclerophoma	ground_saprotroph	unspecified_saprotroph	Dothideomycetes	Dothioraceae	FungalTraits	yes
+Sclerophyton	other	lichenized	Arthoniomycetes	Opegraphaceae	FungalTraits	no
+Sclerostagonospora	ground_saprotroph	litter_saprotroph	Dothideomycetes	Phaeosphaeriaceae	FungalTraits	yes
+Sclerotinia	other	plant_pathogen	Leotiomycetes	Sclerotiniaceae	FungalTraits	no
+Sclerotium	other	plant_pathogen	Agaricomycetes	Typhulaceae	FungalTraits	no
+Scolicosporium	wood_saprotroph	wood_saprotroph	Dothideomycetes	Pleomassariaceae	FungalTraits	yes
+Scopulariopsis	ground_saprotroph	soil_saprotroph	Sordariomycetes	Microascaceae	FungalTraits	yes
+Scopuloides	wood_saprotroph	wood_saprotroph	Agaricomycetes	Meruliaceae	FungalTraits	no
+Scorpiosporium	undecided		Leotiomycetes	Tricladiaceae	no answer	no
+Scotomyces	wood_saprotroph	wood_saprotroph	Agaricomycetes	Ceratobasidiaceae	FungalTraits	no
+Scutellinia	wood_saprotroph	wood_saprotroph	Pezizomycetes	Pyronemataceae	FungalTraits	yes
+Scutellospora	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Scutellosporaceae	FungalTraits	yes
+Scutula	other	lichen_parasite	Lecanoromycetes	Byssolomataceae	FungalTraits	no
+Scytalidium	wood_saprotroph	wood_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Scythioria	undecided		Lecanoromycetes	Incertae sedis	no answer	no
+Scytinium	other	lichenized	Lecanoromycetes	Collemataceae	FungalTraits	no
+Scytinostroma	wood_saprotroph	wood_saprotroph	Agaricomycetes	Peniophoraceae	FungalTraits	no
+Seawardiella	other		Lecanoromycetes	Teloschistaceae	family guess (81 of 81 genera)	no
+Secoliga	other		Lecanoromycetes	Gyalectaceae	family guess (5 of 5 genera)	no
+Segestria	other	lichenized	Lecanoromycetes	Pertusariaceae	FungalTraits	no
+Seimatosporium	other	plant_pathogen	Sordariomycetes	Sporocadaceae	FungalTraits	no
+Seiridium	other	plant_pathogen	Sordariomycetes	Pestalotiopsidaceae	FungalTraits	no
+Seirophora	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Selinia	ground_saprotroph	dung_saprotroph	Sordariomycetes	Bionectriaceae	FungalTraits	no
+Sepedonium	other	mycoparasite	Sordariomycetes	Hypocreaceae	FungalTraits	no
+Septobasidium	other	animal_parasite	Pucciniomycetes	Septobasidiaceae	FungalTraits	no
+Septoglomus	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Septoglomeraceae	FungalTraits	yes
+Septoria	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Serpula	wood_saprotroph	wood_saprotroph	Agaricomycetes	Serpulaceae	FungalTraits	no
+Sertulicium	wood_saprotroph		Agaricomycetes	Incertae sedis	decision	no
+Setchelliogaster	root_partner	ectomycorrhizal	Agaricomycetes	Bolbitiaceae	FungalTraits	no
+Setophoma	other	plant_pathogen	Dothideomycetes	Phaeosphaeriaceae	FungalTraits	no
+Seuratia	other	plant_pathogen	Dothideomycetes	Seuratiaceae	FungalTraits	no
+Seynesiola	other		Dothideomycetes	Microthyriaceae	family guess (8 of 12 genera)	no
+Shackletonia	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Simiglomus	root_partner	arbuscular_mycorrhizal	Glomeromycetes	Kamienskiaceae	FungalTraits	yes
+Simocybe	wood_saprotroph	wood_saprotroph	Agaricomycetes	Crepidotaceae	FungalTraits	no
+Siphula	other	lichenized	Lecanoromycetes	Icmadophilaceae	FungalTraits	no
+Siphulastrum	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Sirococcus	other	plant_pathogen	Sordariomycetes	Incertae sedis	FungalTraits	no
+Sirozythiella	undecided		Incertae sedis	Incertae sedis	no answer	no
+Sistotrema	ground_saprotroph	litter_saprotroph	Agaricomycetes	Hydnaceae	FungalTraits	no
+Skeletocutis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incrustoporiaceae	FungalTraits	no
+Skottsbergiella	wood_saprotroph	wood_saprotroph	Sordariomycetes	Gnomoniaceae	FungalTraits	yes
+Skyttea	other	lichen_parasite	Leotiomycetes	Cordieritidaceae	FungalTraits	no
+Skyttella	other	lichen_parasite	Leotiomycetes	Cordieritidaceae	FungalTraits	no
+Solicoccozyma	ground_saprotroph	soil_saprotroph	Tremellomycetes	Piskurozymaceae	FungalTraits	yes
+Solitaria	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Solorina	other	lichenized	Lecanoromycetes	Peltigeraceae	FungalTraits	no
+Sordaria	ground_saprotroph	dung_saprotroph	Sordariomycetes	Sordariaceae	FungalTraits	no
+Sorosporium	other		Ustilaginomycetes	Glomosporiaceae	family guess (4 of 4 genera)	no
+Sowerbyella	other	unspecified	Pezizomycetes	Pyronemataceae	FungalTraits	no
+Speira	undecided		Dothideomycetes	Dictyosporiaceae	no answer	no
+Sphacelotheca	other	plant_pathogen	Dothideomycetes	Elsinoaceae	FungalTraits	no
+Sphaerellothecium	other	lichen_parasite	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Sphaeria	wood_saprotroph		Sordariomycetes	Hypoxylaceae	family guess (16 of 19 genera)	yes
+Sphaerobolus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Geastraceae	FungalTraits	no
+Sphaeronaema	undecided		Incertae sedis	Incertae sedis	no answer	no
+Sphaeronemopsis	undecided		Sordariomycetes	Ceratostomataceae	no answer	no
+Sphaeropezia	other	lichen_parasite	Lecanoromycetes	Odontotremataceae	FungalTraits	no
+Sphaerophorus	other	lichenized	Lecanoromycetes	Sphaerophoraceae	FungalTraits	no
+Sphaeropsis	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Sphaerulina	ground_saprotroph	litter_saprotroph	Dothideomycetes	Mycosphaerellaceae	FungalTraits	yes
+Spicaria	undecided		Incertae sedis	Incertae sedis	no answer	no
+Spilonema	other	lichenized	Lecanoromycetes	Coccocarpiaceae	FungalTraits	no
+Spirographa	other	lichen_parasite	Lecanoromycetes	Spirographaceae	FungalTraits	no
+Spiromastigoides	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Spiromastigoidaceae	FungalTraits	yes
+Spongipellis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Meruliaceae	FungalTraits	no
+Spongiporus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Dacryobolaceae	FungalTraits	no
+Sporastatia	other	lichenized	Lecanoromycetes	Sporastatiaceae	FungalTraits	no
+Sporhelminthium	undecided		Sordariomycetes	Magnaporthaceae	no answer	no
+Sporobolomyces	other	mycoparasite	Microbotryomycetes	Sporidiobolaceae	FungalTraits	no
+Sporocybe	undecided		Dothideomycetes	Incertae sedis	no answer	no
+Sporormiella	ground_saprotroph	litter_saprotroph	Dothideomycetes	Sporormiaceae	FungalTraits	yes
+Sporothrix	other	plant_pathogen	Sordariomycetes	Ophiostomataceae	FungalTraits	no
+Sporotrichum	other	plant_pathogen	Agaricomycetes	Phanerochaetaceae	FungalTraits	no
+Sprucidea	other	lichenized	Lecanoromycetes	Malmideaceae	FungalTraits	no
+Squamarina	other	lichenized	Lecanoromycetes	Stereocaulaceae	FungalTraits	no
+Squamulea	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Stachybotrys	wood_saprotroph	wood_saprotroph	Sordariomycetes	Stachybotryaceae	FungalTraits	yes
+Stagonospora	other	plant_pathogen	Dothideomycetes	Phaeosphaeriaceae	FungalTraits	no
+Stagonosporopsis	other	plant_pathogen	Dothideomycetes	Didymellaceae	FungalTraits	no
+Staphylotrichum	ground_saprotroph	soil_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Starmerella	other	nectar/tap_saprotroph	Saccharomycetes	Incertae sedis	FungalTraits	no
+Staurothele	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Steccherinum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Steccherinaceae	FungalTraits	no
+Steinera	other	lichenized	Lecanoromycetes	Koerberiaceae	FungalTraits	no
+Stellarangia	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Stemphylium	other	plant_pathogen	Dothideomycetes	Pleosporaceae	FungalTraits	no
+Stenocephalopsis	undecided		Incertae sedis	Incertae sedis	no answer	no
+Stenocladiella	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Stephanocyclos	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Stephanopus	root_partner	ectomycorrhizal	Agaricomycetes	Cortinariaceae	FungalTraits	no
+Stephanospora	ground_saprotroph	soil_saprotroph	Agaricomycetes	Stephanosporaceae	FungalTraits	no
+Stereocaulon	other	lichenized	Lecanoromycetes	Stereocaulaceae	FungalTraits	no
+Stereodiscus	wood_saprotroph		Agaricomycetes	Stereaceae	family guess (24 of 24 genera)	no
+Stereum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Stereaceae	FungalTraits	no
+Sticta	other	lichenized	Lecanoromycetes	Lobariaceae	FungalTraits	no
+Stictis	other	lichenized	Lecanoromycetes	Stictidaceae	FungalTraits	no
+Stictopatella	undecided		Incertae sedis	Incertae sedis	no answer	no
+Stigmidium	other	lichen_parasite	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Stigmina	other	plant_pathogen	Dothideomycetes	Mycosphaerellaceae	FungalTraits	no
+Stilbochaeta	undecided		Sordariomycetes	Chaetosphaeriaceae	no answer	no
+Stilbohypoxylon	ground_saprotroph	litter_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	yes
+Stomiopeltis	other	epiphyte	Dothideomycetes	Micropeltidaceae	FungalTraits	no
+Strattonia	ground_saprotroph	dung_saprotroph	Sordariomycetes	Strattoniaceae	FungalTraits	no
+Strickeria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Incertae sedis	FungalTraits	yes
+Strigula	other	lichenized	Dothideomycetes	Strigulaceae	FungalTraits	no
+Stromatinia	other	plant_pathogen	Leotiomycetes	Sclerotiniaceae	FungalTraits	no
+Stropharia	ground_saprotroph	litter_saprotroph	Agaricomycetes	Strophariaceae	FungalTraits	no
+Stuartella	other	epiphyte	Dothideomycetes	Incertae sedis	FungalTraits	no
+Subhysteropycnis	other	lichenized	Arthoniomycetes	Arthoniaceae	FungalTraits	no
+Subramaniula	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Chaetomiaceae	FungalTraits	yes
+Subulicystidium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hydnodontaceae	FungalTraits	no
+Sugiyamaella	other	animal_endosymbiont	Saccharomycetes	Trichomonascaceae	FungalTraits	no
+Suillus	root_partner	ectomycorrhizal	Agaricomycetes	Boletaceae	FungalTraits	no
+Sungouiella	other		Pichiomycetes	Metschnikowiaceae	family guess (2 of 3 genera)	no
+Syncephalastrum	ground_saprotroph	soil_saprotroph	Mucoromycetes	Syncephalastraceae	FungalTraits	no
+Synchytrium	other	plant_pathogen	Chytridiomycetes	Synchytriaceae	FungalTraits	no
+Syndiplodia	other		Dothideomycetes	Botryosphaeriaceae	family guess (30 of 36 genera)	no
+Systremma	undecided		Dothideomycetes	Dothideaceae	no answer	no
+Taedigera	other		Lecanoromycetes	Teloschistaceae	family guess (81 of 81 genera)	no
+Taeniolella	other	lichen_parasite	Dothideomycetes	Mytilinidiaceae	FungalTraits	no
+Talaromyces	ground_saprotroph	unspecified_saprotroph	Eurotiomycetes	Aspergillaceae	FungalTraits	yes
+Talpapellis	other	lichen_parasite	Incertae sedis	Incertae sedis	FungalTraits	no
+Tapellaria	other	lichenized	Lecanoromycetes	Byssolomataceae	FungalTraits	no
+Tapesia	ground_saprotroph	unspecified_saprotroph	Leotiomycetes	Mollisiaceae	FungalTraits	yes
+Taphrina	other	plant_pathogen	Taphrinomycetes	Taphrinaceae	FungalTraits	no
+Tapinella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Tapinellaceae	FungalTraits	no
+Tasmidella	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Tausonia	ground_saprotroph	soil_saprotroph	Tremellomycetes	Mrakiaceae	FungalTraits	yes
+Teichospora	ground_saprotroph	litter_saprotroph	Dothideomycetes	Teichosporaceae	FungalTraits	yes
+Teichosporella	wood_saprotroph	wood_saprotroph	Dothideomycetes	Incertae sedis	FungalTraits	yes
+Teloschistes	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Tenuipostia	wood_saprotroph		Agaricomycetes	Postiaceae	decision	no
+Tephrocybe	ground_saprotroph	soil_saprotroph	Agaricomycetes	Lyophyllaceae	FungalTraits	no
+Tephromela	other	lichenized	Lecanoromycetes	Tephromelataceae	FungalTraits	no
+Termitaria	ground_saprotroph	litter_saprotroph	Sordariomycetes	Kathistaceae	FungalTraits	yes
+Tetrachaetum	ground_saprotroph	litter_saprotroph	Leotiomycetes	Discinellaceae	FungalTraits	yes
+Tetracladium	ground_saprotroph	litter_saprotroph	Leotiomycetes	Incertae sedis	FungalTraits	yes
+Tetramelas	other	lichenized	Lecanoromycetes	Caliciaceae	FungalTraits	no
+Tetrapyrgos	ground_saprotroph	litter_saprotroph	Agaricomycetes	Marasmiaceae	FungalTraits	no
+Teuvoahtiana	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Thalloidima	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Thalloloma	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Thamnolecania	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Thamnolia	other	lichenized	Lecanoromycetes	Icmadophilaceae	FungalTraits	no
+Thaxterogaster	root_partner	ectomycorrhizal	Agaricomycetes	Cortinariaceae	FungalTraits	no
+Thecaphora	other	plant_pathogen	Ustilaginomycetes	Glomosporiaceae	FungalTraits	no
+Thecotheus	wood_saprotroph	wood_saprotroph	Pezizomycetes	Ascobolaceae	FungalTraits	yes
+Thelebolus	ground_saprotroph	dung_saprotroph	Leotiomycetes	Thelebolaceae	FungalTraits	no
+Thelenella	other	lichenized	Lecanoromycetes	Thelenellaceae	FungalTraits	no
+Thelephora	root_partner	ectomycorrhizal	Agaricomycetes	Thelephoraceae	FungalTraits	no
+Thelidium	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Thelocarpon	other	lichenized	Incertae sedis	Thelocarpaceae	FungalTraits	no
+Thelonectria	ground_saprotroph	litter_saprotroph	Sordariomycetes	Nectriaceae	FungalTraits	yes
+Thelopsis	other	lichenized	Lecanoromycetes	Stictidaceae	FungalTraits	no
+Thelotrema	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Thermoascus	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Aspergillaceae	FungalTraits	yes
+Thermomyces	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Incertae sedis	FungalTraits	yes
+Thyrea	other	lichenized	Lichinomycetes	Lichinaceae	FungalTraits	no
+Thyridium	wood_saprotroph	wood_saprotroph	Sordariomycetes	Thyridiaceae	FungalTraits	yes
+Thyrostroma	other	plant_pathogen	Dothideomycetes	Botryosphaeriaceae	FungalTraits	no
+Tilletia	other	plant_pathogen	Exobasidiomycetes	Tilletiaceae	FungalTraits	no
+Tolypocladium	other	animal_parasite	Sordariomycetes	Ophiocordycipitaceae	FungalTraits	no
+Tomentella	root_partner	ectomycorrhizal	Agaricomycetes	Thelephoraceae	FungalTraits	no
+Tomentellopsis	root_partner	ectomycorrhizal	Agaricomycetes	Thelephoraceae	FungalTraits	no
+Toninia	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Toniniopsis	other	lichenized	Lecanoromycetes	Ramalinaceae	FungalTraits	no
+Topeliopsis	other	lichenized	Lecanoromycetes	Graphidaceae	FungalTraits	no
+Toriella	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Tornabea	other	lichenized	Lecanoromycetes	Physciaceae	FungalTraits	no
+Torpedospora	wood_saprotroph	wood_saprotroph	Sordariomycetes	Torpedosporaceae	FungalTraits	yes
+Torrubiella	other	animal_parasite	Sordariomycetes	Cordycipitaceae	FungalTraits	no
+Torula	other	foliar_endophyte	Dothideomycetes	Torulaceae	FungalTraits	no
+Torulopsiella	undecided		Incertae sedis	Incertae sedis	no answer	no
+Torulopsis	undecided		Incertae sedis	Incertae sedis	no answer	no
+Trabutia	other	plant_pathogen	Sordariomycetes	Phyllachoraceae	FungalTraits	no
+Trametes	wood_saprotroph	wood_saprotroph	Agaricomycetes	Polyporaceae	FungalTraits	no
+Transdrakea	other		Lecanoromycetes	Teloschistaceae	family guess (81 of 81 genera)	no
+Tranzschelia	other	plant_pathogen	Pucciniomycetes	Tranzscheliaceae	FungalTraits	no
+Tranzscheliella	other	plant_pathogen	Ustilaginomycetes	Ustilaginaceae	FungalTraits	no
+Trapelia	other	lichenized	Lecanoromycetes	Trapeliaceae	FungalTraits	no
+Trapeliopsis	other	lichenized	Lecanoromycetes	Trapeliaceae	FungalTraits	no
+Trechispora	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hydnodontaceae	FungalTraits	no
+Trematosphaeria	wood_saprotroph	wood_saprotroph	Dothideomycetes	Trematosphaeriaceae	FungalTraits	yes
+Tremella	other	mycoparasite	Tremellomycetes	Tremellaceae	FungalTraits	no
+Tremolecia	other	lichenized	Lecanoromycetes	Hymeneliaceae	FungalTraits	no
+Tricellula	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Trichaptum	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Trichobolus	ground_saprotroph	dung_saprotroph	Pezizomycetes	Ascodesmidaceae	FungalTraits	no
+Trichocladium	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Chaetomiaceae	FungalTraits	yes
+Trichodelitschia	ground_saprotroph	dung_saprotroph	Dothideomycetes	Phaeotrichaceae	FungalTraits	no
+Trichoderma	other	mycoparasite	Sordariomycetes	Hypocreaceae	FungalTraits	no
+Trichoglossum	ground_saprotroph	soil_saprotroph	Geoglossomycetes	Geoglossaceae	FungalTraits	no
+Tricholoma	root_partner	ectomycorrhizal	Agaricomycetes	Tricholomataceae	FungalTraits	no
+Tricholomopsis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Trichonectriella	undecided		Sordariomycetes	Trichonectriaceae	no answer	no
+Trichopeltina	other	plant_pathogen	Dothideomycetes	Trichopeltinaceae	FungalTraits	no
+Trichopeziza	ground_saprotroph	litter_saprotroph	Leotiomycetes	Lachnaceae	FungalTraits	yes
+Trichophyton	other	animal_parasite	Eurotiomycetes	Arthrodermataceae	FungalTraits	no
+Trichosphaeria	other	lichen_parasite	Sordariomycetes	Trichosphaeriaceae	FungalTraits	no
+Trichosporon	other	animal_parasite	Tremellomycetes	Trichosporonaceae	FungalTraits	no
+Trichothecium	other	plant_pathogen	Sordariomycetes	Myrotheciomycetaceae	FungalTraits	no
+Trichothelium	other	lichenized	Lecanoromycetes	Trichotheliaceae	FungalTraits	no
+Trichromostroma	other		Sordariomycetes	Diatrypaceae	family guess (14 of 21 genera)	no
+Tricladiopsis	undecided		Incertae sedis	Incertae sedis	no answer	no
+Tricladium	ground_saprotroph	litter_saprotroph	Leotiomycetes	Tricladiaceae	FungalTraits	yes
+Tripospermum	ground_saprotroph	litter_saprotroph	Dothideomycetes	Capnodiaceae	FungalTraits	yes
+Triposporina	undecided		Incertae sedis	Incertae sedis	no answer	no
+Triposporium	other	foliar_endophyte	Leotiomycetes	Incertae sedis	FungalTraits	no
+Triscelophorus	other	foliar_endophyte	Incertae sedis	Incertae sedis	FungalTraits	no
+Tritirachium	ground_saprotroph	unspecified_saprotroph	Tritirachiomycetes	Tritirachiaceae	FungalTraits	no
+Trochila	ground_saprotroph	litter_saprotroph	Leotiomycetes	Cenangiaceae	FungalTraits	yes
+Tropicoporus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Trotterula	other		Eurotiomycetes	Chaetothyriaceae	family guess (16 of 20 genera)	no
+Trullula	wood_saprotroph	wood_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Truncatella	other	plant_pathogen	Sordariomycetes	Bartaliniaceae	FungalTraits	no
+Tubakiella	wood_saprotroph	wood_saprotroph	Sordariomycetes	Halosphaeriaceae	FungalTraits	yes
+Tubaria	ground_saprotroph	litter_saprotroph	Agaricomycetes	Tubariaceae	FungalTraits	no
+Tuber	root_partner	ectomycorrhizal	Pezizomycetes	Tuberaceae	FungalTraits	yes
+Tubercularia	other	plant_pathogen	Sordariomycetes	Nectriaceae	FungalTraits	no
+Tuberculina	other	plant_pathogen	Pucciniomycetes	Helicobasidiaceae	FungalTraits	no
+Tubulicrinis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Hymenochaetaceae	FungalTraits	no
+Tubulicrinopsis	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Tulasnella	ground_saprotroph	litter_saprotroph	Agaricomycetes	Tulasnellaceae	FungalTraits	no
+Tulostoma	ground_saprotroph	soil_saprotroph	Agaricomycetes	Agaricaceae	FungalTraits	no
+Tumularia	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Tympanis	other	plant_pathogen	Leotiomycetes	Tympanidaceae	FungalTraits	no
+Typhula	other	plant_pathogen	Agaricomycetes	Typhulaceae	FungalTraits	no
+Tyromyces	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incrustoporiaceae	FungalTraits	no
+Uleiella	other	plant_pathogen	Ustilaginomycetes	Uleiellaceae	FungalTraits	no
+Umbelopsis	ground_saprotroph	soil_saprotroph	Umbelopsidomycetes	Umbelopsidaceae	FungalTraits	no
+Umbilicaria	other	lichenized	Lecanoromycetes	Umbilicariaceae	FungalTraits	no
+Uncinocarpus	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Onygenaceae	FungalTraits	yes
+Uncobasidium	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Uredo	other	plant_pathogen	Pucciniomycetes	Pucciniaceae	FungalTraits	no
+Urocystis	other	plant_pathogen	Ustilaginomycetes	Urocystidaceae	FungalTraits	no
+Uromyces	other	plant_pathogen	Pucciniomycetes	Pucciniaceae	FungalTraits	no
+Uropyxis	other	plant_pathogen	Pucciniomycetes	Uropyxidaceae	FungalTraits	no
+Usnea	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Usnochroma	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Ustilago	other	plant_pathogen	Ustilaginomycetes	Ustilaginaceae	FungalTraits	no
+Ustulina	undecided		Sordariomycetes	Xylariaceae	no answer	no
+Vainionora	other	lichenized	Lecanoromycetes	Lecanoraceae	FungalTraits	no
+Valsa	other	plant_pathogen	Sordariomycetes	Valsaceae	FungalTraits	no
+Valsonectria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Bionectriaceae	FungalTraits	yes
+Vanrija	wood_saprotroph	wood_saprotroph	Tremellomycetes	Trichosporonaceae	FungalTraits	yes
+Varicellaria	other	lichenized	Lecanoromycetes	Varicellariaceae	FungalTraits	no
+Varicosporium	ground_saprotroph	litter_saprotroph	Leotiomycetes	Discinellaceae	FungalTraits	yes
+Variospora	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Vascellum	ground_saprotroph	soil_saprotroph	Agaricomycetes	Lycoperdaceae	FungalTraits	no
+Velutarina	wood_saprotroph	wood_saprotroph	Leotiomycetes	Cenangiaceae	FungalTraits	yes
+Venturia	other	plant_pathogen	Dothideomycetes	Venturiaceae	FungalTraits	no
+Vermicularia	other		Sordariomycetes	Glomerellaceae	family guess (2 of 2 genera)	no
+Vermilacinia	other		Lecanoromycetes	Ramalinaceae	family guess (42 of 42 genera)	no
+Veronaea	other	plant_pathogen	Incertae sedis	Incertae sedis	FungalTraits	no
+Verrucaria	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Verticillium	other	plant_pathogen	Sordariomycetes	Plectosphaerellaceae	FungalTraits	no
+Vezdaea	other	lichenized	Incertae sedis	Vezdaeaceae	FungalTraits	no
+Vezdamyces	other		Lecanoromycetes	Gomphillaceae	family guess (26 of 26 genera)	no
+Vibrissea	ground_saprotroph	litter_saprotroph	Leotiomycetes	Vibrisseaceae	FungalTraits	yes
+Victoriomyces	ground_saprotroph	soil_saprotroph	Sordariomycetes	Cephalothecaceae	FungalTraits	yes
+Vigneronia	other	lichenized	Arthoniomycetes	Roccellaceae	FungalTraits	no
+Villophora	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Vishniacozyma	ground_saprotroph	soil_saprotroph	Tremellomycetes	Bulleribasidiaceae	FungalTraits	yes
+Vitreoporus	wood_saprotroph		Agaricomycetes	Irpicaceae	family guess (13 of 14 genera)	no
+Vivianella	wood_saprotroph		Dothideomycetes	Lophiostomataceae	family guess (21 of 27 genera)	yes
+Volucrispora	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Volutellopsis	undecided		Incertae sedis	Incertae sedis	no answer	no
+Volvopluteus	ground_saprotroph	litter_saprotroph	Agaricomycetes	Pluteaceae	FungalTraits	no
+Vouauxiomyces	other	lichen_parasite	Incertae sedis	Incertae sedis	FungalTraits	no
+Wahlenbergiella	other	lichenized	Eurotiomycetes	Verrucariaceae	FungalTraits	no
+Wallemia	ground_saprotroph	unspecified_saprotroph	Wallemiomycetes	Wallemiaceae	FungalTraits	no
+Wawea	other	lichenized	Lecanoromycetes	Arctomiaceae	FungalTraits	no
+Westerdykella	ground_saprotroph	dung_saprotroph	Dothideomycetes	Sporormiaceae	FungalTraits	no
+Wetmoreana	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Wickerhamomyces	ground_saprotroph	litter_saprotroph	Saccharomycetes	Wickerhamomycetaceae	FungalTraits	no
+Xanthomendoza	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Xanthoparmelia	other	lichenized	Lecanoromycetes	Parmeliaceae	FungalTraits	no
+Xanthopeltis	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Xanthopsoroma	other	lichenized	Lecanoromycetes	Pannariaceae	FungalTraits	no
+Xanthoria	other	lichenized	Lecanoromycetes	Teloschistaceae	FungalTraits	no
+Xanthothecium	ground_saprotroph	soil_saprotroph	Eurotiomycetes	Onygenaceae	FungalTraits	yes
+Xenasma	wood_saprotroph	wood_saprotroph	Agaricomycetes	Xenasmataceae	FungalTraits	no
+Xenasmatella	wood_saprotroph	wood_saprotroph	Agaricomycetes	Xenasmataceae	FungalTraits	no
+Xenolecia	other	lichenized	Lecanoromycetes	Lecideaceae	FungalTraits	no
+Xerocomellus	root_partner	ectomycorrhizal	Agaricomycetes	Boletaceae	FungalTraits	no
+Xerocomus	root_partner	ectomycorrhizal	Agaricomycetes	Boletaceae	FungalTraits	no
+Xeromphalina	wood_saprotroph	wood_saprotroph	Agaricomycetes	Xeromphalinaceae	FungalTraits	no
+Xerotus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Incertae sedis	FungalTraits	no
+Xerula	other	plant_pathogen	Agaricomycetes	Physalacriaceae	FungalTraits	no
+Xylaria	wood_saprotroph	wood_saprotroph	Sordariomycetes	Xylariaceae	FungalTraits	yes
+Xylobolus	wood_saprotroph	wood_saprotroph	Agaricomycetes	Stereaceae	FungalTraits	no
+Xylobotryum	wood_saprotroph	wood_saprotroph	Xylobotryomycetes	Xylobotryaceae	FungalTraits	no
+Xylodon	wood_saprotroph	wood_saprotroph	Agaricomycetes	Schizoporaceae	FungalTraits	no
+Xylogramma	ground_saprotroph	litter_saprotroph	Leotiomycetes	Helotiaceae	FungalTraits	yes
+Xylographa	other	lichenized	Lecanoromycetes	Xylographaceae	FungalTraits	no
+Yamadazyma	other	nectar/tap_saprotroph	Pichiomycetes	Debaryomycetaceae	FungalTraits	no
+Yarrumia	other	lichenized	Lecanoromycetes	Lobariaceae	FungalTraits	no
+Ypsilina	ground_saprotroph	litter_saprotroph	Incertae sedis	Incertae sedis	FungalTraits	no
+Zahlbrucknerella	other	lichenized	Lichinomycetes	Lichinaceae	FungalTraits	no
+Zalerion	ground_saprotroph	litter_saprotroph	Sordariomycetes	Lulworthiaceae	FungalTraits	yes
+Zelleromyces	root_partner	ectomycorrhizal	Agaricomycetes	Russulaceae	FungalTraits	no
+Zeora	other		Lecanoromycetes	Lecanoraceae	family guess (33 of 33 genera)	no
+Zignoella	ground_saprotroph	unspecified_saprotroph	Sordariomycetes	Chaetosphaeriaceae	FungalTraits	yes
+Zoophthora	other	animal_parasite	Entomophthoromycetes	Entomophthoraceae	FungalTraits	no
+Zopfiella	ground_saprotroph	dung_saprotroph	Sordariomycetes	Lasiosphaeriaceae	FungalTraits	no
+Zukalia	other		Eurotiomycetes	Chaetothyriaceae	family guess (16 of 20 genera)	no
+Zwackhia	other	lichenized	Arthoniomycetes	Lecanographaceae	FungalTraits	no
+Zygopleurage	ground_saprotroph	dung_saprotroph	Sordariomycetes	Neoschizotheciaceae	FungalTraits	no
+Zygosaccharomyces	other	nectar/tap_saprotroph	Saccharomycetes	Saccharomycetaceae	FungalTraits	no
+Zymoseptoria	other	plant_pathogen	Incertae sedis	Incertae sedis	FungalTraits	no
+Zythia	other	plant_pathogen	Sareomycetes	Sareaceae	FungalTraits	no

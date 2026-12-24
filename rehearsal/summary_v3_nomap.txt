@@ -1,0 +1,76 @@
+Dress rehearsal, version 3 (PROTOCOL.md section 6)
+========================================================================
+Reference: 113201 sequences, 0 names cleaned of the final _sp, 110764 with ITS2
+Calibration: 1393 sequences at species rank, 3416 at genus rank
+Test: 1774 sequences of 685 species picked, 1774 with ITS2
+  R1 uses 1266 sequences of 452 species, R2 uses 1585 sequences of 610 species
+Second look: 86% of R1 and 53% of R2 sequences have a close named match
+Genus map: not used
+Shares are averaged over species, with 95% intervals.
+
+R1. The species IS in the reference: how often is it called missing?
+    (false alarms; protocol K1 stops at more than 10%)
+  definition   budget 0.05        budget 0.10        budget 0.20      
+  absent         0.1% (0-0)         0.3% (0-1)         1.0% (0-2)     
+  below97        4.9% (4-6)         4.9% (3-6)         4.9% (4-6)     
+  below98.5      7.2% (6-9)         7.2% (6-9)         7.2% (5-9)     
+
+R2. The species is TAKEN OUT: how often does it become a target?
+  definition  budget   right genus       wrong genus        missing clusters needed for 100 targets
+  absent      0.05       1.4% (1-2)        0.2% (0-0)       6489
+  absent      0.10       3.8% (2-5)        0.2% (0-1)       2518
+  absent      0.20      10.0% (8-12)       0.5% (0-1)       957
+  below97     0.05       5.5% (4-7)        0.3% (0-1)       1724
+  below97     0.10      15.6% (13-18)      0.6% (0-1)       616
+  below97     0.20      26.6% (24-30)      1.4% (1-2)       358
+  below98.5   0.05       6.3% (5-8)        0.3% (0-1)       1517
+  below98.5   0.10      17.2% (15-20)      0.7% (0-1)       558
+  below98.5   0.20      28.8% (26-32)      1.7% (1-3)       329
+
+Where the others go, R2 at budget 0.10:
+  absent      species not seen as missing  89.4%
+  below97     species not seen as missing  54.3%
+  below98.5   species not seen as missing  50.3%
+  any         genus identified, right        32.9%
+  any         genus identified, wrong         1.6%
+  any         genus unresolved               64.7%
+  any         genus called absent             0.8%
+
+By lifestyle, R2 at budget 0.10, target with the right genus:
+  group              species      absent     below97   below98.5
+  ground_saprotroph      195        3.8%       14.9%       17.1%
+  other                   29        3.4%       23.4%       23.4%
+  root_partner           152        3.6%       18.8%       20.8%
+  wood_saprotroph        234        3.8%       13.2%       14.2%
+
+What the method settled on (median over 20 calibrations):
+  budget 0.05: species absent below about 79.7% identity; genus set 23.5 points wide
+  budget 0.10: species absent below about 83.7% identity; genus set 14.2 points wide
+  budget 0.20: species absent below about 88.6% identity; genus set 5.7 points wide
+
+Genera most often confused, R2 at budget 0.10 (species affected):
+   34  Cortinarius / Phlegmacium
+   14  Cortinarius / Thaxterogaster
+   14  Galerina / Psilocybe
+   11  Agaricus / Pholiota
+    9  Cyclomyces / Hymenochaete
+    9  Hyphodontia / Xylodon
+    8  Favolaschia / Mycena
+    6  Daedalea / Trametes
+    6  Foraminispora / Ganoderma
+    6  Hydnangium / Laccaria
+    6  Stereum / Xylobolus
+    5  Conferticium / Stereum
+    5  Crepidotus / Galerina
+    5  Geastrum / Radiigera
+    5  Hypholoma / Protostropharia
+    5  Mycena / Roridomyces
+    4  Alnicola / Hebeloma
+    4  Coprinellus / Tulosesus
+    4  Deconica / Psilocybe
+    4  Descomyces / Timgrovea
+    4  Filoboletus / Mycena
+    4  Fuscoboletinus / Suillus
+    4  Galerina / Gymnopilus
+    4  Hygrophorus / Lactarius
+    4  Hymenochaete / Hyphoderma
