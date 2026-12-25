@@ -1,0 +1,57 @@
+The second look, repaired
+==============================================================================
+  UNITE: 1351 records with runs of 10 or more unclear letters cut, 59 records left out
+  EUKARYOME: 2811 records with runs of 10 or more unclear letters cut, 529 records left out
+
+  1504 clusters had a named match before, 287 have one now. 1217 lost it, 0 are new.
+
+RECORDS WHOSE MATCHES WERE FALSE (first match kept by the old run)
+  clusters    unclear in a row  record
+       493                 708  MH221042;Lilapila_jurana
+       311                 239  MH887529;Pseudocyphellaria_perpetua
+       141                 236  MH887521;Parmotrema_stuppeum
+       108                 200  UDB028536_dup1;Larissia_pyrola
+        68                 219  KT071711;Diaporthe_eres
+        37                 249  MH231796;Tilletia_nigrifaciens
+        25                 293  FN907907;Diplomitoporus_crustulinus
+         9                 233  MH231774;Tilletia_australiensis
+         7                 206  JN710541;Flaviporus_liebmannii
+         5                 422  HQ659231;Obba_rivulosa
+         3                 221  MN520124;Geastrum_floriforme
+         3                 200  UDB028546;Tomentella_subamyloidea
+         2                 149  UDB0780867;Trichothecium_crotocinigenum
+         1                  25  KR057944;Thyronectria_pistaciae
+         1                 144  FN293009;Marasmius_epiphyllus
+         1                  17  MK505383;Orbilia_renispora
+         1                 159  KF768638;Orbilia_xanthoguttulata
+         1                 140  MN431625;Erysiphe_viburni
+
+Records that still match clusters of two or more classes: none
+
+MAIN TEST, LOCKED
+  targets, all classes: 1345
+  NO (p = 0.3443). The list does not predict where unnamed sequences fall.
+                                                 targets  on list  genera gap share by chance        p
+  Main test, Agaricomycetes                          611      539      60     25.3%     24.2%   0.3443
+  At least 347 of the 539 targets on the list cannot be gap species.
+
+MAIN TEST, REPAIRED
+  targets, all classes: 1766
+  NO (p = 0.3198). The list does not predict where unnamed sequences fall.
+                                                 targets  on list  genera gap share by chance        p
+  Main test, Agaricomycetes                          731      611      65     25.2%     23.8%   0.3198
+  At least 416 of the 611 targets on the list cannot be gap species.
+
+TRIAL WITH KNOWN SEQUENCES (false alarms / right genus / wrong genus)
+             budget                      before                   repaired
+  absent     0.05           0.1%    1.4%   0.2%        0.1%    1.4%   0.2%
+  absent     0.10           0.3%    4.0%   0.2%        0.4%    4.0%   0.2%
+  absent     0.20           1.0%   10.3%   0.5%        1.1%   10.7%   0.5%
+  below97    0.05           4.9%    6.4%   0.3%        5.1%    6.5%   0.3%
+  below97    0.10           4.9%   17.3%   0.6%        5.1%   17.4%   0.6%
+  below97    0.20           4.9%   32.0%   1.2%        5.1%   32.5%   1.2%
+  below98.5  0.05           7.2%    7.2%   0.3%        7.6%    7.5%   0.3%
+  below98.5  0.10           7.2%   19.0%   0.7%        7.6%   19.4%   0.7%
+  below98.5  0.20           7.2%   35.1%   1.4%        7.6%   35.9%   1.5%
+  The rule of section 6 gives, before: below98.5 at 0.20
+  The rule of section 6 gives, repaired: below98.5 at 0.20

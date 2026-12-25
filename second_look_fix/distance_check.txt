@@ -1,0 +1,28 @@
+Main test without targets that are far from every named species
+
+closest named species       targets  genera  gap share  by chance        p   cannot be gap species
+any                             611      65      25.2%      23.8%   0.3198   416 (68%)
+at 80% or closer                485      58      25.8%      23.5%   0.2310   303 (62%)
+at 85% or closer                386      53      28.2%      23.8%   0.0936   210 (54%)
+at 90% or closer                298      45      25.6%      24.4%   0.3551   155 (52%)
+at 95% or closer                122      30      25.5%      24.4%   0.3830   29 (24%)
+
+Genera with a target: 65, holding 611 targets
+  no gap species at all: 30 genera, 205 targets
+  more targets than listed species of any kind: 21 genera, 313 targets, 79 listed species
+
+genus               targets  gap species       listed
+Cortinarius             155           83          179
+Clavaria                 49            3            7
+Inocybe                  49           14           33
+Sistotrema               37            0            4
+Entoloma                 34           21           45
+Thelephora               33            0            1
+Clavulinopsis            27            0            4
+Trechispora              26            0            5
+Mycena                   20           41           68
+Clavulina                19            0            2
+Hysterangium             15            1            3
+Tricholoma               14            9           21
+Tomentellopsis           11            0            1
+these together          489

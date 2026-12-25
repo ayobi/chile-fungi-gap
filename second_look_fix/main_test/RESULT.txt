@@ -1,0 +1,40 @@
+REPEATED WITH THE REPAIRED SECOND LOOK (second_look_fix.py). Not the locked result.
+
+Main test (PROTOCOL.md)
+==============================================================================
+  D1: 37 samples, 18130835 read pairs, primers found in 95% (0% the other way round)
+  D1 fwd: only 16% of pairs passed the filter, so reads were cut to 220 and 180 bases
+  D1 fwd: 60% of pairs passed the filter
+  D2: 6 samples, 1131976 read pairs, primers found in 0% (0% the other way round)
+  D2: primers were removed before the reads were deposited
+  D2 asis: 49% of pairs passed the filter
+
+ASVs 10355, with ITS2 10073, distinct ITS2 9588, with at least 10 reads 8352
+Clusters at 98.5%: 5507
+  genus identified 2165, unresolved 1988, absent 1354
+  no named species in the reference at 98.5% or closer: 5099
+  targets, all classes: 1766
+
+ANSWER
+  NO (p = 0.3198). The list does not predict where unnamed sequences fall.
+
+                                                 targets  on list  genera gap share by chance        p
+  Main test, Agaricomycetes                          731      611      65     25.2%     23.8%   0.3198
+  At least 416 of the 611 targets on the list cannot be gap species.
+
+SECONDARY RESULTS (described, not used to decide anything)
+                                                 targets  on list  genera gap share by chance        p
+  Second group of classes                            778      279      48     24.0%     25.6%   0.6309
+  Similar-name species added to the gap              731      611      65     34.2%     37.3%   0.8042
+  Clusters at 97%                                    637      534      64     25.0%     23.5%   0.3109
+  Each genus weighted by its targets                 731      611      65     30.8%     30.9%   0.5252
+  Dataset D1 alone                                   695      579      64     25.3%     23.6%   0.2825
+  Dataset D2 alone                                    62       55      20     26.9%     26.7%   0.4654
+  Dermocybe joined, Amarrendia left out              765      645      65     25.2%     23.9%   0.3234
+
+  Species names given to clusters, and how many are on the Chilean list
+  best hit, 98.5% cutoff                             408      101  25%
+  best hit, 97% cutoff                               647      141  22%
+  three-outcome method                                20       14  70%
+  97% cutoff gives it, the method agrees              12        7  58%
+  97% cutoff gives it, the method withholds it       635      134  21%
