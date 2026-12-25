@@ -1,0 +1,9 @@
+Listed rusts and relatives (Pucciniomycetes): 356
+
+                                                   first described by the four   known to NCBI Taxonomy
+without a reference, genus has one (gap)      267                  134 ( 50%)                49 ( 18%)
+all others                                     89                   12 ( 13%)                70 ( 79%)
+
+Gap species of all classes: 2267, of which NCBI Taxonomy knows 286
+
+The four: Spegazzini, Dietel, Neger, and the Sydows (counted once when they described a rust together)
