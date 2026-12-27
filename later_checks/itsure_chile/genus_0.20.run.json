@@ -1,0 +1,58 @@
+{
+  "itsure": "0.4.0",
+  "vsearch": "2.33.0",
+  "run": "2026-12-26T16:13:51",
+  "sequences": {
+    "file": "clusters.fasta",
+    "sha256": "6c1060491b560bb69e0502e065a2e1945d37eae44e416f28dd36ddec5f14fa6f",
+    "number": 5507
+  },
+  "reference": {
+    "name": "UNITE 10.2",
+    "sequences": 74538,
+    "taxa": 5066,
+    "built": {
+      "with": "ITSure 0.4.0",
+      "vsearch": "2.33.0",
+      "on": "2026-12-26",
+      "minutes": 4.7,
+      "threads": 32
+    },
+    "source": {
+      "file": "general.ITS2.fasta",
+      "sha256": "e905d18a6feb64504e108ac05a34a8eb32d9ee3cb04f0bf594968b736c12ee45"
+    },
+    "sha256": {
+      "reference.fasta": "594c1887de567e98669e4b0c25e266d4283d0193e8858fd414371b010a531ccd",
+      "taxonomy.tsv": "54313e592661cb40800d82d22a4277fb742403ed1ddd363b4a3b818c194377e7",
+      "calibration.tsv": "5f5a9fbe4ba4180f40b973b8b5641d08476cbce460949993112798051deb71d0"
+    }
+  },
+  "rank": "genus",
+  "error_rate": 0.2,
+  "calibration": {
+    "method": "every taxon held out in turn",
+    "sequences": 39131
+  },
+  "absent_at_or_below": 79.7,
+  "points_behind": 6.5,
+  "times_as_far": 1.949,
+  "outcomes": {
+    "identified": 2242,
+    "unresolved": 1621,
+    "absent": 1644,
+    "skipped": 0
+  },
+  "unresolved_by_shared_rank": {
+    "family": 569,
+    "order": 474,
+    "class": 277,
+    "phylum": 300,
+    "kingdom": 1
+  },
+  "notes": {
+    "still has 5.8S or LSU": 2,
+    "no match at 50% identity or more": 354
+  },
+  "table": "genus_0.20.tsv"
+}

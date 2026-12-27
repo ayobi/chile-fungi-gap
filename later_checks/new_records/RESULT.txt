@@ -1,0 +1,15 @@
+107 species named by ITSure that mycoBaseCL does not have under that name
+strong = best match 98.5% or more and 20 reads or more
+
+already on the list, other name      1 strong    0 weak
+specimen or sighting in Chile        4 strong    2 weak
+only DNA in Chile                   33 strong    9 weak
+nothing from Chile in GBIF          34 strong   18 weak
+name not in GBIF                     5 strong    1 weak
+
+Where the DNA records from Chile come from:
+   2813  Global soil organisms
+     65  Soil fungal communities of Chilean temperate rainforests
+     26  Global soil microbiomes: A new frontline of biome-ecology research
+     11  INSDC Sequences
+      1  EUKARYOME: the rRNA gene reference database for identification of eukaryotes

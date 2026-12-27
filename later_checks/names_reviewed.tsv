@@ -1,0 +1,131 @@
+sheet	species	other_name	answer	comment
+synonym	Geastrum columnatum	Myriostoma coliforme	yes	Sinonimizados en MycoBank y Catalogue of Life, pero no en Index Fungorum.
+synonym	Geastrum umbilicatum	Geastrum elegans	yes	También como Geastrum umbilicatus Fr. Considerados sinónimos en Jeppson et al. (Jeppson, M., Nilsson, R. H., & Larsson, E. (2013). European earthstars in Geastraceae (Geastrales, Phallomycetidae) – a systematic approach using morphology and molecular sequence data. Systematics and Biodiversity, 11(4), 437–465. https://doi.org/10.1080/14772000.2013.857367). Sinonimia no recogida por Index Fungorum, MycoBank ni Catalogue of Life.
+synonym	Stereum rhicnopilum	Stereum ochraceoflavum	unsure	Sinonimia no reportada en Index Fungorum. MycoBank y Catalogue of Life difieren en el sinónimo asignado: Stereum hirsutum (Willd.) Pers. en MB, Stereum ochraceoflavum (Schwein.) Sacc. en CoL.
+synonym	Stereum sarmienti	Stereum hirsutum; Stereum rameale	yes	Stereum sarmienti no tiene sinónimos en Index Fungorum. Catalogue o Life y MycoBank coinciden en que es un sinónimo de S. hirsutum. La revisión del material tipo en LPS por parte de Rajchenberg y Wright considera a S. sarmienti un sinónimo de S. hirsutum (Rajchenberg, M., & Wright, J. E. (1987). Type studies of Corticiaceae and Polyporaceae Aphyllophorales described by C. Spegazzini. Mycologia, 79(2), 246–264. https://doi.org/10.1080/00275514.1987.12025704).
+synonym	Stereum spiniferum	Xylobolus illudens	unsure	En este caso la especie citada es Stereum spiniferum Burt (Burt, E. A. (1926). The Thelephoraceae of North America. XV. Annals of the Missouri Botanical Garden, 13(3), 173. https://doi.org/10.2307/2394065). La especie cuyo sinónimo es Xylobolus illudens (Berk.) Boidin corresponde a Stereum spiniferum Lloyd. Desconozco la dinámica social de la micología estadounidense durante los primeros años del siglo XX, pero es raro que Burt ignorara que ya existía un S. spiniferum descrito por Lloyd. Probablemente las actitudes de Lloyd eran mal vistas por sus pares y sus contribuciones eran ignoradas deliberadamente (Petersen, R. H. (2022). Curtis Gates Lloyd: American mycological narcissist. Mycotaxon, 137(3), 399–434. https://doi.org/10.5248/137.399).
+synonym	Stereum umbrinum	Phlebiopsis crassa	no	Stereum umbrinum Fr. y Stereum umbrinum Berk. & M.A.Curtis (= Phlebiopsis crassa (Lév.) Floudas & Hibbett) son especies diferentes. La de Berk. & M.A.Curtis es considerada nombre ilegítimo (tiene prioridad la de Fr.).
+synonym	Lecanactis lactescens	Lecanactis epileuca	unsure	La lista de Vargas-Castillo y Sandoval-Leiva considera Lecanactis lactescens Zahlbr. como nombre aceptado (Vargas-Castillo, R., & Sandoval-Leiva, P. (2020). Lista sistemática de los hongos liquenizados y liquenícolas presentes en Chile [Data set]. https://doi.org/10.15468/jxynx2).
+synonym	Roccella tinctoria	Roccella phycopsis	unsure	Sinonimia no reportada en Index Fungorum ni MycoBank. El registro en Chile data de 1852. No reportado en la lista de Vargas-Castillo y Sandoval-Leiva.
+synonym	Dacrymyces deliquescens	Dacrymyces stillatus	yes	Sinonimia reportada solo en MycoBank.
+synonym	Pyrenula neglecta	Pyrenula occidentalis	no	Sinonimia no reportada en Index Fungorum, MycoBank ni Catalogue of Life. Incluso, Aptroot considera a Pyrenula neglecta R.C.Harris un sinónimo de Pyrenula pseudobufonia (Rehm) R.C.Harris (Aptroot, A. (2012). A world key to the species of Anthracothecium and Pyrenula. The Lichenologist, 44(1), 5–53. https://doi.org/10.1017/S0024282911000624). Consortium of Lichen Herbaria coincide con Aptroot (Consortium of Lichen Herbaria. (2026). Consortium of Lichen Herbaria. http//:lichenportal.org/portal/index.php).
+synonym	Acarospora skottsbergii	Buellia stellulata	no	Sinonimia no reportada en Index Fungorum ni MycoBank. Amandinea skottsbergii (J.Steiner & Zahlbr.) Şenkard. como sinónimo en Catalogue of Life. Şenkardeşler no menciona el género Acarospora, sin embargo CoL asume que Acarospora skottsbergii Zahlbr. es un sinónimo homotípico de Amandinea skottsbergii (J.Steiner & Zahlbr.) Şenkard.
+synonym	Buellia glaziouana	Buellia mamillana	yes	Sinónimo reportado en Index Fungorum, MycoBank y Consortium of Lichen Herbaria. CoL no lo reporta.
+synonym	Buellia lactea	Lecidea lactea	unsure	Sinonimia reportada en IF y MB. CoL considera ambigua la sinonimia con Lecidea lactea (Schaer.) Shirley. No confundir con Lecidea lactea Flörke ex Schaer. Consortium of Lichen Herbaria sinonimiza con Buellia spuria (Schaer.) Anzi.
+synonym	Cetraria scutata	Cetraria sepincola	unsure	Sinonimia no reportada en IF y MB. CoL muestra varias categorías infraespecíficas (f., var.) bajo Platysma sepincola (Ehrh.) Hoffm. pero no es suficiente para afirmar que sean sinónimos.
+synonym	Cladonia cornucopioides	Cladonia coccifera	yes	Sinonimia reportada en MB y CoL. No reportada en IF.
+synonym	Cladonia cornutoradiata	Cladonia subulata	yes	Cladonia cornutoradiata (Coem.) Sandst. en mycoBaseCL (también en IF y Consortium of Lichen Herbaria). Sinonimia reportada en MB y CoL para Cladonia cornutoradiata (Leight.) Sandst. que tendría que ser la misma especie, pero descrita nuevamente en 1922. No reportada en IF.
+synonym	Diploschistes anactinus	Diploschistes euganeus	no	Sinonimia no reportada en IF, MB ni CoL.
+synonym	Lecanora atrynea	Lecanora cenisia	unsure	Lecanora atrynea (Ach.) Röhl. en mycoBaseCL e IF. Lecanora atrynea (Ach.) Nyl. en MB y CoL. La sinonimia Lecanora cenisia Ach. solo es recogida por CoL.
+synonym	Lecanora ossicola	Lecanora campestris	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Lecidea atroalbicans	Rhizocarpon polycarpum	no	Sinonimia no reportada en IF ni MB.
+synonym	Lecidea rupicida	Lecidea lapicida	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Lecidea spilota	Lecidea tessellata	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Lepraria aeruginosa	Lepraria incana	no	Sinonimia no reportada en IF, MB ni CoL.
+synonym	Leptogium caesium	Leptogium cyanescens	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Mycobilimbia obscurata	Mycobilimbia tetramera	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Pannaria leproloma	Lecanora tararuana	yes	Sinonimia reportada en IF y CoL.
+synonym	Parmelia pilosella	Parmotrema crinitum	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Peltigera pellucida	Peltigera didactyla	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Pseudocyphellaria albidopallens	Podostictina vaccina; Pseudocyphellaria vaccina	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Pseudocyphellaria impressa	Pseudocyphellaria carpoloma	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Psoroma microlepideum	Psorophorus fuegiensis	yes	Sinonimia reportada en MB y CoL. No reportada en IF. La sinonimia de Psorophorus fuegiensis (Zahlbr.) Elvebakk & S.G. Hong es propuesta en el trabajo de Elvebakk et al. (Elvebakk, A., Robertsen, E. H., Park, C. H., & Hong, S. G. (2010). Psorophorus and Xanthopsoroma, two new genera for yellow-green, corticolous and squamulose lichen species, previously in Psoroma. The Lichenologist, 42(5), 563–585. https://doi.org/10.1017/S0024282910000083).
+synonym	Pyxine connectens	Pyxine cocoes	unsure	Pyxine connectens (Vain.) Hue en mycoBaseCL. Sinonimia no reportada en IF y MB. Sinonimia recogida por CoL a partir de Pyxine connectens (Vain.) Vain.
+synonym	Pyxine curvatula	Tetramelas pulverulentus	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Ramalina ecklonii	Ramalina sprengelii	yes	Sinonimia reportada en IF y CoL.
+synonym	Ramalina flaccidissima	Ramalina laevigata	no	Sinonimia no reportada en IF, MB ni CoL.
+synonym	Ramalina striatula	Ramalina celastri	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Ramalina usneoides	Ramalina usnea	no	Ramalina usneoides Fr. en mycoBaseCL. Sinonimia no reportada en IF, MB ni CoL.
+synonym	Ramalina yemensis	Ramalina celastri	yes	Sinonimia reportada en MB y CoL. No reportada en IF.
+synonym	Stereocaulon obesum	Stereocaulon verruciferum	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Sticta fragillima	Pseudocyphellaria cinnamomea	yes	Sinonimia reportada en MB y CoL. No reportada en IF.
+synonym	Sticta impressa	Pseudocyphellaria carpoloma	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Sticta negeri	Sticta gaudichaldia	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Tornabea ephebea	Tornabea scutellifera	unsure	Tornabea ephebea (Ach.) Østh. en mycoBaseCL. Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL para Tornabea ephebea (Ach.) Kurok.
+synonym	Umbilicaria dillenii	Umbilicaria mammulata	no	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL pero sin mencionar autoría del nombre científico.
+synonym	Heppia guepinii	Peltula euploca	unsure	Sinonimia no reportada en IF y MB. Sinonimia solo recogida en CoL.
+synonym	Rhodotorula grinbergsii	Rhodotorula mucilaginosa	yes	Sinonimia reportada en Index Fungorum.
+synonym	Mucor corymbosus	Actinomucor elegans	no	Mucor corymbosus Wallr. en mycoBaseCL. La especie cuyo sinónimo es Actinomucor elegans (Eidam) C.R.Benj. & Hesselt. corresponde a Mucor corymbosus Harz.
+synonym	Candida dattila	Lachancea thermotolerans	unsure	IF y MB no reportan la sinonimia. CoL asume Candida dattila (Kluyver) S.A. Mey. & Yarrow como sinónimo de Lachancea thermotolerans (Filippov) Kurtzman.
+synonym	Candida oleophila	Yarrowia lipolytica	unsure	Candida oleophila Montrocher en mycoBaseCL. Candida oleophila Kaisha & Iizuka es reportada como sinónimo de Yarrowia lipolytica (Wick., Kurtzman & Herman) Van der Walt & Arx en MycoBank.
+synonym	Melampsora populina	Melampsora populnea	no	Especies diferentes.
+synonym	Puccinia anthoxanthina	Puccinia arrhenatheri; Puccinia brachypodii	unsure	Sinonimia reportada solo en CoL.
+synonym	Puccinia helianthi-mollis	Puccinia helianthi	yes	Sinónimos según IF.
+synonym	Puccinia neglecta	Puccinia striiformis	no	Puccinia neglecta Magnus en mycoBaseCL. Puccinia neglecta Westend. tiene como sinónimo a Puccinia striiformis Westend.
+synonym	Uredo segetum	Ustilago hordei; Ustilago levis	unsure	Sinonimia reportada solo en CoL.
+synonym	Uromyces betae	Uromyces beticola	unsure	Uromyces betae (Pers.) Lév. en mycoBaseCL. La sinonimia reportada en CoL es para Uromyces betae (Pers.) J.G.Kühn y Uromyces betae (Pers.) J.Kickx f.
+synonym	Debaryomyces nicotianae	Debaryomyces fabryi; Debaryomyces hansenii; Debaryomyces subglobosus	yes	Debaryomyces nicotianae Giov. se considera un nombre inválido. La sinonimia solo aparece en CoL bajo el Taxonomic scrutiny de Kew Mycology 2024. Es curioso que esas actualizaciones de Kew no aparezcan en IF que también es de Kew. El trabajo de Groenewald (Groenewald, M., Daniel, H.-M., Robert, V., Poot, G. A., & Smith, M. Th. (2008). Polyphasic re-examination of Debaryomyces hansenii strains and reinstatement of D. hansenii, D. fabryi and D. subglobosus. Persoonia - Molecular Phylogeny and Evolution of Fungi, 21(1), 17–27. https://doi.org/10.3767/003158508X336576) menciona que D. nicotianae es sinónimo de D. hansenii y que D. hansenii, D. fabryi y D. subglobosus son especies diferentes.
+synonym	Ceratocystis ips	Ophiostoma ips	yes	Sinonimia reportada en IF, MB y CoL.
+synonym	Chloridium viride	Chaetosphaeria vermicularioides; Chloridium caudigerum; Chloridium chlamydosporum; Chloridium virescens	yes	Chloridium virescens (Pers.) W.Gams & Hol.-Jech. reportado en MB.
+synonym	Hypoxylon ustulatum	Kretzschmaria deusta; Ustulina deusta	yes	Sinonimia reportada en MB y CoL.
+synonym	Verticillium tenerum	Acrostalagmus luteoalbus	yes	"Sinónimos según Zare et al. (Zare, R., Gams, W., & Schroers, H.-J. (2004). The type species of Verticillium is not congeneric with the plant-pathogenic species placed in Verticillium and it is not the anamorph of ‘Nectria’ inventa. Mycological Research, 108(5), 576–582. https://doi.org/10.1017/S0953756204009839). Sinonimia no representada en Index Fungorum. Presente en MycoBank. Catalogue of Life posee dos versiones del ""mismo"" nombre: Verticillium tenerum Nees y Verticillium tenerum (Nees: Fr.) Link lo que podría explicar las discrepancias."
+rust	Uredo armeriae	Uromyces armeriae	yes	Aunque Index Fungorum no especifica un Current name para Uredo armeriae (Schltdl.) Duby, al revisar el basiónimo, es posible encontrar Uromyces armeriae (Schltdl.) Lév. como sinónimo homotípico. Catalogue o Life y MycoBank coinciden en la sinonimia. Dado que la fuente principal de los nombres actuales y sus sinónimos en mycoBaseCL es Index Fungorum, fueron mantenidas ambas como especies independientes. La discrepancia entre los sinónimos homotípicos y el Current name de Index Fungorum es un error recurrente.
+rust	Uromyces andinus	Gerwasia lagerheimii	no	Uromyces andinus Magnus y Uromyces andinus Lagerh. (= Gerwasia lagerheimii (Magnus) Buriticá) son en principio especies diferentes. Suele suceder que la manifiesta creatividad de los taxónomos converge en algunas ocasiones. Tiene prioridad el nombre que se publicó primero. El taxón con el epíteto repetido por lo general es reevaluado y combinado con otro epíteto o en otro género.
+rust	Uredo cichoracearum	Puccinia maculosa	no	En principio son especies distintas. Index Fungorum la tiene como Uredo cichoracearum DC. En MycoBank está como Uredo prenanthis Schumach. Catalogue of Life asume que es Puccinia hysterium Röhl. Este tipo de discrepancias son comunes e irritan a los usuarios de la taxonomía. Reflejan la falta de tratamientos sistemáticos recientes. Otro factor importante es la fecha del primer registro. Se trata de la obra de Claude Gay (1852) quien procedía enviando el material colectado en Chile a expertos de distintas partes de Europa (Montagne, Léveillé, Berkeley) para su determinación. Frente a la incertidumbre, asignaban el espécimen a un taxón conocido de Europa o se animaban a describir una nueva especie. Nuevamente, el camino sería revisar los materiales asumiendo que aun existen (quizá en MNHN-PC) con las técnicas modernas.
+rust	Aecidium solani	Aecidium ghesquierei	no	Aecidium solani Mont. y Aecidium solani Beeli son especies diferentes. La primera descrita en 1852 (prioridad), mientras que la segunda en 1923 por lo que fue combinada con otro epíteto en una revisión posterior.
+rust	Uredo linearis	Puccinia graminis subsp. graminis	unsure	Solo Catalogue of Life considera Uredo linearis Pers. sinónimo de Puccinia graminis subsp. graminis Pers. Index Fungorum y MycoBank coinciden en que Uredo linearis F.Strauss tendría como nombre actual a Puccinia graminis Pers. pero no subsp. graminis. Probablemente el origen de la discrepancia sea la confusión de autores en CoL de Uredo linearis (Pers. con F.Strauss).
+rust	Puccinia polygonorum	Puccinia polygoni-amphibii	yes	Index Fungorum las considera especies diferentes. MycoBank y Catalogue of Life coinciden en la sinonimia.
+rust	Puccinia stolpiana	Cumminsiella stolpiana	yes	Sinónimos según Baxter (Baxter, J. W. (1957). The genus Cumminsiella. Mycologia, 49(6), 864–873. https://doi.org/10.1080/00275514.1957.12024698). MycoBank y Catalogue of Life coinciden en la sinonimia. Index Fungorum considera a Uredo stolpiana Magnus (basiónimo de Puccinia stolpiana (Magnus) Dietel & Neger) como nombre ilegítimo, lo que anularía probablemente su sinonimia en esta base de datos.
+rust	Aecidium oenotherae	Puccinia peckii	no	Aecidium oenotherae Mont. y Aecidium oenotherae Peck (= Puccinia peckii (De Toni) Kellerm.) son especies diferentes. La de Peck es considerada nombre ilegítimo (tiene prioridad la de Mont.).
+spelling	Cortinarius hualle	Cortinarius hualo	no	Son especies independientes hasta nuevo aviso. Forman parte del trabajo de Norberto Garrido en la década de 1980. Hay varias nuevas especies de Agaricales, por suerte respaldadas en ETH (probablemente perdidas en SGO). El ETH pretende secuenciar varios materiales tipo de Chile descritos por Horak (y espero de Garrido). Eso permitiría corroborar cuántas de esas nuevas especies se sostienen luego de un análisis filogenético.
+spelling	Omphalia schizoxylon	Omphalina schizoxylon	yes	Sinónimos homotípicos.
+spelling	Polyporus arenarius	Polyporus arenatus	no	Especies diferentes.
+spelling	Polyporus limbatus	Polyporus limitatus; Perenniporia medulla-panis	no	Especies diferentes.
+spelling	Psilocybe omnium-sanctorum	Psilocybe omiumsanctorum	yes	El nombre de GBIF (CoL) es un error de escritura (variante ortográfica en IF). Singer (Singer, R. (1969). Mycoflora australis. J. Cramer.) lo escribe como Psilocybe omnium-sanctorum.
+spelling	Tricholoma pusillosporum	Tricholoma pusillisporum	yes	Variante ortográfica.
+spelling	Arthonia australis	Arrhenia australis	no	Especies diferentes, Arthonia es un liquen crustoso, Arrhenia es un agaricoide.
+spelling	Arthonia chilensis	Arrhenia chilensis	no	Especies diferentes, Arthonia es un liquen crustoso, Arrhenia es un agaricoide.
+spelling	Arthonia rufella	Arthonia rubella	no	Especies diferentes.
+spelling	Opegrapha decussata	Opegrapha demutata	no	Especies diferentes.
+spelling	Opegrapha medusuliza	Opegrapha medusulina	no	Especies diferentes.
+spelling	Arthopyrenia australis	Arthopyrenia austriaca; Pseudosagedia austriaca	no	Especies diferentes.
+spelling	Asterina compacta	Asterina comata; Trichodothis comata	no	Especies diferentes.
+spelling	Lizonia aextoxici	Lizonia aetoxici	yes	Variante ortográfica.
+spelling	Phoma symphyostemonis	Phoma symphtostemonis	no	Especies diferentes. Cosas de Spegazzini.
+spelling	Phyllosticta drimydis	Phyllosticta drymeiae	no	Especies diferentes.
+spelling	Phyllosticta winteri	Phyllosticta wisteriae	no	Especies diferentes.
+spelling	Septoria campoi	Septoria compta; Leptosphaeria pratensis	no	Especies diferentes.
+spelling	Septoria cestri	Septoria cisti	no	Especies diferentes.
+spelling	Septoria lithraeae	Septoria lythrina	no	Especies diferentes.
+spelling	Septoria silenicola	Septoria sylvicola	no	Especies diferentes.
+spelling	Pyrenula vernicosa	Pyrenula verrucosa; Polyblastia verrucosa	no	Especies diferentes.
+spelling	Renispora maritima	Remispora maritima	yes	Variante ortográfica.
+spelling	Verrucaria chiloensis	Verrucaria ceylonensis; Arthopyrenia ceylonensis	no	Especies diferentes.
+spelling	Buellia albula	Buellia albulella	no	Especies diferentes.
+spelling	Buellia sordidula	Buellia sordida; Lecidella patavina	no	Especies diferentes.
+spelling	Bunodophoron whakapapaense	Bunodophoron whakapapaensi	yes	Variante ortográfica.
+spelling	Caloplaca microphylla	Caloplaca microphyllina; Tayloriellina microphyllina	no	Especies diferentes.
+spelling	Caloplaca rubina	Caloplaca rubens	no	Especies diferentes.
+spelling	Coccotrema fernandeziana	Coccotrema fernandezianum	yes	Variante ortográfica.
+spelling	Lecanora aeruginosa	Lecania aeruginosa; Icmadophila ericetorum	no	Especies diferentes.
+spelling	Lecanora microphthalma	Lecanora macrophthalma; Aspiciliopsis macrophthalma	no	Especies diferentes.
+spelling	Lecidea azurella	Lecidea azurea; Lecidea tessellata var. caesia	no	Especies diferentes.
+spelling	Lecidea chilena	Lecidea chionea; Rhizocarpon chioneum	no	Especies diferentes.
+spelling	Lecidea declinanda	Lecidea declinans; Lecidea lapicida	no	Especies diferentes.
+spelling	Lecidea philippii	Lecidea philippea; Kiliasia philippea	no	Especies diferentes.
+spelling	Neuropogon aurantiacoater	Neuropogon aurantiaco-atra; Usnea aurantiacoatra	yes	Variante ortográfica.
+spelling	Parmelia fuegiensis	Parmelia fulgens; Gyalolechia fulgens	no	Especies diferentes.
+spelling	Pertusaria chilena	Pertusaria chilense	unsure	Probable variante ortográfica. Pertusaria chilense no tiene autoría por lo que impide comparar.
+spelling	Pertusaria cumulata	Pertusaria commutata; Lepra commutata	no	Especies diferentes.
+spelling	Pertusaria lecanorina	Pertusaria lecanina	no	Especies diferentes.
+spelling	Pertusaria papillulata	Pertusaria papillata	no	Especies diferentes.
+spelling	Pseudocyphellaria meyenii	Pseudocyphellaria meyeni	yes	Variante ortográfica.
+spelling	Ramboldia neolaeta	Ramboldia neolata	yes	Variante ortográfica.
+spelling	Thelotrema hians	Thelotrema hiatum; Chapsa hiata	no	Especies diferentes.
+spelling	Usnea maculosa	Usnea maculata	no	Especies diferentes.
+spelling	Usnea melaxantha	Usnea melaxanthus	yes	Variante ortográfica.
+spelling	Usnea pallida	Usnea polita	no	Especies diferentes.
+spelling	Phyllactinia clavariiformis	Phyllactinia clavariaeformis	yes	Variante ortográfica.
+spelling	Trochila jaffueli	Trochila jaffuelii	yes	Variante ortográfica.
+spelling	Aecidium ancudense	Aecidium ancundense	yes	Variante ortográfica.
+spelling	Aecidium lythri	Aecidium litseae; Xenostele litseae	no	Especies diferentes.
+spelling	Puccinia meyeri-albertii	Puccinia meyeri-alberti	yes	Variante ortográfica.
+spelling	Puccinia thalassica	Puccinia tatarica	no	Especies diferentes.
+spelling	Tuberculina jaffueli	Tuberculina jaffuelii	yes	Variante ortográfica.
+spelling	Uredo cynapi	Uredo cyani; Puccinia cyani	no	Especies diferentes.
+spelling	Uromyces hemisphaericus	Uromyces hemispherici; Uromyces phyteumatum	unsure	No logré encontrar Uromyces hemispherici en IF, MB, CoL ni GBIF.
+spelling	Anthostomella lingue	Anthostomella longa	no	Especies diferentes.
+spelling	Hypoxylon anthracodes	Hypoxylon anthracoderma; Hypomontagnella monticulosa	no	Especies diferentes.
+spelling	Rosellinia costesi	Rosellinia costesii	yes	Variante ortográfica.
+spelling	Sordaria micrura	Sordaria macrura	no	Especies diferentes.
+spelling	Sphaeria lintearia	Sphaeria linearis; Clypeoporthe linearis	no	Especies diferentes.

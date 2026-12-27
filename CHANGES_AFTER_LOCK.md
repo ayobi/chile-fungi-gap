@@ -30,3 +30,12 @@ These explain the answer and do not decide it. Both use the repaired result.
 
 - `second_look_fix/distance_check_fix.py`: the test without targets that are far from every named species.
 - `second_look_fix/strength_after_run_fix.py`: how often the test would have said yes, given the targets we got.
+
+26 December 2026, in `later_checks`:
+
+- `names_review.py`: the test with the names as C. Riquelme judged them, for v1.0 and the preliminary v1.1 of the catalogue. The
+  answer stays no (p between 0.40 and 0.50).
+- `itsure_chile.py`: the test with genera from ITSure 0.4.0, a later version of the identification method. The answer stays no
+  (p 0.36 at an error rate of 20%, 0.41 at 10%).
+- `new_records.py` and `soil_names.py`: species that ITSure named in the soil data and the catalogue does not have. This is not
+  about the question of the study.

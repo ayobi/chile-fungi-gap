@@ -1,0 +1,28 @@
+The test with the names as C. Riquelme judged them (not the locked test)
+==============================================================================
+
+  synonyms suggested by GBIF          60: yes 19, no 12, unsure 29
+  rusts with another name in GBIF      8: yes 3, no 4, unsure 1
+  similar spellings in GBIF           62: yes 17, no 43, unsure 2
+
+  Spellings he did not reject that are in a reference: Neuropogon aurantiacoater, Usnea aurantiacoatra (EUKARYOME and UNITE)
+  Listed twice under two names: Puccinia polygonorum, Puccinia stolpiana, Uredo armeriae
+  Taken off the gap: 12 with an ITS record of their own, and by name 20 confirmed or 49 with the unsure ones
+
+  MAIN TEST, Agaricomycetes                      targets  on list  genera gap share by chance        p
+  v1.0                                               731      611      65     25.2%     23.8%   0.3198
+  v1.0, confirmed names                              731      611      65     23.9%     23.3%   0.4133
+  v1.0, confirmed and unsure                         731      611      65     23.9%     23.2%   0.4013
+  v1.1                                               731      611      65     24.2%     24.0%   0.4638
+  v1.1, confirmed names                              731      611      65     23.7%     23.7%   0.4962
+  v1.1, confirmed and unsure                         731      611      65     23.7%     23.6%   0.4842
+
+GAP SPECIES, all classes
+  v1.0                            2267 of  6032 (37.6%)    rusts and relatives 267 of 356 (75%)
+  v1.0, confirmed names           2234 of  6029 (37.1%)    rusts and relatives 263 of 353 (75%)
+  v1.0, confirmed and unsure      2205 of  6029 (36.6%)    rusts and relatives 260 of 353 (74%)
+  v1.1                            2379 of  6554 (36.3%)    rusts and relatives 268 of 363 (74%)
+  v1.1, confirmed names           2346 of  6551 (35.8%)    rusts and relatives 264 of 360 (73%)
+  v1.1, confirmed and unsure      2317 of  6551 (35.4%)    rusts and relatives 261 of 360 (72%)
+
+  Main test, v1.0: found 25.2%. Of the 9999 shuffles, 95% lie between 18.4% and 29.8%; 3197 reach what was found.

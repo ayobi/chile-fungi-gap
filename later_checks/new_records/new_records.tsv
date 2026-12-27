@@ -1,0 +1,108 @@
+species	group	evidence	class	clusters	reads_D1	reads_D2	best_identity	closest	cluster	p	gbif_name	on_the_list_as	chile_specimens	chile_dna	argentina_specimens	chile_examples	dna_datasets	note
+Podila humilis	only DNA in Chile	strong	Mortierellomycetes	1	121260	744	100.0	JN943793	s6	1	Podila humilis		0	861	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10 d8cd16ba-bb74-4420-821e-083f2bac17c2	
+Cortinarius alcalisensibilis	specimen or sighting in Chile	strong	Agaricomycetes	1	31096	0	100.0	UDB04290651	s67	1	Cortinarius alcalisensibilis		2	0	3	PRESERVED_SPECIMEN, Cortinarius alcalisensibilis (M.M.Moser) G.Garnier, 2022, https://www.gbif.org/occurrence/6190565841 ; PRESERVED_SPECIMEN, Cortinarius alcalisensibilis (M.M.Moser) G.Garnier, 2022, https://www.gbif.org/occurrence/6190735949		
+Saitozyma podzolica	only DNA in Chile	strong	Tremellomycetes	1	25994	175	100.0	AF444321	s129	1	Saitozyma podzolica		0	749	0		110155d2-f474-4012-9209-eebf20fd9be1 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Umbelopsis dimorpha	only DNA in Chile	strong	Umbelopsidomycetes	1	25588	0	100.0	JN206387	s75	1	Umbelopsis dimorpha		0	112	0		110155d2-f474-4012-9209-eebf20fd9be1 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10 d8cd16ba-bb74-4420-821e-083f2bac17c2	
+Cortinarius riopancensis	only DNA in Chile	strong	Agaricomycetes	1	24571	0	100.0	UDB04237984	s162	1	Cortinarius riopancensis		0	408	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Tyroliella animi-liberi	nothing from Chile in GBIF	strong	Mortierellomycetes	3	14888	0	99.2	MW042203	s240	0.87351	Tyroliella animi-liberi		0	0	0			
+Idriella lunata	nothing from Chile in GBIF	weak	Sordariomycetes	2	13768	0	97.4	UDB03590547	s216	0.59592	Idriella lunata		0	0	3			
+Geomyces auratus	only DNA in Chile	strong	Leotiomycetes	1	11999	0	100.0	KF039895	s178	1	Geomyces auratus		0	5	0		110155d2-f474-4012-9209-eebf20fd9be1	
+Entoloma callipygmaeum	nothing from Chile in GBIF	weak	Agaricomycetes	1	11138	0	91.9	MZ145206	s280	0.17197	Entoloma callipygmaeum		0	0	0			
+Humicola fuscoatra	nothing from Chile in GBIF	strong	Sordariomycetes	1	7762	20	100.0	KF981440	s580	1	Humicola fuscoatra		0	0	3			
+Mortierella rishikesha	only DNA in Chile	strong	Mortierellomycetes	1	7476	64	100.0	HQ630308	s441	1	Mortierella rishikesha		0	159	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Inocybe rufoalba	only DNA in Chile	strong	Agaricomycetes	1	6560	0	100.0	FN550883	s367	1	Inocybe rufoalba		0	14	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10 bd14614c-4d72-4763-8710-1cea514311cc	
+Lecanicillium flavidum	only DNA in Chile	strong	Sordariomycetes	1	5211	4	100.0	EF641878	s371	1	Lecanicillium flavidum		0	16	0		110155d2-f474-4012-9209-eebf20fd9be1 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Luellia recondita	nothing from Chile in GBIF	weak	Agaricomycetes	2	4822	0	94.3	JX392812	s513	0.26492	Luellia recondita		0	0	0			
+Hyaloscypha finlandica	only DNA in Chile	strong	Leotiomycetes	1	0	4112	99.3	AF486119	s457	0.89321	Hyaloscypha finlandica		0	17	3		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Dissophora globulifera	only DNA in Chile	strong	Mortierellomycetes	3	3767	103	99.6	JN943800	s1260	0.94042	Dissophora globulifera		0	40	0		110155d2-f474-4012-9209-eebf20fd9be1 23ac86ad-cb17-45d3-8ed2-6ab79972f6a7 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Chloridium moratum	nothing from Chile in GBIF	strong	Sordariomycetes	1	2555	0	100.0	OP455421	s677	1	Chloridium moratum		0	0	0			
+Hydrocina chaetocladia	nothing from Chile in GBIF	strong	Leotiomycetes	1	0	2491	99.3	UDB035394	s781	0.89321	Hydrocina chaetocladia		0	0	0			
+Cortinarius lugubris	nothing from Chile in GBIF	strong	Agaricomycetes	1	2343	0	100.0	KY462549	s728	1	Cortinarius lugubris		0	0	3			
+Penicillago nodositata	only DNA in Chile	strong	Eurotiomycetes	1	1997	0	100.0	KC790403	s818	1	Penicillago nodositata		0	20	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Thelebolus globosus	only DNA in Chile	strong	Leotiomycetes	1	1658	0	99.3	DQ028268	s929	0.89321	Thelebolus globosus		0	7	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Dissophora ornata	only DNA in Chile	strong	Mortierellomycetes	1	1582	0	99.2	HQ630277	s1225	0.87351	Dissophora ornata		0	26	0		110155d2-f474-4012-9209-eebf20fd9be1 23ac86ad-cb17-45d3-8ed2-6ab79972f6a7 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Chloridium volubile	nothing from Chile in GBIF	strong	Sordariomycetes	1	1435	0	99.3	OP455446	s1132	0.89321	Chloridium volubile		0	0	0			
+Oidiodendron pilicola	only DNA in Chile	strong	Leotiomycetes	1	1337	0	99.3	AF062787	s1597	0.89321	Oidiodendron pilicola		0	156	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Sarcoleotia globosa	nothing from Chile in GBIF	weak	Geoglossomycetes	1	1239	0	88.7	UDB06550845	s1114	0.10621	Sarcoleotia globosa		0	0	0			
+Neosorocybe pini	nothing from Chile in GBIF	strong	Eurotiomycetes	5	1021	0	99.3	MT223824	s6973	0.89321	Neosorocybe pini		0	0	0			
+Oidiodendron tenuissimum	only DNA in Chile	strong	Leotiomycetes	1	857	40	100.0	MW216041	s1342	1	Oidiodendron tenuissimum		0	6	2		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Fusicolla septimanifiniscientiae	only DNA in Chile	strong	Sordariomycetes	1	882	0	100.0	MK069422	s1354	1	Fusicolla septimanifiniscientiae		0	1	0		110155d2-f474-4012-9209-eebf20fd9be1	
+Metapochonia suchlasporia	only DNA in Chile	strong	Sordariomycetes	1	685	42	100.0	AJ292402	s1504	1	Metapochonia suchlasporia		0	5	0		110155d2-f474-4012-9209-eebf20fd9be1 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Mycena citrinomarginata	nothing from Chile in GBIF	strong	Agaricomycetes	1	0	696	100.0	KJ705180	s1554	1	Mycena citrinomarginata		0	0	0			
+Bifiguratus adelaidae	nothing from Chile in GBIF	weak	Endogonomycetes	1	692	0	97.9	HM123225	s1559	0.66698	Bifiguratus adelaidae		0	0	0			
+Samsoniella hepiali	specimen or sighting in Chile	strong	Sordariomycetes	1	399	214	100.0	KF757339	s2229	1	Samsoniella hepiali		5	0	0	PRESERVED_SPECIMEN, Samsoniella hepiali (Q.T.Chen & R.Q.Dai ex R.Q.Dai, X.M.Li, A.J.Shao, Shu F.Lin, J.L.Lan, Wei H.Chen & C.Y.Shen) H.Yu, R.Q.Dai, Y.B.Wang, Y.Wang & Zhu L.Yang, 2015, San Fabian, https://www.gbif.org/occurrence/3348944555 ; PRESERVED_SPECIMEN, Samsoniella hepiali (Q.T.Chen & R.Q.Dai ex R.Q.Dai, X.M.Li, A.J.Shao, Shu F.Lin, J.L.Lan, Wei H.Chen & C.Y.Shen) H.Yu, R.Q.Dai, Y.B.Wang, Y.Wang & Zhu L.Yang, 2015, Pinto, https://www.gbif.org/occurrence/3351447409 ; PRESERVED_SPECIMEN, Samsoniella hepiali (Q.T.Chen & R.Q.Dai ex R.Q.Dai, X.M.Li, A.J.Shao, Shu F.Lin, J.L.Lan, Wei H.Chen & C.Y.Shen) H.Yu, R.Q.Dai, Y.B.Wang, Y.Wang & Zhu L.Yang, 2015, Pinto, https://www.gbif.org/occurrence/3351451448 ; PRESERVED_SPECIMEN, Samsoniella hepiali (Q.T.Chen & R.Q.Dai ex R.Q.Dai, X.M.Li, A.J.Shao, Shu F.Lin, J.L.Lan, Wei H.Chen & C.Y.Shen) H.Yu, R.Q.Dai, Y.B.Wang, Y.Wang & Zhu L.Yang, 2015, San Fabian, https://www.gbif.org/occurrence/3351493245 ; PRESERVED_SPECIMEN, Samsoniella hepiali (Q.T.Chen & R.Q.Dai ex R.Q.Dai, X.M.Li, A.J.Shao, Shu F.Lin, J.L.Lan, Wei H.Chen & C.Y.Shen) H.Yu, R.Q.Dai, Y.B.Wang, Y.Wang & Zhu L.Yang, 2015, Pinto, https://www.gbif.org/occurrence/3351503437		
+Umbelopsis crustacea	name not in GBIF	strong	Umbelopsidomycetes	1	475	0	99.5	UDB06970390	s1902	0.93705			0	0	0			name not in GBIF
+Bourdotigloea grisea	nothing from Chile in GBIF	weak	Atractiellomycetes	2	437	0	95.9	UDB01543819	s6798	0.38691	Bourdotigloea grisea		0	0	0			
+Cortinarius brunneovirescens	nothing from Chile in GBIF	strong	Agaricomycetes	1	417	0	100.0	KY462536	s2057	1	Cortinarius brunneovirescens		0	0	4			
+Inocybe gaiana	nothing from Chile in GBIF	strong	Agaricomycetes	1	52	305	100.0	MW845876	s2318	1	Inocybe gaiana		0	0	0			
+Sistotremastrum guttuliferum	nothing from Chile in GBIF	weak	Agaricomycetes	1	336	0	90.4	JX310445	s2420	0.13227	Sistotremastrum guttuliferum		0	0	0			
+Scutellinia macrospora	specimen or sighting in Chile	strong	Pezizomycetes	1	302	0	99.4	UDB06706322	s2435	0.92429	Scutellinia macrospora		1	0	5	PRESERVED_SPECIMEN, Scutellinia macrospora (Svrček) Le Gal, 2017, FLAS, Magallanes Forest Reserve, sendero al mirador, https://www.gbif.org/occurrence/5083767303		
+Luellia cystidiata	nothing from Chile in GBIF	weak	Agaricomycetes	2	287	0	93.4	DQ309220	s8212	0.22073	Luellia cystidiata		0	0	0			
+Hirsutella minnesotensis	nothing from Chile in GBIF	strong	Sordariomycetes	1	229	4	99.4	DQ345580	s2779	0.92429	Hirsutella minnesotensis		0	0	0			
+Apodus deciduus	only DNA in Chile	strong	Sordariomycetes	1	231	0	99.3	AY681199	s2927	0.89321	Apodus deciduus		0	19	0		110155d2-f474-4012-9209-eebf20fd9be1 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Serendipita vermifera	nothing from Chile in GBIF	strong	Agaricomycetes	1	216	0	99.5	FN663142	s3146	0.93705	Serendipita vermifera		0	0	0			
+Pochonia globispora	nothing from Chile in GBIF	strong	Sordariomycetes	1	191	0	99.4	DQ516079	s3858	0.92429	Pochonia globispora		0	0	0			
+Oidiodendron rhodogenum	only DNA in Chile	strong	Leotiomycetes	1	164	0	100.0	MW793909	s3290	1	Oidiodendron rhodogenum		0	16	0		110155d2-f474-4012-9209-eebf20fd9be1 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Lecanicillium praecognitum	nothing from Chile in GBIF	strong	Sordariomycetes	1	0	154	100.0	MT247058	s3405	1	Lecanicillium praecognitum		0	0	0			
+Lasionectria hilhorstii	only DNA in Chile	strong	Sordariomycetes	1	142	0	100.0	MK069421	s3532	1	Lasionectria hilhorstii		0	4	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Thelephora eucoerulea	name not in GBIF	strong	Agaricomycetes	1	15	123	99.5	UDB003329	s3589	0.93705			0	0	0			name not in GBIF
+Mycena vinacea	nothing from Chile in GBIF	strong	Agaricomycetes	1	127	0	99.0	UDB05136943	s3734	0.85745	Mycena vinacea		0	0	0			
+Neoascochyta paspali	nothing from Chile in GBIF	strong	Dothideomycetes	1	112	0	100.0	FJ427048	s3936	1	Neoascochyta paspali		0	0	0			
+Meripilus robledoi	name not in GBIF	strong	Agaricomycetes	1	112	0	100.0	PP259429	s3938	1			0	0	0			name not in GBIF
+Preussia persica	nothing from Chile in GBIF	strong	Dothideomycetes	1	110	0	99.3	GQ292750	s3963	0.89321	Preussia persica		0	0	0			
+Syzygospora effibulata	only DNA in Chile	weak	Tremellomycetes	1	106	0	97.4	JN053500	s4035	0.59592	Syzygospora effibulata		0	3	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Hypomyces perniciosus	only DNA in Chile	strong	Sordariomycetes	1	104	0	99.4	FJ904634	s4080	0.92429	Hypomyces perniciosus		0	1	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Ramgea ozimecii	only DNA in Chile	strong	Leotiomycetes	1	93	0	99.3	KY368752	s4273	0.89321	Ramgea ozimecii		0	12	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Malbranchea californiensis	only DNA in Chile	weak	Eurotiomycetes	1	93	0	97.4	AF038352	s4275	0.59592	Malbranchea californiensis		0	3	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Monochaetia monochaeta	nothing from Chile in GBIF	strong	Sordariomycetes	1	0	88	100.0	MH554063	s4381	1	Monochaetia monochaeta		0	0	0			
+Phialomyces arenicola	only DNA in Chile	strong	Eurotiomycetes	1	69	16	100.0	GU092964	s4435	1	Phialomyces arenicola		0	2	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Leptobacillium leptobactrum	only DNA in Chile	strong	Sordariomycetes	1	70	12	100.0	ON261278	s6487	1	Leptobacillium leptobactrum		0	8	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Davidhawksworthia ilicicola	nothing from Chile in GBIF	strong	Leotiomycetes	1	66	10	99.3	KU728517	s4933	0.89321	Davidhawksworthia ilicicola		0	0	0			
+Mortierella tsukubaensis	nothing from Chile in GBIF	weak	Mortierellomycetes	1	75	0	96.1	UDB035237	s4659	0.41314	Mortierella tsukubaensis		0	0	0			
+Calycina claroflava	only DNA in Chile	strong	Leotiomycetes	1	69	0	99.3	KC412006	s4840	0.89321	Calycina claroflava		0	1	10		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Mucor laxorrhizus	nothing from Chile in GBIF	strong	Mucoromycetes	1	67	0	99.4	JN206209	s4887	0.92429	Mucor laxorrhizus		0	0	0			
+Cylindrocladiella elegans	nothing from Chile in GBIF	strong	Sordariomycetes	1	64	0	100.0	JN943099	s4989	1	Cylindrocladiella elegans		0	0	0			
+Beauveria amorpha	only DNA in Chile	strong	Sordariomycetes	1	62	0	100.0	HQ880808	s5066	1	Beauveria amorpha		0	4	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Sugiyamaella paludigena	only DNA in Chile	strong	Saccharomycetes	1	62	0	100.0	DQ911451	s5069	1	Sugiyamaella paludigena		0	1	0		d8cd16ba-bb74-4420-821e-083f2bac17c2	
+Xylodon rhododendricola	nothing from Chile in GBIF	strong	Agaricomycetes	1	60	0	100.0	MT319619	s5118	1	Xylodon rhododendricola		0	0	0			
+Nidulariopsis iowensis	only DNA in Chile	weak	Agaricomycetes	1	58	0	94.9	AY487956	s5672	0.30986	Nidulariopsis iowensis		0	3	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Fimicolochytrium jonesii	only DNA in Chile	weak	Spizellomycetes	1	54	0	94.5	UDB02045269	s5336	0.2816	Fimicolochytrium jonesii		0	3	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Pseudoplectania tasmanica	only DNA in Chile	strong	Pezizomycetes	1	53	0	100.0	KF305722	s5386	1	Pseudoplectania tasmanica		0	3	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Thaxterogaster austroturmalis	already on the list, other name	strong	Agaricomycetes	1	52	0	100.0	UDB04238240	s5402	1	Thaxterogaster austroturmalis	Cortinarius austroturmalis	21	0	30	HUMAN_OBSERVATION, Thaxterogaster austroturmalis (M.M.Moser & E.Horak) Niskanen & Liimat., 2025, iNaturalist, https://www.gbif.org/occurrence/5168355354 ; HUMAN_OBSERVATION, Thaxterogaster austroturmalis (M.M.Moser & E.Horak) Niskanen & Liimat., 2022, iNaturalist, https://www.gbif.org/occurrence/3759279648 ; HUMAN_OBSERVATION, Thaxterogaster austroturmalis (M.M.Moser & E.Horak) Niskanen & Liimat., 2022, iNaturalist, https://www.gbif.org/occurrence/3759624013 ; HUMAN_OBSERVATION, Thaxterogaster austroturmalis (M.M.Moser & E.Horak) Niskanen & Liimat., 2022, iNaturalist, https://www.gbif.org/occurrence/3859457977 ; HUMAN_OBSERVATION, Thaxterogaster austroturmalis (M.M.Moser & E.Horak) Niskanen & Liimat., 2022, iNaturalist, https://www.gbif.org/occurrence/3773408760		
+Penicillium griseolum	only DNA in Chile	strong	Eurotiomycetes	1	51	0	100.0	EF422848	s6178	1	Penicillium griseolum		0	17	0		9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Cordyceps javanica	nothing from Chile in GBIF	strong	Sordariomycetes	1	50	0	100.0	UDB04196090	s6427	1	Cordyceps javanica		0	0	2			
+Warcupia terrestris	nothing from Chile in GBIF	strong	Pezizomycetes	1	49	0	99.4	MH861708	s5498	0.92429	Warcupia terrestris		0	0	0			
+Typhula podocarpi	nothing from Chile in GBIF	strong	Agaricomycetes	1	49	0	99.5	MG386046	s5506	0.93705	Typhula podocarpi		0	0	0			
+Cyberlindnera jadinii	nothing from Chile in GBIF	strong	Saccharomycetes	1	47	0	100.0	DQ249199	s5608	1	Cyberlindnera jadinii		0	0	0			
+Mortierella basiparvispora	specimen or sighting in Chile	strong	Mortierellomycetes	1	47	0	100.0	JX976048	s6517	1	Mortierella basiparvispora		2	185	0	LIVING_SPECIMEN, Mortierella basiparvispora W.Gams & Grinb., CBS, Valdivia, Cordillera Pelada, https://www.gbif.org/occurrence/1212950972 ; LIVING_SPECIMEN, Mortierella basiparvispora W.Gams & Grinb., CBS, Valdivia, Cordillera Pelada, https://www.gbif.org/occurrence/1212950977	9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10	
+Sonoraphlyctis ranzonii	nothing from Chile in GBIF	weak	Rhizophlyctidomycetes	1	41	0	88.7	EU379201	s5838	0.10621	Sonoraphlyctis ranzonii		0	0	0			
+Anthopsis catenata	nothing from Chile in GBIF	weak	Eurotiomycetes	1	41	0	89.0	MH861371	s5863	0.11129	Anthopsis catenata		0	0	0			
+Postia rennyi	only DNA in Chile	strong	Agaricomycetes	1	38	0	99.5	UDB05205044	s5991	0.93705	Oligoporus rennyi		0	1	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Leucothecium emdenii	only DNA in Chile	weak	Eurotiomycetes	1	37	0	98.3	UDB03078482	s6075	0.74935	Leucothecium emdenii		0	1	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Oliveonia pauxilla	only DNA in Chile	strong	Agaricomycetes	1	36	0	99.5	UDB02407990	s6097	0.93705	Oliveonia pauxilla		0	2	0		110155d2-f474-4012-9209-eebf20fd9be1	
+Coprinellus aureodisseminatus	name not in GBIF	strong	Agaricomycetes	1	36	0	99.5	OR592285	s7492	0.93705			0	0	0			name not in GBIF
+Kochiomyces dichotomus	nothing from Chile in GBIF	weak	Spizellomycetes	2	34	0	90.3	GQ499377	s7830	0.13163	Kochiomyces dichotomus		0	0	0			
+Linnemannia amoeboidea	only DNA in Chile	strong	Mortierellomycetes	1	33	0	99.6	GU559984	s6999	0.94042	Linnemannia amoeboidea		0	11	0		110155d2-f474-4012-9209-eebf20fd9be1 9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10 d8cd16ba-bb74-4420-821e-083f2bac17c2	
+Flexuomyces asteliae	nothing from Chile in GBIF	strong	Leotiomycetes	1	0	32	99.3	MZ064409	s6304	0.89321	Flexuomyces asteliae		0	0	0			
+Clavaria redoleoalii	only DNA in Chile	strong	Agaricomycetes	1	0	31	99.1	UDB03144112	s6348	0.86722	Clavaria redoleoalii		0	1	0		110155d2-f474-4012-9209-eebf20fd9be1	
+Malassezia restricta	nothing from Chile in GBIF	strong	Malasseziomycetes	1	30	0	99.3	AY743636	s6402	0.89321	Malassezia restricta		0	0	0			
+Ossicaulis semiocculta	name not in GBIF	strong	Agaricomycetes	1	28	0	99.0	OL771742	s6524	0.85745			0	0	0			name not in GBIF
+Phialoturbella calva	nothing from Chile in GBIF	strong	Sordariomycetes	1	26	0	100.0	MW984585	s6651	1	Phialoturbella calva		0	0	0			
+Podosphaera minor	nothing from Chile in GBIF	strong	Leotiomycetes	1	25	0	100.0	OQ254755	s6738	1	Podosphaera minor		0	0	2			
+Liangia sinensis	nothing from Chile in GBIF	strong	Sordariomycetes	1	24	0	100.0	MN576831	s6793	1	Liangia sinensis		0	0	0			
+Chaetomidium leptoderma	nothing from Chile in GBIF	strong	Sordariomycetes	1	21	0	100.0	JN573176	s7025	1	Chaetomidium leptoderma		0	0	0			
+Hyaloscypha aureliella	nothing from Chile in GBIF	strong	Leotiomycetes	1	21	0	100.0	EU940229	s7071	1	Hyaloscypha aureliella		0	0	0			
+Cotylidia undulata	nothing from Chile in GBIF	strong	Agaricomycetes	1	20	0	100.0	MN992577	s7092	1	Cotylidia undulata		0	0	0			
+Niesslia aurantiaca	nothing from Chile in GBIF	weak	Sordariomycetes	1	16	2	98.8	KJ807177	s7316	0.83213	Niesslia aurantiaca		0	0	0			
+Entyloma randwijkense	nothing from Chile in GBIF	weak	Exobasidiomycetes	1	15	0	100.0	AY259080	s7622	1	Entyloma randwijkense		0	0	0			
+Apiospora kogelbergensis	specimen or sighting in Chile	weak	Sordariomycetes	1	15	0	100.0	KF144892	s7646	1	Apiospora kogelbergensis		1	1	0	PRESERVED_SPECIMEN, Apiospora kogelbergensis (Crous) Pintos & P.Alvarado, 2018, https://www.gbif.org/occurrence/3349168264	d8cd16ba-bb74-4420-821e-083f2bac17c2	
+Entoloma nanoalbum	name not in GBIF	weak	Agaricomycetes	1	14	0	98.1	MK217433	s7710	0.71659			0	0	0			name not in GBIF
+Hirsutella rhossiliensis	nothing from Chile in GBIF	weak	Sordariomycetes	1	14	0	100.0	KP885725	s7745	1	Hirsutella rhossiliensis		0	0	0			
+Aspergillus tardus	only DNA in Chile	weak	Eurotiomycetes	1	14	0	100.0	FJ531045	s7757	1	Aspergillus tardus		0	4	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Pseudoplectania sinica	nothing from Chile in GBIF	weak	Pezizomycetes	1	12	0	97.0	MN814441	s7926	0.53576	Pseudoplectania sinica		0	0	0			
+Fonsecazyma tronadorensis	only DNA in Chile	weak	Tremellomycetes	1	12	0	100.0	GU997165	s7945	1	Fonsecazyma tronadorensis		0	4	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Deconica phillipsii	nothing from Chile in GBIF	weak	Agaricomycetes	1	12	0	100.0	UDB05054405	s7955	1	Deconica phillipsii		0	0	0			
+Trichophaea abundans	nothing from Chile in GBIF	weak	Pezizomycetes	1	11	0	100.0	UDB035254	s8065	1	Trichophaea abundans		0	0	0			
+Pholiota multicingulata	specimen or sighting in Chile	weak	Agaricomycetes	1	11	0	100.0	KC589021	s8087	1	Pholiota multicingulata		21	0	1	HUMAN_OBSERVATION, Pholiota multicingulata E.Horak, 2026, iNaturalist, https://www.gbif.org/occurrence/6431812395 ; HUMAN_OBSERVATION, Pholiota multicingulata E.Horak, 2026, iNaturalist, https://www.gbif.org/occurrence/6499535669 ; HUMAN_OBSERVATION, Pholiota multicingulata E.Horak, 2025, iNaturalist, https://www.gbif.org/occurrence/5217404346 ; HUMAN_OBSERVATION, Pholiota multicingulata E.Horak, 2024, iNaturalist, https://www.gbif.org/occurrence/4908051443 ; HUMAN_OBSERVATION, Pholiota multicingulata E.Horak, 2024, iNaturalist, https://www.gbif.org/occurrence/4908108995		
+Buckleyzyma aurantiaca	only DNA in Chile	weak	Cystobasidiomycetes	1	10	0	100.0	MW215772	s8206	1	Buckleyzyma aurantiaca		0	1	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	
+Dacryobolus karstenii	only DNA in Chile	weak	Agaricomycetes	1	10	0	99.5	MZ159471	s8213	0.93705	Dacryobolus karstenii		0	3	0		23ac86ad-cb17-45d3-8ed2-6ab79972f6a7	

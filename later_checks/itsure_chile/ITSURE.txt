@@ -1,0 +1,59 @@
+ITSure 0.4.0 on the Chilean soil clusters (a try-out, not part of the locked study)
+==========================================================================================
+
+  GENUS RANK, 5,507 clusters                identified        unresolved            absent    reads named
+  ITSure, error rate 10%                  1519  27.6%      2815  51.1%      1173  21.3%         37.3%
+  ITSure, error rate 20%                  2323  42.2%      1540  28.0%      1644  29.9%         56.4%
+  the paper's method, 20%                 2165  39.3%      1988  36.1%      1354  24.6%         58.8%
+  Limits at 0.10: Absent: best match of 73.3% or lower. Candidates: at most 16.3 points behind the best match, and at most 3.4 times as far.
+  Limits at 0.20: Absent: best match of 79.7% or lower. Candidates: at most 6.5 points behind the best match, and at most 1.9 times as far.
+
+B. SAME GENUS? Both name 1991 clusters, and give the same genus to 1991 (100.0%).  GOOD
+   Only ITSure names 332 more, only the paper's method names 174 more.
+
+A. SPECIES NAMES, and how many are on the Chilean list
+                                                         names  on list   share   95% interval
+  best match, 97% cutoff                                   647      141   21.8%   19% to 25%
+  best match, 98.5% cutoff                                 408      101   24.8%   21% to 29%
+  ITSure, error rate 10%                                   194       65   33.5%   27% to 40%
+  ITSure, error rate 20%                                   397      107   27.0%   23% to 32%
+  97% cutoff gives it, ITSure (10%) agrees                 162       54   33.3%   27% to 41%
+  97% cutoff gives it, ITSure (10%) gives another            0        0       -   0% to 100%
+  97% cutoff gives it, ITSure (10%) withholds it           485       87   17.9%   15% to 22%
+  Paper's method for comparison: 20 names, 14 on the list (70%)
+  Interval for ITSure at 10% above that of the 97% cutoff: GOOD
+  At species rank and 10%: identified 194, unresolved 2515, absent 2798
+
+C. THE MAIN TEST WITH GENERA FROM ITSURE
+                                                 targets  on list  genera gap share by chance        p
+  the paper's method (the study)                     731      611      65     25.2%     23.8%   0.3198
+  ITSure, error rate 10%                             419      344      56     24.1%     23.5%   0.4071
+  ITSure, error rate 20%                             678      566      64     24.8%     23.8%   0.3566
+  ITSure, error rate 10%: at least 192 of the 344 on the list (55.8%) cannot be gap species
+  ITSure, error rate 20%: at least 374 of the 566 on the list (66.1%) cannot be gap species
+  Genera with most targets at 10%: Cortinarius 63, Serendipita 41, Inocybe 30, Sistotrema 27, Thelephora 23, Trechispora 21, Clavaria 20, Entoloma 16, Mycena 13, Sebacina 11, Clavulina 10, Clavulinopsis 10
+
+THE 20 CLUSTERS WITH MOST READS
+            reads   best  paper's method, 20%        ITSure, 10%                ITSure, species, 10%
+  s7       327074   88.4  unresolved                 Ascomycota (phylum)        unresolved
+  s1       267042   78.8  Cortinarius                Agaricales (order)         absent
+  s2       176080   77.6  unresolved                 Ascomycota (phylum)        absent
+  s3       152166   95.9  Cortinarius                Agaricales (order)         unresolved
+  s4       149840   94.1  Porpoloma                  Agaricales (order)         unresolved
+  s24      126372   99.4  Cladophialophora           Cladophialophora           absent
+  s6       122004  100.0  Podila                     Podila                     Podila_humilis
+  s5       120405  100.0  Piloderma                  Piloderma                  absent
+  s19      119455   81.4  unresolved                 Agaricomycetes (class)     absent
+  s14      112327   77.6  unresolved                 Ascomycota (phylum)        absent
+  s8       109148   99.5  Inocybe                    Inocybe                    unresolved
+  s38      107230   87.7  unresolved                 Ascomycota (phylum)        unresolved
+  s12      102778   99.5  Hydnum                     Hydnum                     unresolved
+  s16      102287   98.6  Oidiodendron               Oidiodendron               unresolved
+  s83       96960   98.1  Capronia                   Capronia                   absent
+  s9        94872  100.0  Cortinarius                Cortinarius                unresolved
+  s25       93074   92.0  Thelephora                 Thelephoraceae (family)    unresolved
+  s10       90994   95.2  Tricholoma                 Tricholoma                 unresolved
+  s13       90213   99.0  Cortinarius                Cortinarius                unresolved
+  s11       89812   97.5  Cortinarius                Agaricales (order)         unresolved
+
+  Seconds for 5507 clusters with 32 threads: genus at 0.10 13, genus at 0.20 13, species at 0.10 14, species at 0.20 14

@@ -1,0 +1,21 @@
+Species named by ITSure (error rate 10%) in the Chilean soil data
+======================================================================
+
+  clusters with a species name                           194
+  of these, the name is in mycoBaseCL v1.0 or v1.1        74
+  the name is in neither                                 120, with 107 names
+
+  names on the list under another name                     2
+      Hydrocina chaetocladia, listed as Tricladium chaetocladium
+      Thaxterogaster austroturmalis, listed as Cortinarius austroturmalis
+  names left                                             105
+
+  In GBIF, records from Chile:
+    a specimen, culture or sighting                        6
+    only DNA                                              42, of which 12 only from PRJEB19308 itself
+    nothing                                               51
+    name not in GBIF                                       6
+
+  Closest reference less than 98.5% identical             19
+
+  With a specimen, culture or sighting: Apiospora kogelbergensis, Cortinarius alcalisensibilis, Mortierella basiparvispora, Pholiota multicingulata, Samsoniella hepiali, Scutellinia macrospora
